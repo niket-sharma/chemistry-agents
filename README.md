@@ -4,11 +4,17 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-An intelligent agentic framework for molecular property prediction using ChemBERT with automatic task detection and routing. Features conversational AI that understands chemistry queries and routes them to specialized models for superior accuracy over general-purpose LLMs.
+An intelligent domain-specific agentic framework integrating LLMs with ChemBERTa models for molecular property prediction. Features **custom agentic tools** for querying chemical databases (PubChem) and running molecular simulations (LAMMPS), effectively **coupling physical simulations with AI models** for enhanced accuracy.
 
 ## 🚀 Key Features
 
-### 🔥 **NEW: Hybrid LLM+ChemBERT Agent**
+### 🛠️ **NEW: Custom Agentic Tools**
+- **PubChem Database Integration**: Query 110+ million compounds for properties, structures, and bioactivity
+- **LAMMPS Molecular Simulations**: Run physics-based MD simulations for energy, thermodynamics, and trajectories
+- **Simulation-AI Coupling**: Hybrid predictions combining fast AI screening with accurate physics validation
+- **Domain-Specific Workflows**: Multi-step agent workflows (database → AI → simulation → validation)
+
+### 🔥 **Hybrid LLM+ChemBERT Agent**
 - **Dual Intelligence**: Combines OpenAI GPT reasoning with specialized ChemBERT molecular predictions
 - **Complex Problem Solving**: Handles drug design, safety assessment, regulatory analysis
 - **Synthesis Pipeline**: LLM reasoning → ChemBERT predictions → Expert synthesis
