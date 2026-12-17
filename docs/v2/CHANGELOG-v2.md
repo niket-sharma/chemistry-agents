@@ -2,6 +2,17 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 10 — `v2.0.0` write-up and release (`main`, tag `v2.0.0`)
+
+### Added
+- `docs/v2/ENGINEERING_NOTES.md`: concise before/after engineering narrative summarizing v0.1 prototype gaps, Phase 4 baseline defects, Phases 0–8 architecture, measured metrics, and honest null result on the de novo mined-MMP ablation.
+- `docs/v2/ROADMAP.md`: one-page strategic roadmap covering DMTA leverage points, build-vs-buy recommendations, and deferred post-`v2.0.0` items (Phase 9 dashboard, Phase 10.3 external agent comparison, Phase 10.5 workshop paper, Appendix D DEL module).
+
+### Updated
+- `README.md`: finalized v2.0.0 architecture diagram, complete verified results table (zero `TBD`s), verified CPU offline quickstart, full repository layout, and honest scope limitations.
+- `pyproject.toml` and `src/chemistry_agents/__init__.py`: bumped package version `0.1.0` -> `2.0.0`.
+- `docs/README.md`: linked `ENGINEERING_NOTES.md` and `ROADMAP.md`.
+
 ## Phase 8 — Release criteria and regression gates (`main`)
 
 ### Added

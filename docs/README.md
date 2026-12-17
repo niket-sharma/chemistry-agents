@@ -14,6 +14,8 @@
 - [MLOPS.md](v2/MLOPS.md) — Phase 7 MLOps lifecycle, versioned registry, drift/AD monitoring thresholds, human-gated retraining runbook, and containerized serving.
 - [model_cards/solubility-1.0.0.md](v2/model_cards/solubility-1.0.0.md) and [model_cards/toxicity-1.0.0.md](v2/model_cards/toxicity-1.0.0.md) — Generated production model cards with held-out scaffold metrics and 95% bootstrap CIs.
 - [RELEASE_CRITERIA.md](v2/RELEASE_CRITERIA.md) — Phase 8 declared beta release criteria, human-oversight table per agent/model, and re-baselining change protocol.
+- [ENGINEERING_NOTES.md](v2/ENGINEERING_NOTES.md) — Concise before/after narrative from v0.1 prototype to v2.0.0 evaluated DMTA system.
+- [ROADMAP.md](v2/ROADMAP.md) — Strategic post-v2.0.0 roadmap: where predictive tooling accelerates DMTA, build-vs-buy, and deferred milestones.
 
 ## User & Developer Guides
 

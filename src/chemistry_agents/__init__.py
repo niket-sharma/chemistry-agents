@@ -3,7 +3,7 @@ Chemistry Agents: AI-powered molecular property prediction and analysis
 CPU-optimized with API integration support
 """
 
-__version__ = "0.1.0"
+__version__ = "2.0.0"
 __author__ = "Chemistry Agents Team"
 
 import logging

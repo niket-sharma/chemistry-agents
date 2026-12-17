@@ -149,6 +149,7 @@ datasets/
 checkpoints/
 logs/
 /models/
+/eval_results/
 runs/
 trained_models/
 test_models/
