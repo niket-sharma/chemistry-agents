@@ -25,3 +25,9 @@ Short entries documenting non-obvious design choices in v2.
 - **Context:** Pre-v2 audit confirmed `PropertyPredictionAgent._predict_transformer()` outputs `tanh(mean(embedding))` with no trained head and `ChemistryLLMAgent` makes no live LLM calls.
 - **Decision:** Introduce a deterministic Morgan-FP QSAR surrogate (`BaseChemistryAgent` subclass supporting scaffold and temporal splits) and a minimal `LLMClient` adapter (with deterministic offline mock) in Phase 2/2.5 before running Phase 3 DMTA loops and Phase 6 retrospective replays.
 - **Consequence:** Closed-loop DMTA and time-split replay run against real, calibrated, non-leaky predictors rather than placeholder outputs.
+
+## ADR-005: Single retrospective target (AKT1, `CHEMBL4282`) and `split_year = 2015`
+- **Date:** 2026-12-17
+- **Context:** Phase 6 specifies picking one deep-SAR target (AKT1 or DRD2) with a defensible temporal split.
+- **Decision:** Selected AKT1 (`CHEMBL4282`, 3,472 unique standardized compounds across 2000–2025 in `ChEMBL_37`) with `split_year = 2015` (2,734 prior compounds / 1,351 actives; 738 held-out 2016–2025 future compounds / 430 actives).
+- **Consequence:** Balanced 10-year held-out horizon with sufficient prior density for both time-split QSAR training and single-cut MMP mining, reproducible in ~2–3 minutes on CPU.

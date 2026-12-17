@@ -1,0 +1,511 @@
+version: '1.0'
+source: ChEMBL_37 CHEMBL4282 prior<=2015
+n_transforms: 30
+transforms:
+- name: mmp_pchembl_value_001
+  category: mmp_mined
+  smarts: C1CCC([#6:1])CC1>>C1CC([#6:1])CCN1
+  description: "Transform `C1CCC([*:1])CC1 -> C1CC([*:1])CCN1` shifts `pchembl_value`\
+    \ by +2.253 \xB1 0.091 (95% CI [+2.162, +2.345]) across n=3 pairs (top scaffold:\
+    \ `c1cc(CCCOc2cncc(-c3ccc4[nH]ncc4c3)c2)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 2.2533
+  std_delta: 0.0808
+  ci_low: 2.1619
+  ci_high: 2.3448
+  scaffold_context: c1cc(CCCOc2cncc(-c3ccc4[nH]ncc4c3)c2)cc(OCC2CCCCC2)c1
+  lhs: C1CCC([*:1])CC1
+  rhs: C1CC([*:1])CCN1
+- name: mmp_pchembl_value_002
+  category: mmp_mined
+  smarts: Cn1cc([#6:1])cn1>>COc1ncc([#6:1])cc1F
+  description: "Transform `Cn1cc([*:1])cn1 -> COc1ncc([*:1])cc1F` shifts `pchembl_value`\
+    \ by +1.880 \xB1 0.210 (95% CI [+1.670, +2.090]) across n=3 pairs (top scaffold:\
+    \ `O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.88
+  std_delta: 0.1852
+  ci_low: 1.6704
+  ci_high: 2.0896
+  scaffold_context: O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1
+  lhs: Cn1cc([*:1])cn1
+  rhs: COc1ncc([*:1])cc1F
+- name: mmp_pchembl_value_003
+  category: mmp_mined
+  smarts: C1CCC([#6:1])CC1>>Fc1ccc([#6:1])cc1Cl
+  description: "Transform `C1CCC([*:1])CC1 -> Fc1ccc([*:1])cc1Cl` shifts `pchembl_value`\
+    \ by +1.983 \xB1 0.391 (95% CI [+1.593, +2.374]) across n=3 pairs (top scaffold:\
+    \ `c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.9833
+  std_delta: 0.3453
+  ci_low: 1.5926
+  ci_high: 2.3741
+  scaffold_context: c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)CC2)ncn1
+  lhs: C1CCC([*:1])CC1
+  rhs: Fc1ccc([*:1])cc1Cl
+- name: mmp_pchembl_value_004
+  category: mmp_mined
+  smarts: C1CC([#6:1])CCN1>>C1CN(CC[#6:1])C1
+  description: "Transform `C1CC([*:1])CCN1 -> C1CN(CC[*:1])C1` shifts `pchembl_value`\
+    \ by +1.663 \xB1 0.147 (95% CI [+1.516, +1.811]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.6633
+  std_delta: 0.1301
+  ci_low: 1.5161
+  ci_high: 1.8106
+  scaffold_context: c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC([*:1])CCN1
+  rhs: C1CN(CC[*:1])C1
+- name: mmp_pchembl_value_005
+  category: mmp_mined
+  smarts: C1CCC([#6:1])CC1>>Cc1cc([#6:1])ccc1F
+  description: "Transform `C1CCC([*:1])CC1 -> Cc1cc([*:1])ccc1F` shifts `pchembl_value`\
+    \ by +1.703 \xB1 0.292 (95% CI [+1.411, +1.995]) across n=3 pairs (top scaffold:\
+    \ `c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.7033
+  std_delta: 0.2581
+  ci_low: 1.4112
+  ci_high: 1.9954
+  scaffold_context: c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)CC2)ncn1
+  lhs: C1CCC([*:1])CC1
+  rhs: Cc1cc([*:1])ccc1F
+- name: mmp_pchembl_value_006
+  category: mmp_mined
+  smarts: Nc1cc([#6:1])ncn1>>Nc1ncnc([#6:1])c1Cl
+  description: "Transform `Nc1cc([*:1])ncn1 -> Nc1ncnc([*:1])c1Cl` shifts `pchembl_value`\
+    \ by +1.624 \xB1 0.237 (95% CI [+1.387, +1.861]) across n=5 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 5
+  mean_delta: 1.624
+  std_delta: 0.27
+  ci_low: 1.3874
+  ci_high: 1.8606
+  scaffold_context: c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: Nc1cc([*:1])ncn1
+  rhs: Nc1ncnc([*:1])c1Cl
+- name: mmp_pchembl_value_007
+  category: mmp_mined
+  smarts: C1CC([#6:1])CCN1>>C1CCN(CC[#6:1])C1
+  description: "Transform `C1CC([*:1])CCN1 -> C1CCN(CC[*:1])C1` shifts `pchembl_value`\
+    \ by +1.530 \xB1 0.167 (95% CI [+1.363, +1.697]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.53
+  std_delta: 0.1473
+  ci_low: 1.3633
+  ci_high: 1.6967
+  scaffold_context: c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC([*:1])CCN1
+  rhs: C1CCN(CC[*:1])C1
+- name: mmp_pchembl_value_008
+  category: mmp_mined
+  smarts: C1CC([#6:1])CCN1>>C1CCN(CC[#6:1])CC1
+  description: "Transform `C1CC([*:1])CCN1 -> C1CCN(CC[*:1])CC1` shifts `pchembl_value`\
+    \ by +1.597 \xB1 0.303 (95% CI [+1.294, +1.899]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.5967
+  std_delta: 0.2676
+  ci_low: 1.2938
+  ci_high: 1.8995
+  scaffold_context: c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC([*:1])CCN1
+  rhs: C1CCN(CC[*:1])CC1
+- name: mmp_pchembl_value_009
+  category: mmp_mined
+  smarts: OCC[#6:1]>>CC(C)(C)NCC[#6:1]
+  description: "Transform `OCC[*:1] -> CC(C)(C)NCC[*:1]` shifts `pchembl_value` by\
+    \ +1.727 \xB1 0.480 (95% CI [+1.246, +2.207]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.7267
+  std_delta: 0.4245
+  ci_low: 1.2463
+  ci_high: 2.2071
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OCC[*:1]
+  rhs: CC(C)(C)NCC[*:1]
+- name: mmp_pchembl_value_010
+  category: mmp_mined
+  smarts: OC[#6:1]>>CC(C)(C)NC[#6:1]
+  description: "Transform `OC[*:1] -> CC(C)(C)NC[*:1]` shifts `pchembl_value` by +1.727\
+    \ \xB1 0.480 (95% CI [+1.246, +2.207]) across n=3 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.7267
+  std_delta: 0.4245
+  ci_low: 1.2463
+  ci_high: 2.2071
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OC[*:1]
+  rhs: CC(C)(C)NC[*:1]
+- name: mmp_pchembl_value_011
+  category: mmp_mined
+  smarts: Nc1cc([#6:1])ncn1>>Nc1ncnc([#6:1])c1Br
+  description: "Transform `Nc1cc([*:1])ncn1 -> Nc1ncnc([*:1])c1Br` shifts `pchembl_value`\
+    \ by +1.388 \xB1 0.229 (95% CI [+1.159, +1.617]) across n=6 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 6
+  mean_delta: 1.3883
+  std_delta: 0.2863
+  ci_low: 1.1592
+  ci_high: 1.6174
+  scaffold_context: c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: Nc1cc([*:1])ncn1
+  rhs: Nc1ncnc([*:1])c1Br
+- name: mmp_pchembl_value_012
+  category: mmp_mined
+  smarts: OCC[#6:1]>>C1CN(CC[#6:1])C1
+  description: "Transform `OCC[*:1] -> C1CN(CC[*:1])C1` shifts `pchembl_value` by\
+    \ +1.660 \xB1 0.573 (95% CI [+1.087, +2.233]) across n=6 pairs (top scaffold:\
+    \ `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 6
+  mean_delta: 1.66
+  std_delta: 0.7162
+  ci_low: 1.0869
+  ci_high: 2.2331
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OCC[*:1]
+  rhs: C1CN(CC[*:1])C1
+- name: mmp_pchembl_value_013
+  category: mmp_mined
+  smarts: OC[#6:1]>>C1CN(C[#6:1])C1
+  description: "Transform `OC[*:1] -> C1CN(C[*:1])C1` shifts `pchembl_value` by +1.660\
+    \ \xB1 0.573 (95% CI [+1.087, +2.233]) across n=6 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 6
+  mean_delta: 1.66
+  std_delta: 0.7162
+  ci_low: 1.0869
+  ci_high: 2.2331
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OC[*:1]
+  rhs: C1CN(C[*:1])C1
+- name: mmp_pchembl_value_014
+  category: mmp_mined
+  smarts: Cn1cc([#6:1])cn1>>COc1ccc([#6:1])cn1
+  description: "Transform `Cn1cc([*:1])cn1 -> COc1ccc([*:1])cn1` shifts `pchembl_value`\
+    \ by +1.360 \xB1 0.275 (95% CI [+1.085, +1.635]) across n=3 pairs (top scaffold:\
+    \ `O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.36
+  std_delta: 0.2427
+  ci_low: 1.0854
+  ci_high: 1.6346
+  scaffold_context: O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1
+  lhs: Cn1cc([*:1])cn1
+  rhs: COc1ccc([*:1])cn1
+- name: mmp_pchembl_value_015
+  category: mmp_mined
+  smarts: C1CC(C[#6:1])N1>>C1CN(CC[#6:1])C1
+  description: "Transform `C1CC(C[*:1])N1 -> C1CN(CC[*:1])C1` shifts `pchembl_value`\
+    \ by +1.423 \xB1 0.344 (95% CI [+1.078, +1.767]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.4225
+  std_delta: 0.3514
+  ci_low: 1.0781
+  ci_high: 1.7669
+  scaffold_context: c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC(C[*:1])N1
+  rhs: C1CN(CC[*:1])C1
+- name: mmp_pchembl_value_016
+  category: mmp_mined
+  smarts: C1CC([#6:1])N1>>C1CN(C[#6:1])C1
+  description: "Transform `C1CC([*:1])N1 -> C1CN(C[*:1])C1` shifts `pchembl_value`\
+    \ by +1.423 \xB1 0.344 (95% CI [+1.078, +1.767]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.4225
+  std_delta: 0.3514
+  ci_low: 1.0781
+  ci_high: 1.7669
+  scaffold_context: c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC([*:1])N1
+  rhs: C1CN(C[*:1])C1
+- name: mmp_pchembl_value_017
+  category: mmp_mined
+  smarts: NC[#6:1]>>O=C(N[#6:1])c1ccccc1
+  description: "Transform `NC[*:1] -> O=C(N[*:1])c1ccccc1` shifts `pchembl_value`\
+    \ by +1.600 \xB1 0.591 (95% CI [+1.009, +2.191]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2nnc3n2-c2cccnc2Nc2ccccc2-3)cc1`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.6
+  std_delta: 0.522
+  ci_low: 1.0093
+  ci_high: 2.1907
+  scaffold_context: c1ccc(-c2nnc3n2-c2cccnc2Nc2ccccc2-3)cc1
+  lhs: NC[*:1]
+  rhs: O=C(N[*:1])c1ccccc1
+- name: mmp_pchembl_value_018
+  category: mmp_mined
+  smarts: C1CC(C[#6:1])N1>>C1CCN(CC[#6:1])C1
+  description: "Transform `C1CC(C[*:1])N1 -> C1CCN(CC[*:1])C1` shifts `pchembl_value`\
+    \ by +1.238 \xB1 0.242 (95% CI [+0.996, +1.480]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.2375
+  std_delta: 0.2469
+  ci_low: 0.9955
+  ci_high: 1.4795
+  scaffold_context: c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC(C[*:1])N1
+  rhs: C1CCN(CC[*:1])C1
+- name: mmp_pchembl_value_019
+  category: mmp_mined
+  smarts: C1CC([#6:1])N1>>C1CCN(C[#6:1])C1
+  description: "Transform `C1CC([*:1])N1 -> C1CCN(C[*:1])C1` shifts `pchembl_value`\
+    \ by +1.238 \xB1 0.242 (95% CI [+0.996, +1.480]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.2375
+  std_delta: 0.2469
+  ci_low: 0.9955
+  ci_high: 1.4795
+  scaffold_context: c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: C1CC([*:1])N1
+  rhs: C1CCN(C[*:1])C1
+- name: mmp_pchembl_value_020
+  category: mmp_mined
+  smarts: Nc1cc([#6:1])ncn1>>N#Cc1c(N)ncnc1[#6:1]
+  description: "Transform `Nc1cc([*:1])ncn1 -> N#Cc1c(N)ncnc1[*:1]` shifts `pchembl_value`\
+    \ by +1.470 \xB1 0.481 (95% CI [+0.989, +1.951]) across n=5 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 5
+  mean_delta: 1.47
+  std_delta: 0.549
+  ci_low: 0.9888
+  ci_high: 1.9512
+  scaffold_context: c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: Nc1cc([*:1])ncn1
+  rhs: N#Cc1c(N)ncnc1[*:1]
+- name: mmp_pchembl_value_021
+  category: mmp_mined
+  smarts: OCC[#6:1]>>C1CCC(NCC[#6:1])C1
+  description: "Transform `OCC[*:1] -> C1CCC(NCC[*:1])C1` shifts `pchembl_value` by\
+    \ +1.812 \xB1 0.828 (95% CI [+0.984, +2.641]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.8125
+  std_delta: 0.8452
+  ci_low: 0.9842
+  ci_high: 2.6408
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OCC[*:1]
+  rhs: C1CCC(NCC[*:1])C1
+- name: mmp_pchembl_value_022
+  category: mmp_mined
+  smarts: OC[#6:1]>>C1CCC(NC[#6:1])C1
+  description: "Transform `OC[*:1] -> C1CCC(NC[*:1])C1` shifts `pchembl_value` by\
+    \ +1.812 \xB1 0.828 (95% CI [+0.984, +2.641]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.8125
+  std_delta: 0.8452
+  ci_low: 0.9842
+  ci_high: 2.6408
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OC[*:1]
+  rhs: C1CCC(NC[*:1])C1
+- name: mmp_pchembl_value_023
+  category: mmp_mined
+  smarts: FC1CN(CC[#6:1])C1>>C1CCN(CC[#6:1])C1
+  description: "Transform `FC1CN(CC[*:1])C1 -> C1CCN(CC[*:1])C1` shifts `pchembl_value`\
+    \ by +1.383 \xB1 0.415 (95% CI [+0.968, +1.798]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.3833
+  std_delta: 0.3668
+  ci_low: 0.9683
+  ci_high: 1.7984
+  scaffold_context: c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: FC1CN(CC[*:1])C1
+  rhs: C1CCN(CC[*:1])C1
+- name: mmp_pchembl_value_024
+  category: mmp_mined
+  smarts: FC1CN(C[#6:1])C1>>C1CCN(C[#6:1])C1
+  description: "Transform `FC1CN(C[*:1])C1 -> C1CCN(C[*:1])C1` shifts `pchembl_value`\
+    \ by +1.383 \xB1 0.415 (95% CI [+0.968, +1.798]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.3833
+  std_delta: 0.3668
+  ci_low: 0.9683
+  ci_high: 1.7984
+  scaffold_context: c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: FC1CN(C[*:1])C1
+  rhs: C1CCN(C[*:1])C1
+- name: mmp_pchembl_value_025
+  category: mmp_mined
+  smarts: FC1CN([#6:1])C1>>C1CCN([#6:1])C1
+  description: "Transform `FC1CN([*:1])C1 -> C1CCN([*:1])C1` shifts `pchembl_value`\
+    \ by +1.383 \xB1 0.415 (95% CI [+0.968, +1.798]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.3833
+  std_delta: 0.3668
+  ci_low: 0.9683
+  ci_high: 1.7984
+  scaffold_context: c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: FC1CN([*:1])C1
+  rhs: C1CCN([*:1])C1
+- name: mmp_pchembl_value_026
+  category: mmp_mined
+  smarts: NC(=O)[#6:1]>>O=C[#6:1]
+  description: "Transform `NC(=O)[*:1] -> O=C[*:1]` shifts `pchembl_value` by +1.060\
+    \ \xB1 0.118 (95% CI [+0.942, +1.178]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.06
+  std_delta: 0.1039
+  ci_low: 0.9424
+  ci_high: 1.1776
+  scaffold_context: c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: NC(=O)[*:1]
+  rhs: O=C[*:1]
+- name: mmp_pchembl_value_027
+  category: mmp_mined
+  smarts: Cn1cc([#6:1])cn1>>COc1ncc([#6:1])cn1
+  description: "Transform `Cn1cc([*:1])cn1 -> COc1ncc([*:1])cn1` shifts `pchembl_value`\
+    \ by +1.022 \xB1 0.107 (95% CI [+0.915, +1.130]) across n=4 pairs (top scaffold:\
+    \ `O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.0225
+  std_delta: 0.1097
+  ci_low: 0.915
+  ci_high: 1.13
+  scaffold_context: O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1
+  lhs: Cn1cc([*:1])cn1
+  rhs: COc1ncc([*:1])cn1
+- name: mmp_pchembl_value_028
+  category: mmp_mined
+  smarts: Nc1cc([#6:1])ncn1>>C=Cc1c(N)ncnc1[#6:1]
+  description: "Transform `Nc1cc([*:1])ncn1 -> C=Cc1c(N)ncnc1[*:1]` shifts `pchembl_value`\
+    \ by +1.118 \xB1 0.263 (95% CI [+0.855, +1.381]) across n=6 pairs (top scaffold:\
+    \ `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 6
+  mean_delta: 1.1183
+  std_delta: 0.3288
+  ci_low: 0.8552
+  ci_high: 1.3815
+  scaffold_context: c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: Nc1cc([*:1])ncn1
+  rhs: C=Cc1c(N)ncnc1[*:1]
+- name: mmp_pchembl_value_029
+  category: mmp_mined
+  smarts: OCC[#6:1]>>C(C[#6:1])NCC1CC1
+  description: "Transform `OCC[*:1] -> C(C[*:1])NCC1CC1` shifts `pchembl_value` by\
+    \ +1.528 \xB1 0.680 (95% CI [+0.847, +2.208]) across n=4 pairs (top scaffold:\
+    \ `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 4
+  mean_delta: 1.5275
+  std_delta: 0.694
+  ci_low: 0.8474
+  ci_high: 2.2076
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1
+  lhs: OCC[*:1]
+  rhs: C(C[*:1])NCC1CC1
+- name: mmp_pchembl_value_030
+  category: mmp_mined
+  smarts: Fc1ccc([#6:1])cc1>>C=C(C)[#6:1]
+  description: "Transform `Fc1ccc([*:1])cc1 -> C=C(C)[*:1]` shifts `pchembl_value`\
+    \ by +1.123 \xB1 0.283 (95% CI [+0.841, +1.406]) across n=3 pairs (top scaffold:\
+    \ `c1ccc(-c2c[nH]c(C3CCN(c4ncncc4-c4cccc...`)"
+  strategy_tags:
+  - pchembl_value
+  - potency
+  support: 3
+  mean_delta: 1.1233
+  std_delta: 0.2499
+  ci_low: 0.8406
+  ci_high: 1.4061
+  scaffold_context: c1ccc(-c2c[nH]c(C3CCN(c4ncncc4-c4ccccc4)CC3)n2)cc1
+  lhs: Fc1ccc([*:1])cc1
+  rhs: C=C(C)[*:1]

@@ -9,6 +9,8 @@
 - [TRAJECTORY_SCHEMA.md](v2/TRAJECTORY_SCHEMA.md) — Versioned trajectory JSONL/manifest schema and instrumentation API.
 - [FAILURE_TAXONOMY.md](v2/FAILURE_TAXONOMY.md) — Agent failure taxonomy, baseline rates, cited excerpts, and Phase 4B before/after remediation results.
 - [SEARCH_ARCHITECTURE.md](v2/SEARCH_ARCHITECTURE.md) — ChemStore indexing architecture, C/AVX2 vs. NumPy benchmarks (T0–T2), and unrun T4 sharding design.
+- [REPLAY_RESULTS.md](v2/REPLAY_RESULTS.md) — Phase 6 retrospective ChEMBL_37 AKT1 replay (5 seeds, pool + de novo + MMP ablation, threats to validity).
+- [DESIGN_RULES.md](v2/DESIGN_RULES.md) — Top mined AKT1 prior-split matched molecular pair design rules with support counts and 95% CIs.
 
 ## User & Developer Guides
 

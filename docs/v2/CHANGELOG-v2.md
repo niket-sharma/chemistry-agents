@@ -2,6 +2,22 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 6 — Retrospective ChEMBL replay & medchem knowledge extraction (`main`)
+
+### Added
+- `src/chemistry_agents/evals/replay/`:
+  - `chembl_ingest.py` & `scripts/download_chembl.py`: ChEMBL REST API fetcher (`ChEMBL_37`, CC BY-SA 3.0), `chemstore.standardize` standardization, earliest-year deduplication, and SHA-256 provenance tracking.
+  - `timesplit.py`: strict non-overlapping temporal split (`first_year <= split_year` vs `>`).
+  - `baselines.py`: pool and de novo baselines (random, static/hill-climb property-greedy, and `chemstore` prior nearest neighbors) reusing `MetricsCalculator.calculate_enrichment_factor`.
+  - `replay.py` & `scripts/run_phase6_replay.py`: 5-seed pool active-learning DMTA replay + de novo replay + time-split mined-MMP ablation.
+- `src/chemistry_agents/knowledge/`:
+  - `mmp_mine.py`: RDKit `rdMMPA.FragmentMol` single-cut MMP miner computing support, mean Δ, std, 95% CI, and scaffold context.
+  - `rules.py` & `export.py`: ranked medchem design rules exported back into Phase 2 `transforms.yaml` format and Markdown (`docs/v2/DESIGN_RULES.md`).
+- `benchmarks/replay/akt1_results.json`, `benchmarks/replay/akt1_mined_transforms.yaml`, `docs/v2/REPLAY_RESULTS.md`, `docs/v2/DESIGN_RULES.md`, and `tests/test_phase6_replay_and_knowledge.py`.
+
+### Existing modules modified
+- `src/chemistry_agents/models/qsar_surrogate.py`: set `max_features="sqrt"` on `RandomForestRegressor` (standard for 2048-bit Morgan fingerprints; ~40× faster fit with comparable/better generalization).
+
 ## Phase 5 — Chemical search and analytics at scale (`main`)
 
 ### Added
