@@ -2,6 +2,19 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 1 — Trajectory instrumentation (`v2/phase-1-telemetry`)
+
+### Added
+- `src/chemistry_agents/telemetry/schema.py`: versioned (`SCHEMA_VERSION = "1.0"`) `ToolCall`, `Step`, and `RunManifest` dataclasses with bounded JSON serialization (`summarize_value`).
+- `src/chemistry_agents/telemetry/chem.py`: `canonical()`, `is_valid_smiles()`, and `inchikey()` RDKit identity primitives with suppressed stderr noise.
+- `src/chemistry_agents/telemetry/recorder.py`: crash-safe append-only `TrajectoryRecorder` (`start_run`, `step`, `record_tool_call`, `finish_run`), `ContextVar` active recorder lookup, and `load_trajectory()`.
+- `src/chemistry_agents/telemetry/instrument.py`: `@traced_tool` decorator and idempotent recursive `wrap_agent()` covering `BaseChemistryAgent`, `PubChemTool`, `LAMMPSTool`, `SimulationAICoupler`, and `DomainSpecificChemistryAgent` without modifying `agents/` or `tools/`.
+- `docs/v2/TRAJECTORY_SCHEMA.md`: complete schema and instrumentation specification.
+- `tests/test_telemetry.py`: round-trip, crash-resilience, canonical SMILES, real `UnitOperationsAgent` run, recursive `DrugDiscoveryAgent` wrapping, tool wrapping, and decorator tests.
+
+### Existing modules modified
+- None (`git diff --stat v2-main -- src/chemistry_agents/agents src/chemistry_agents/tools` is empty).
+
 ## Phase 0 — Hygiene and CI baseline (`v2/phase-0-hygiene-ci`)
 
 ### Repository organization
