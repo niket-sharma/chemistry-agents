@@ -2,6 +2,19 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 4 & 4B — Agent-level evaluation harness and remediation (`main`)
+
+### Added
+- `src/chemistry_agents/evals/taxonomy.py`: 10-category failure taxonomy (`invalid_generation`, `hallucinated_property`, `ignored_constraint`, `premature_convergence`, `budget_exhaustion`, `tool_error`, `routing_error`, `scorer_mismatch`, `route_break`, `nondeterminism`), `CheckFailure`, `CheckResult`, and `aggregate_taxonomy()`.
+- `src/chemistry_agents/evals/checks.py`: deterministic trajectory checks (`smiles_validity`, `tool_argument_fidelity`, `tool_errors`, `scorer_identity`, `constraint_respect`, `budget_honesty`, `no_phantom_properties`, `route_integrity`, `convergence_and_budget`, `determinism`) reporting offending `step_index` pointers.
+- `src/chemistry_agents/evals/routing_eval.py` and `data/evals/routing_v1.jsonl`: 120-query balanced routing benchmark (with canary string `CANARY:chemistry-agents-routing-eval-v1-do-not-train`) computing accuracy, per-class P/R/F1, and confusion matrix.
+- `src/chemistry_agents/evals/runner.py` & `run.py`: CLI `python -m chemistry_agents.evals.run --runs ... --out ...` emitting `summary.json` and `summary.md`, exiting non-zero and printing failing `step_index` on any failed check.
+- `docs/v2/FAILURE_TAXONOMY.md`: baseline Phase 4 failure rates, cited trajectory/routing excerpts, root-cause analysis, and Phase 4B before/after comparison.
+- `tests/test_evals.py`: clean + sabotaged trajectory tests covering all checks, CLI exit codes, and routing eval.
+
+### Existing modules modified (Phase 4B remediation)
+- `src/chemistry_agents/agents/intelligent_chemberta_agent.py`: fixed case-sensitivity bug in `task_patterns` (`logS`/`LD50`/`IC50`/`EC50` never matched `query.lower()`), replaced bare substring matching with word-boundary regex (eliminating false positives like `active` inside `reactive`), and expanded medicinal-chemistry/ADMET domain vocabulary; routing regression accuracy on `routing_v1.jsonl` (n=120) improved from 74.17% (89/120) to 100.0% (120/120).
+
 ## Phase 3 — DMTA loop orchestrator (`main`)
 
 ### Added

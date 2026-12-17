@@ -6,6 +6,8 @@
 - [DECISIONS.md](v2/DECISIONS.md) — Architecture Decision Records (ADRs).
 - [BLOCKERS.md](v2/BLOCKERS.md) — Recorded blockers and security/audit checks.
 - [DATA_PROVENANCE.md](v2/DATA_PROVENANCE.md) — External dataset licences, versions, access dates, and checksums.
+- [TRAJECTORY_SCHEMA.md](v2/TRAJECTORY_SCHEMA.md) — Versioned trajectory JSONL/manifest schema and instrumentation API.
+- [FAILURE_TAXONOMY.md](v2/FAILURE_TAXONOMY.md) — Agent failure taxonomy, baseline rates, cited excerpts, and Phase 4B before/after remediation results.
 
 ## User & Developer Guides
 

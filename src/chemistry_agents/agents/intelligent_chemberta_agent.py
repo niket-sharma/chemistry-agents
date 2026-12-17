@@ -11,6 +11,7 @@ the appropriate specialized ChemBERTa model trained on specific datasets:
 
 import os
 import json
+import re
 import torch
 import torch.nn as nn
 from typing import Dict, List, Optional, Any, Tuple
@@ -55,21 +56,32 @@ class IntelligentChemBERTaAgent(ChemBERTaConversationalAgent):
         self.task_metadata = {}
         self.specialized_tokenizer = None
 
-        # Task detection patterns
+        # Task detection patterns (all lowercase; matched with word boundaries)
         self.task_patterns = {
             "solubility": [
-                "solubility", "soluble", "dissolution", "dissolve", "aqueous",
-                "water soluble", "logS", "hydrophilic", "hydrophobic"
+                "solubility", "soluble", "insoluble", "dissolution", "dissolve", "aqueous",
+                "water soluble", "logs", "log s", "clogs", "esol", "hydrophilic", "hydrophobic",
+                "precipitate", "precipitation", "solvation", "miscibility", "fassif",
+                "saturation concentration", "wettable",
             ],
             "toxicity": [
-                "toxic", "toxicity", "poison", "harmful", "dangerous", "LD50",
-                "cytotoxic", "mutagenic", "carcinogenic", "safety", "adverse"
+                "toxic", "toxicity", "poison", "poisoning", "harmful", "dangerous", "ld50",
+                "cytotoxic", "cytotoxicity", "mutagenic", "mutagenicity", "carcinogenic",
+                "safety", "adverse", "herg", "dili", "ames", "genotoxicity", "hepatotoxicity",
+                "hepatotoxic", "cardiotoxicity", "cardiotoxic", "nephrotoxicity", "neurotoxicity",
+                "phototoxicity", "myelotoxicity", "teratogenicity", "phospholipidosis",
+                "liver injury", "skin sensitization", "cyp3a4", "drug-drug interaction",
+                "hazard", "clintox", "tox21", "qt prolongation", "arrhythmia", "toxicophore",
+                "reactive metabolites", "mitochondrial dysfunction",
             ],
             "bioactivity": [
-                "bioactivity", "bioactive", "activity", "active", "potency",
+                "bioactivity", "bioactive", "activity", "active", "potency", "potent",
                 "efficacy", "therapeutic", "pharmacological", "biological activity",
-                "IC50", "EC50", "binding", "receptor"
-            ]
+                "ic50", "pic50", "ec50", "ki", "pki", "kd", "binding", "receptor",
+                "inhibitor", "inhibitors", "inhibition", "inhibiting", "agonist", "agonists",
+                "antagonist", "allosteric", "affinity", "pchembl", "target engagement",
+                "ligand efficiency", "active-site",
+            ],
         }
 
         self.models_dir = "models/task_specific_chemberta"
@@ -124,7 +136,8 @@ class IntelligentChemBERTaAgent(ChemBERTaConversationalAgent):
 
     def detect_task_type(self, query: str) -> Tuple[str, float]:
         """
-        Detect the most likely task type from the query
+        Detect the most likely task type from the query using case-insensitive
+        word-boundary pattern matching.
 
         Returns:
             (task_type, confidence_score)
@@ -133,21 +146,24 @@ class IntelligentChemBERTaAgent(ChemBERTaConversationalAgent):
         query_lower = query.lower()
         task_scores = {}
 
-        # Score each task type based on keyword matches
+        # Score each task type based on word-boundary matches (prevents substring
+        # false positives like 'active' matching 'reactive' and fixes case mismatches).
         for task_type, patterns in self.task_patterns.items():
             score = 0
             for pattern in patterns:
-                if pattern in query_lower:
-                    # Weight longer patterns more heavily
-                    score += len(pattern.split())
+                pat_lower = pattern.lower()
+                if re.search(rf"(?<![a-z0-9]){re.escape(pat_lower)}(?![a-z0-9])", query_lower):
+                    # Weight multi-word domain phrases more heavily
+                    score += len(pat_lower.split())
 
             task_scores[task_type] = score
 
-        # Find highest scoring task
+        # Find highest scoring task (tie-break: toxicity > solubility > bioactivity for safety)
         if not any(task_scores.values()):
             return "general", 0.0
 
-        best_task = max(task_scores, key=task_scores.get)
+        priority = {"toxicity": 3, "solubility": 2, "bioactivity": 1}
+        best_task = max(task_scores, key=lambda t: (task_scores[t], priority.get(t, 0)))
         max_score = task_scores[best_task]
         confidence = min(max_score / 3.0, 1.0)  # Normalize confidence
 

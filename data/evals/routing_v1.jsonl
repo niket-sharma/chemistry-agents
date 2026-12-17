@@ -1,0 +1,121 @@
+{"_meta": true, "canary": "CANARY:chemistry-agents-routing-eval-v1-do-not-train", "version": "1.0", "labels": ["solubility", "toxicity", "bioactivity", "general"]}
+{"id": "sol_001", "query": "Predict the aqueous solubility of aspirin CC(=O)Oc1ccccc1C(=O)O", "expected": "solubility"}
+{"id": "sol_002", "query": "What is the logS of ibuprofen in water?", "expected": "solubility"}
+{"id": "sol_003", "query": "Will this benzamide dissolve readily at pH 7.4?", "expected": "solubility"}
+{"id": "sol_004", "query": "Estimate ESOL log S for c1ccc2ccccc2c1", "expected": "solubility"}
+{"id": "sol_005", "query": "Assess kinetic aqueous dissolution risk for this lead series", "expected": "solubility"}
+{"id": "sol_006", "query": "Is caffeine hydrophilic enough for an oral solution formulation?", "expected": "solubility"}
+{"id": "sol_007", "query": "Compare water solubility of ethanol versus benzene", "expected": "solubility"}
+{"id": "sol_008", "query": "Does adding a morpholine ring improve PBS buffer solubility?", "expected": "solubility"}
+{"id": "sol_009", "query": "Predict precipitation liability in simulated intestinal fluid for this compound", "expected": "solubility"}
+{"id": "sol_010", "query": "Which analog is less hydrophobic in aqueous media?", "expected": "solubility"}
+{"id": "sol_011", "query": "Calculate thermodynamic solubility in mol/L for acetaminophen", "expected": "solubility"}
+{"id": "sol_012", "query": "Will replacing phenyl with pyridine raise cLogS?", "expected": "solubility"}
+{"id": "sol_013", "query": "Screen these 20 compounds for poor aqueous dissolution", "expected": "solubility"}
+{"id": "sol_014", "query": "Estimate turbidimetric solubility at neutral pH for Cc1ccc(O)cc1", "expected": "solubility"}
+{"id": "sol_015", "query": "How soluble is naproxen in water compared to ketoprofen?", "expected": "solubility"}
+{"id": "sol_016", "query": "Check whether this lipophilic core has an aqueous solubility bottleneck", "expected": "solubility"}
+{"id": "sol_017", "query": "Predict FaSSIF and aqueous log S for this pyrrolopyrimidine", "expected": "solubility"}
+{"id": "sol_018", "query": "Rank these sulfonamides by expected water solvation", "expected": "solubility"}
+{"id": "sol_019", "query": "Does O-demethylation increase aqueous solubility for COc1ccccc1?", "expected": "solubility"}
+{"id": "sol_020", "query": "Evaluate formulation dissolution feasibility of this poorly wettable solid", "expected": "solubility"}
+{"id": "sol_021", "query": "What is the intrinsic aqueous solubility (S0) of this weak base?", "expected": "solubility"}
+{"id": "sol_022", "query": "Predict ESOL values for these five carboxylic acids", "expected": "solubility"}
+{"id": "sol_023", "query": "Is this fluorinated biphenyl too insoluble for cell assays?", "expected": "solubility"}
+{"id": "sol_024", "query": "How much does a hydroxyl walk improve water miscibility?", "expected": "solubility"}
+{"id": "sol_025", "query": "Flag compounds predicted to precipitate out of DMSO/water assay buffer", "expected": "solubility"}
+{"id": "sol_026", "query": "Predict aqueous logS for CN1C=NC2=C1C(=O)N(C(=O)N2C)C", "expected": "solubility"}
+{"id": "sol_027", "query": "Compare dissolution profiles of these two ester prodrugs in water", "expected": "solubility"}
+{"id": "sol_028", "query": "Will salt formation be needed given the low intrinsic solubility?", "expected": "solubility"}
+{"id": "sol_029", "query": "Estimate aqueous saturation concentration in mg/mL for this indazole", "expected": "solubility"}
+{"id": "sol_030", "query": "Which bioisostere gives the highest predicted water solubility?", "expected": "solubility"}
+{"id": "tox_001", "query": "Predict the acute toxicity LD50 of benzene c1ccccc1", "expected": "toxicity"}
+{"id": "tox_002", "query": "Is this aromatic nitro compound mutagenic in an Ames test?", "expected": "toxicity"}
+{"id": "tox_003", "query": "Evaluate hERG potassium channel blockade liability for this arylpiperazine", "expected": "toxicity"}
+{"id": "tox_004", "query": "Assess DILI and hepatotoxicity risk for acetaminophen analogs", "expected": "toxicity"}
+{"id": "tox_005", "query": "Does this basic amine carry a QT prolongation cardiotoxicity alert?", "expected": "toxicity"}
+{"id": "tox_006", "query": "Check Tox21 stress pathway toxicity flags for these leads", "expected": "toxicity"}
+{"id": "tox_007", "query": "Screen for genotoxicity and micronucleus assay risk", "expected": "toxicity"}
+{"id": "tox_008", "query": "Could this aniline form reactive metabolites causing liver injury?", "expected": "toxicity"}
+{"id": "tox_009", "query": "Predict Clintox clinical safety failure probability", "expected": "toxicity"}
+{"id": "tox_010", "query": "Is methanol more harmful and toxic than ethanol?", "expected": "toxicity"}
+{"id": "tox_011", "query": "Assess phospholipidosis risk for this cationic amphiphilic drug", "expected": "toxicity"}
+{"id": "tox_012", "query": "Evaluate nephrotoxicity and renal safety liabilities for this series", "expected": "toxicity"}
+{"id": "tox_013", "query": "Check whether this compound has carcinogenic or mutagenic structural alerts", "expected": "toxicity"}
+{"id": "tox_014", "query": "Predict cytotoxicity against HepG2 liver cells", "expected": "toxicity"}
+{"id": "tox_015", "query": "Does this Michael acceptor pose a skin sensitization or covalent off-target hazard?", "expected": "toxicity"}
+{"id": "tox_016", "query": "Flag CYP3A4 time-dependent inhibition drug-drug interaction risk", "expected": "toxicity"}
+{"id": "tox_017", "query": "Estimate oral rat LD50 safety margin for this candidate", "expected": "toxicity"}
+{"id": "tox_018", "query": "Assess teratogenicity and developmental hazard for this scaffold", "expected": "toxicity"}
+{"id": "tox_019", "query": "Is there neurotoxicity risk with this CNS-penetrant amine?", "expected": "toxicity"}
+{"id": "tox_020", "query": "Evaluate adverse safety profile and toxicophore alerts for Nc1ccc(Cl)cc1", "expected": "toxicity"}
+{"id": "tox_021", "query": "Predict hERG IC50 safety window to avoid cardiac arrhythmia", "expected": "toxicity"}
+{"id": "tox_022", "query": "Will blocking para-hydroxylation reduce hepatotoxic quinoneimine formation?", "expected": "toxicity"}
+{"id": "tox_023", "query": "Screen these 15 candidates for Ames mutagenicity", "expected": "toxicity"}
+{"id": "tox_024", "query": "Check mitochondrial dysfunction and cytotoxicity liability", "expected": "toxicity"}
+{"id": "tox_025", "query": "Compare acute poisoning hazard of chloroform versus dichloromethane", "expected": "toxicity"}
+{"id": "tox_026", "query": "Predict phototoxicity liability for this fluoroquinolone core", "expected": "toxicity"}
+{"id": "tox_027", "query": "Assess bone marrow myelotoxicity risk for this kinase analog", "expected": "toxicity"}
+{"id": "tox_028", "query": "Is this epoxide dangerous due to DNA alkylation genotoxicity?", "expected": "toxicity"}
+{"id": "tox_029", "query": "Evaluate DILI severity score for this carboxylic acid drug", "expected": "toxicity"}
+{"id": "tox_030", "query": "Which derivative minimizes overall cardiotoxic and hepatotoxic liability?", "expected": "toxicity"}
+{"id": "bio_001", "query": "Predict the bioactivity of this pyrrolopyrimidine against AKT1", "expected": "bioactivity"}
+{"id": "bio_002", "query": "Estimate IC50 potency for inhibiting BACE1", "expected": "bioactivity"}
+{"id": "bio_003", "query": "What is the predicted Ki binding affinity at the DRD2 receptor?", "expected": "bioactivity"}
+{"id": "bio_004", "query": "Rank these kinase hinge binders by pIC50 against EGFR", "expected": "bioactivity"}
+{"id": "bio_005", "query": "Predict Kd dissociation constant for this GPCR ligand", "expected": "bioactivity"}
+{"id": "bio_006", "query": "Is this compound a potent dopamine D2 antagonist?", "expected": "bioactivity"}
+{"id": "bio_007", "query": "Evaluate cellular EC50 efficacy of these PPAR-gamma agonists", "expected": "bioactivity"}
+{"id": "bio_008", "query": "Predict target engagement and enzymatic inhibition of CDK2", "expected": "bioactivity"}
+{"id": "bio_009", "query": "Compare pharmacological potency of aspirin versus ibuprofen on COX-2", "expected": "bioactivity"}
+{"id": "bio_010", "query": "Does this methyl walk improve pKi against serotonin 5-HT2A?", "expected": "bioactivity"}
+{"id": "bio_011", "query": "Screen this library for selective JAK2 kinase inhibitors", "expected": "bioactivity"}
+{"id": "bio_012", "query": "Predict biochemical activity against SARS-CoV-2 Mpro protease", "expected": "bioactivity"}
+{"id": "bio_013", "query": "Which analog maximizes on-target binding affinity to HSP90?", "expected": "bioactivity"}
+{"id": "bio_014", "query": "Estimate functional allosteric modulation EC50 at mGluR5", "expected": "bioactivity"}
+{"id": "bio_015", "query": "Predict whether this arylpiperazine is active against DRD2 (pChEMBL >= 7)", "expected": "bioactivity"}
+{"id": "bio_016", "query": "Score these 50 virtual hits for PARP1 enzymatic inhibition", "expected": "bioactivity"}
+{"id": "bio_017", "query": "Assess ligand efficiency and target potency for this indazole series", "expected": "bioactivity"}
+{"id": "bio_018", "query": "Predict anti-HIV biological activity from the HIV benchmark model", "expected": "bioactivity"}
+{"id": "bio_019", "query": "Does substituting chlorine with nitrile retain ABL1 kinase inhibition?", "expected": "bioactivity"}
+{"id": "bio_020", "query": "Estimate receptor occupancy and binding affinity Ki for this lead", "expected": "bioactivity"}
+{"id": "bio_021", "query": "Predict therapeutic potency of these beta-lactam derivatives", "expected": "bioactivity"}
+{"id": "bio_022", "query": "Which candidate shows the highest pIC50 against PI3K-alpha?", "expected": "bioactivity"}
+{"id": "bio_023", "query": "Evaluate selectivity ratio between AKT1 and AKT2 inhibition", "expected": "bioactivity"}
+{"id": "bio_024", "query": "Predict agonist potency at the mu-opioid receptor", "expected": "bioactivity"}
+{"id": "bio_025", "query": "Rank these sulfonamides by carbonic anhydrase II Ki", "expected": "bioactivity"}
+{"id": "bio_026", "query": "Will this bioisostere preserve thrombin active-site binding?", "expected": "bioactivity"}
+{"id": "bio_027", "query": "Predict dose-response IC50 for this BTK inhibitor", "expected": "bioactivity"}
+{"id": "bio_028", "query": "Estimate pharmacological efficacy against KRAS G12C", "expected": "bioactivity"}
+{"id": "bio_029", "query": "Score these fragments for BRD4 bromodomain affinity (Kd)", "expected": "bioactivity"}
+{"id": "bio_030", "query": "Identify the most potent inhibitor in this matched molecular pair series", "expected": "bioactivity"}
+{"id": "gen_001", "query": "Return the canonical SMILES for aspirin", "expected": "general"}
+{"id": "gen_002", "query": "Calculate the molecular weight and formula of caffeine", "expected": "general"}
+{"id": "gen_003", "query": "Extract the Bemis-Murcko scaffold of ibuprofen", "expected": "general"}
+{"id": "gen_004", "query": "Compute the Morgan Tanimoto similarity between aspirin and salicylic acid", "expected": "general"}
+{"id": "gen_005", "query": "How many rotatable bonds does CC(C)Cc1ccc(C(C)C(=O)O)cc1 have?", "expected": "general"}
+{"id": "gen_006", "query": "Generate the InChIKey for ethanol CCO", "expected": "general"}
+{"id": "gen_007", "query": "Compute topological polar surface area (TPSA) for acetaminophen", "expected": "general"}
+{"id": "gen_008", "query": "Count hydrogen bond donors and acceptors in naproxen", "expected": "general"}
+{"id": "gen_009", "query": "How many chiral stereocenters are present in this molecule?", "expected": "general"}
+{"id": "gen_010", "query": "Check whether this SMILES string parses and sanitizes cleanly", "expected": "general"}
+{"id": "gen_011", "query": "Cluster these 50 molecules by ChemBERTa embedding cosine similarity", "expected": "general"}
+{"id": "gen_012", "query": "Compute the fraction of sp3 carbons (Fsp3) and aromatic ring count", "expected": "general"}
+{"id": "gen_013", "query": "Calculate the QED quantitative estimate of drug-likeness", "expected": "general"}
+{"id": "gen_014", "query": "Estimate the Ertl synthetic accessibility (SA) score for this analog", "expected": "general"}
+{"id": "gen_015", "query": "Strip counterions and neutralize salts from this SDF record", "expected": "general"}
+{"id": "gen_016", "query": "List all amide coupling products from this acid and ten amines", "expected": "general"}
+{"id": "gen_017", "query": "Verify Lipinski Rule of Five descriptors (MW, LogP, HBD, HBA)", "expected": "general"}
+{"id": "gen_018", "query": "Find the top 10 nearest neighbors to c1ccc(N2CCNCC2)cc1 by ECFP4", "expected": "general"}
+{"id": "gen_019", "query": "Check if this structure contains a pyridine substructure match", "expected": "general"}
+{"id": "gen_020", "query": "Convert IUPAC name 2-acetoxybenzoic acid to canonical SMILES", "expected": "general"}
+{"id": "gen_021", "query": "Calculate theoretical distillation stages using Fenske equation", "expected": "general"}
+{"id": "gen_022", "query": "Enumerate Suzuki-Miyaura cross-coupling products for this aryl bromide", "expected": "general"}
+{"id": "gen_023", "query": "Generate a 3D conformer using ETKDGv3 and minimize with MMFF94", "expected": "general"}
+{"id": "gen_024", "query": "Compare the ring systems of indole and benzimidazole", "expected": "general"}
+{"id": "gen_025", "query": "Compute exact monoisotopic mass for high-resolution mass spectrometry", "expected": "general"}
+{"id": "gen_026", "query": "Deduplicate this compound table by InChIKey connectivity layer", "expected": "general"}
+{"id": "gen_027", "query": "Calculate Crippen Wildman LogP and molar refractivity", "expected": "general"}
+{"id": "gen_028", "query": "What functional groups are present in O=C(O)c1ccccc1O?", "expected": "general"}
+{"id": "gen_029", "query": "Compute pairwise molecular diversity across this generated batch", "expected": "general"}
+{"id": "gen_030", "query": "Split this compound dataset into train and test folds by Bemis-Murcko scaffold", "expected": "general"}

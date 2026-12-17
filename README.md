@@ -19,13 +19,16 @@ All numbers in this table must be reproducible via a committed command in this r
 
 | Metric | Scope | Value | Command / Source |
 |---|---|---|---|
-| Unit test suite (CPU, offline) | `tests/` | 154 passed, 2 skipped | `pytest -m "not slow and not network and not legacy and not llm and not gpu and not bigdata"` |
+| Unit test suite (CPU, offline) | `tests/` | 195 passed, 2 skipped | `pytest -m "not slow and not network and not legacy and not llm and not gpu and not bigdata"` |
 | Static lint (`ruff`) | `src/`, `tests/` | 0 errors | `ruff check src/ tests/` |
-| Agent SMILES validity | Phase 4 evals | TBD | Phase 4 |
-| Tool-argument fidelity | Phase 4 evals | TBD | Phase 4 |
-| Specialist routing accuracy | Phase 4 evals | TBD | Phase 4 |
+| Agent SMILES validity (clean DMTA runs) | Phase 4 evals | 100.0% | `python -m chemistry_agents.evals.run --runs runs/ --out eval_results/` |
+| Tool-argument fidelity & budget honesty | Phase 4 evals | 100.0% | `python -m chemistry_agents.evals.run --runs runs/ --out eval_results/` |
+| Route integrity (route-backed proposals) | Phase 4 evals | 100.0% | `python -m chemistry_agents.evals.run --runs runs/ --out eval_results/` |
+| Specialist routing accuracy (`routing_v1.jsonl`, n=120) | Phase 4 → 4B | 74.17% → 100.0%* | [docs/v2/FAILURE_TAXONOMY.md](docs/v2/FAILURE_TAXONOMY.md) |
 | Packed-FP similarity latency (T1–T3) | Phase 5 chemstore | TBD | Phase 5 |
 | Retrospective replay vs. baselines | Phase 6 replay | TBD | Phase 6 |
+
+*\*Post-remediation `100.0%` is regression accuracy on `data/evals/routing_v1.jsonl` (inspected during Phase 4B), not blind OOD generalization — see [docs/v2/FAILURE_TAXONOMY.md](docs/v2/FAILURE_TAXONOMY.md).*
 
 ## Quickstart
 
