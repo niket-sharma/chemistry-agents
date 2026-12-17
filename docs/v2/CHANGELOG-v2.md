@@ -2,6 +2,19 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 8 — Release criteria and regression gates (`main`)
+
+### Added
+- `data/evals/smoke/dmta_smoke.yaml`: fast 2-cycle deterministic DMTA smoke config (~3s on CPU, offline, `$0.00`).
+- `configs/release_criteria.yaml`: declared beta release thresholds, each traced to measured Phase 4–7 baselines (SMILES validity `>= 0.99`, tool fidelity `== 1.0`, budget honesty `== 1.0`, route integrity `== 1.0`, routing accuracy `>= 0.95`, determinism `pass`, loop cost `<= $0.10`, ChemStore T0 p95 `<= 1.0 ms` C / `<= 45.0 ms` NumPy CI, and required production model cards).
+- `src/chemistry_agents/evals/gate.py`: executable release-criteria gate (`python -m chemistry_agents.evals.gate`) emitting `gate_report.json` and `gate_summary.md` and exiting non-zero with per-criterion failure messages on any regression.
+- `.github/workflows/evals.yml`: PR/push smoke release gate with automated PR summary comment + nightly fuller evaluation & trend history workflow (`eval_results/history/YYYY-MM-DD/`).
+- `docs/v2/RELEASE_CRITERIA.md`: beta criteria, explicit scope boundaries, per-agent/per-model human-oversight matrix, and re-baselining Change Protocol.
+- `tests/test_release_gate.py`: verifies clean pass (9/9 criteria, exit 0) and proves regression blocking on deliberately degraded metrics and injected non-deterministic scorers (exit 1 with readable failure reasons).
+
+### Existing modules modified
+- None.
+
 ## Phase 7 — MLOps and model lifecycle (`main`)
 
 ### Added

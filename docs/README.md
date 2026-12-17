@@ -13,6 +13,7 @@
 - [DESIGN_RULES.md](v2/DESIGN_RULES.md) — Top mined AKT1 prior-split matched molecular pair design rules with support counts and 95% CIs.
 - [MLOPS.md](v2/MLOPS.md) — Phase 7 MLOps lifecycle, versioned registry, drift/AD monitoring thresholds, human-gated retraining runbook, and containerized serving.
 - [model_cards/solubility-1.0.0.md](v2/model_cards/solubility-1.0.0.md) and [model_cards/toxicity-1.0.0.md](v2/model_cards/toxicity-1.0.0.md) — Generated production model cards with held-out scaffold metrics and 95% bootstrap CIs.
+- [RELEASE_CRITERIA.md](v2/RELEASE_CRITERIA.md) — Phase 8 declared beta release criteria, human-oversight table per agent/model, and re-baselining change protocol.
 
 ## User & Developer Guides
 

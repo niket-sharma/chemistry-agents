@@ -1,0 +1,56 @@
+# Fast deterministic DMTA smoke campaign for CI release-gate evaluation (Phase 8)
+# Runs 2 cycles (~2s on CPU, offline, $0.00 cost) and is executed twice to verify determinism.
+
+target_id: "akt1_smoke"
+starting_series:
+  - "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1"
+  - "Nc1ncnc2[nH]ccc12"
+
+objectives:
+  - property_name: "qed"
+    direction: "maximize"
+    low: 0.35
+    high: 0.90
+    weight: 1.5
+    hard_min: 0.25
+
+  - property_name: "solubility"
+    direction: "maximize"
+    low: -5.5
+    high: -1.5
+    weight: 1.2
+    hard_min: -6.5
+
+  - property_name: "sa_score"
+    direction: "minimize"
+    low: 1.5
+    high: 5.0
+    weight: 1.0
+    hard_max: 5.5
+
+max_cycles: 2
+n_proposals_per_cycle: 8
+oracle_budget: 80
+cost_budget_usd: 0.10
+review_mode: "auto"
+patience_cycles: 2
+seed: 0
+runs_dir: "runs"
+
+designer_mix:
+  rdkit_transforms: 0.6
+  synthesizable: 0.4
+
+constraints:
+  mw_range: [120.0, 520.0]
+  logp_range: [-1.0, 5.0]
+  tpsa_range: [20.0, 140.0]
+  hbd_max: 5
+  hba_max: 10
+  rotbonds_max: 8
+  exclude_pains: true
+  exclude_reos: false
+  require_route: false
+
+enable_3d_strain_check: false
+top_k_validate: 2

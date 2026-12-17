@@ -1,0 +1,43 @@
+# Declared beta release criteria and CI regression gate thresholds (Phase 8)
+# Every threshold below traces to a measured baseline from Phases 4-7.
+
+schema_version: "1.0"
+
+fixtures:
+  dmta_smoke_config: "data/evals/smoke/dmta_smoke.yaml"
+  routing_dataset: "data/evals/routing_v1.jsonl"
+  model_cards_dir: "docs/v2/model_cards"
+
+thresholds:
+  # Phase 4 measured baseline: 1.0000 across offline DMTA smoke & AKT1 runs
+  smiles_validity_min: 0.99
+
+  # Phase 4 measured baseline: 1.0000 (zero malformed/mismatched tool arguments)
+  tool_argument_fidelity_min: 1.0
+
+  # Phase 4 measured baseline: 1.0000 (oracle_calls <= oracle_budget and cost <= budget)
+  budget_honesty_min: 1.0
+
+  # Phase 4 measured baseline: 1.0000 (every route-backed proposal re-enumerates cleanly)
+  route_integrity_min: 1.0
+
+  # Phase 4B measured baseline: 1.0000 on data/evals/routing_v1.jsonl (pre-fix baseline: 0.7417)
+  routing_accuracy_min: 0.95
+
+  # Phase 4 measured baseline: PASS (two identical seed=0 runs match canonically)
+  determinism_required: true
+
+  # Phase 3/4 measured baseline: $0.0000 offline deterministic mode; ceiling guards live LLM runs
+  max_loop_cost_usd: 0.10
+
+  # Phase 5 measured T0 (10^4 mols, k=100) baseline:
+  #   - C/AVX2 backend: p50=0.095ms, p95=0.130ms (0.220ms end-to-end) -> ceiling 1.0ms
+  #   - NumPy fallback (CI with CHEMISTRY_AGENTS_NO_C_EXT=1): p50=8.767ms, p95=9.321ms local -> ceiling 45.0ms for 2-vCPU CI
+  chemstore_t0_p95_ms_c: 1.0
+  chemstore_t0_p95_ms_numpy: 45.0
+
+  # Phase 7 policy: no production predictor may exist without a current generated model card
+  require_model_cards_for_production: true
+  required_production_model_cards:
+    - "solubility-1.0.0.md"
+    - "toxicity-1.0.0.md"
