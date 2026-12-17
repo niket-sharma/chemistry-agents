@@ -1,0 +1,106 @@
+name: Scheduled Model Retraining (Human-Gated)
+
+on:
+  schedule:
+    # Weekly on Monday at 06:00 UTC (dry-run by default)
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      config:
+        description: "Pipeline YAML config to retrain"
+        required: true
+        default: "configs/pipelines/solubility.yaml"
+        type: choice
+        options:
+          - configs/pipelines/solubility.yaml
+          - configs/pipelines/toxicity.yaml
+      seed:
+        description: "Deterministic training seed"
+        required: false
+        default: "0"
+        type: string
+      dry_run:
+        description: "Dry-run mode (generates candidate metrics & PR markdown without opening a PR)"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  retrain:
+    name: Retrain candidate & diff vs production
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install CPU dependencies
+        env:
+          CHEMISTRY_AGENTS_NO_C_EXT: "1"
+        run: |
+          python -m pip install --upgrade pip
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu \
+            torch numpy pandas scikit-learn rdkit scipy pyyaml requests joblib \
+            pyarrow hnswlib mlflow-skinny fastapi uvicorn httpx pytest
+          pip install --no-deps -e .
+
+      - name: Run human-gated retraining check (never auto-promotes)
+        id: retrain
+        env:
+          PIPELINE_CONFIG: ${{ inputs.config || 'configs/pipelines/solubility.yaml' }}
+          TRAIN_SEED: ${{ inputs.seed || '0' }}
+          DRY_RUN: ${{ inputs.dry_run != false && 'true' || 'false' }}
+        run: |
+          # Build baseline production reference locally first so the diff is meaningful on clean runners
+          python -m chemistry_agents.mlops.pipeline \
+            --config "${PIPELINE_CONFIG}" \
+            --seed 0 \
+            --registry-dir /tmp/retrain_registry \
+            --model-cards-dir /tmp/retrain_baseline_cards \
+            --promote production > /dev/null
+
+          # Train candidate in dev stage only (NEVER auto-promoted)
+          python -m chemistry_agents.mlops.retrain \
+            --config "${PIPELINE_CONFIG}" \
+            --seed "${TRAIN_SEED}" \
+            --registry-dir /tmp/retrain_registry \
+            --model-cards-dir docs/v2/model_cards \
+            --trigger-reason "${{ github.event_name }}" \
+            --out-pr-md /tmp/retrain_pr_body.md
+
+          cat /tmp/retrain_pr_body.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Run MLOps verification tests
+        run: pytest tests/test_mlops.py -q
+
+      - name: Upload candidate model card & PR report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: retrain-candidate-report
+          path: |
+            /tmp/retrain_pr_body.md
+            docs/v2/model_cards/
+
+      - name: Open review PR (only when dry_run=false; never auto-merges or auto-promotes)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == false }}
+        uses: peter-evans/create-pull-request@v6
+        with:
+          # Note: PRs created with GITHUB_TOKEN do not automatically trigger on:pull_request CI workflows.
+          # Re-run CI via workflow_dispatch or configure a repo PAT if automatic PR checks are desired.
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: mlops/retrain-candidate
+          title: "mlops: scheduled retraining candidate (human review required)"
+          body-path: /tmp/retrain_pr_body.md
+          commit-message: "mlops: add retraining candidate model card and metric diff"
+          add-paths: |
+            docs/v2/model_cards/

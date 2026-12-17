@@ -148,7 +148,7 @@ data/building_blocks/
 datasets/
 checkpoints/
 logs/
-models/
+/models/
 runs/
 trained_models/
 test_models/

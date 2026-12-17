@@ -25,13 +25,13 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: "pip"
 
-      - name: Install core + eval/chemstore dependencies (CPU-only, no C extension required)
+      - name: Install core + eval/chemstore/mlops dependencies (CPU-only, no C extension required)
         env:
           CHEMISTRY_AGENTS_NO_C_EXT: "1"
         run: |
           python -m pip install --upgrade pip
           pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-core.txt
-          pip install pyarrow hnswlib pytest pytest-cov ruff
+          pip install pyarrow hnswlib mlflow-skinny fastapi uvicorn httpx pytest pytest-cov ruff
           pip install --no-deps --no-build-isolation -e .
 
       - name: Verify package imports
@@ -52,3 +52,30 @@ jobs:
         with:
           name: coverage-py${{ matrix.python-version }}
           path: coverage.xml
+
+  docker-smoke:
+    name: Docker serving smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build CPU serving image
+        run: docker build -t chemistry-agents-serve:ci .
+
+      - name: Smoke test /health and /predict endpoints
+        run: |
+          docker run -d --rm --name ca-smoke -p 8000:8000 chemistry-agents-serve:ci
+          trap "docker stop ca-smoke || true" EXIT
+          for i in $(seq 1 20); do
+            if curl -sf http://127.0.0.1:8000/health; then
+              break
+            fi
+            sleep 1
+          done
+          echo ""
+          curl -sf http://127.0.0.1:8000/health | grep -q '"status":"ok"'
+          curl -sf -X POST http://127.0.0.1:8000/predict \
+            -H "Content-Type: application/json" \
+            -d '{"smiles":"CC(=O)Oc1ccccc1C(=O)O"}' | grep -q '"prediction"'

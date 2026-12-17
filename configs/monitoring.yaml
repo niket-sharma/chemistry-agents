@@ -1,0 +1,22 @@
+# Production predictor monitoring thresholds (Phase 7)
+# Consumed by chemistry_agents.mlops.monitoring.MonitoringThresholds
+
+thresholds:
+  # Population Stability Index (PSI) on predicted values vs training reference:
+  # <0.10 negligible shift, 0.15 warning, >=0.25 actionable distribution shift.
+  prediction_psi_warn: 0.15
+  prediction_psi_alert: 0.25
+
+  # PSI on physicochemical input descriptors (MW, LogP, TPSA) vs training reference.
+  descriptor_psi_alert: 0.25
+
+  # Fraction of incoming molecules whose Bemis-Murcko scaffold was absent from training.
+  novel_scaffold_rate_alert: 0.70
+
+  # Per-call applicability domain floor: Morgan (r=2, 2048-bit) max Tanimoto to training set.
+  # Molecules below 0.30 are flagged out-of-domain and carry a low-confidence warning in gated mode.
+  ad_min_tanimoto: 0.30
+
+alerts:
+  output_dir: runs/monitoring_alerts
+  gated_low_confidence_warning: true

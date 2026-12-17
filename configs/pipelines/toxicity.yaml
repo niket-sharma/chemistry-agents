@@ -1,0 +1,27 @@
+# Reproducible QSAR toxicity-risk predictor training pipeline (Phase 7)
+model_name: toxicity
+version: "1.0.0"
+task_type: classification
+estimator: random_forest
+n_estimators: 60
+ad_tanimoto_threshold: 0.30
+val_frac: 0.10
+test_frac: 0.20
+seed: 0
+
+data:
+  source: curated_offline_toxicity
+  n_molecules: 360
+
+registry_dir: models/registry
+model_cards_dir: docs/v2/model_cards
+
+intended_use: >-
+  Early-stage medicinal chemistry hazard triage combining structural alerts (PAINS/REOS) and
+  lipophilicity/TPSA liability (Pfizer 3/75 rule proxy) to deprioritize high-risk analogs.
+out_of_scope: >-
+  Preclinical safety assessment, regulatory toxicology filings, organ-specific toxicity prediction,
+  or replacement of in vitro/in vivo toxicology assays.
+oversight_requirement: >-
+  Mandatory toxicologist / medicinal chemist review for any flagged compound; negative predictions
+  do NOT establish safety.

@@ -1,0 +1,26 @@
+# Reproducible QSAR solubility predictor training pipeline (Phase 7)
+model_name: solubility
+version: "1.0.0"
+task_type: regression
+estimator: random_forest
+n_estimators: 60
+ad_tanimoto_threshold: 0.30
+val_frac: 0.10
+test_frac: 0.20
+seed: 0
+
+data:
+  source: curated_offline_esol
+  n_molecules: 360
+
+registry_dir: models/registry
+model_cards_dir: docs/v2/model_cards
+
+intended_use: >-
+  Early-stage aqueous solubility (logS proxy) triage and prioritization inside offline DMTA loops
+  for small drug-like organic molecules within the Bemis-Murcko scaffold training domain.
+out_of_scope: >-
+  Formulation development, polymorph/salt solubility estimation, or wet-lab assay replacement.
+oversight_requirement: >-
+  Medicinal chemist review required before synthesis commitment; out-of-domain predictions
+  (max_train_tanimoto < 0.30) must be verified experimentally.

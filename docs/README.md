@@ -11,6 +11,8 @@
 - [SEARCH_ARCHITECTURE.md](v2/SEARCH_ARCHITECTURE.md) — ChemStore indexing architecture, C/AVX2 vs. NumPy benchmarks (T0–T2), and unrun T4 sharding design.
 - [REPLAY_RESULTS.md](v2/REPLAY_RESULTS.md) — Phase 6 retrospective ChEMBL_37 AKT1 replay (5 seeds, pool + de novo + MMP ablation, threats to validity).
 - [DESIGN_RULES.md](v2/DESIGN_RULES.md) — Top mined AKT1 prior-split matched molecular pair design rules with support counts and 95% CIs.
+- [MLOPS.md](v2/MLOPS.md) — Phase 7 MLOps lifecycle, versioned registry, drift/AD monitoring thresholds, human-gated retraining runbook, and containerized serving.
+- [model_cards/solubility-1.0.0.md](v2/model_cards/solubility-1.0.0.md) and [model_cards/toxicity-1.0.0.md](v2/model_cards/toxicity-1.0.0.md) — Generated production model cards with held-out scaffold metrics and 95% bootstrap CIs.
 
 ## User & Developer Guides
 

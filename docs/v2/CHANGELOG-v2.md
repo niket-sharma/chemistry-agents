@@ -2,6 +2,26 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 7 — MLOps and model lifecycle (`main`)
+
+### Added
+- `src/chemistry_agents/mlops/`:
+  - `registry.py`: local-first versioned `ModelRegistry` with MLflow tracking mirror (`sqlite:///` or local file store via `MLFLOW_TRACKING_URI`), `model@stage` / `model@version` resolution, backward-compatible path loading, and hard gate rejecting `production` promotion without a model card.
+  - `pipeline.py`: deterministic end-to-end Bemis–Murcko scaffold-split training pipeline (`python -m chemistry_agents.mlops.pipeline`) using `ModelEvaluator` + 200-sample bootstrap 95% CIs and training reference snapshot generation.
+  - `model_card.py`: Markdown model card generator (`docs/v2/model_cards/<model>-<version>.md`).
+  - `monitoring.py`: `ModelMonitor` computing prediction PSI, descriptor PSI (MW/LogP/TPSA), novel scaffold rate, alert records, and per-call `chemstore` Tanimoto applicability domain with gated `low_confidence_warning`.
+  - `retrain.py`: human-gated retraining candidate builder emitting Markdown metric-diff PR bodies (`auto_promoted=False`, never mutates live production).
+  - `serve.py`: minimal FastAPI `/health` and `/predict` service for registered predictors.
+- `configs/monitoring.yaml`, `configs/pipelines/{solubility.yaml,toxicity.yaml}`.
+- `docs/v2/MLOPS.md` and generated model cards `docs/v2/model_cards/{solubility-1.0.0.md,toxicity-1.0.0.md}` (reproducible from `--seed 0`: solubility `RMSE=0.2770`, `R²=0.8398`; toxicity `ROC-AUC=0.9868`, `F1=0.9342`).
+- `Dockerfile` (CPU-only FastAPI predictor image) and `.github/workflows/retrain.yml` (weekly dry-run cron + `workflow_dispatch`, human-gated PR only).
+- `tests/test_mlops.py` (reproducibility, registry round-trip & card gate, drift/AD detection, non-promoting retrain, FastAPI `/health` & `/predict`).
+
+### Existing modules modified
+- `.gitignore`: anchored `/models/` to repo root so `src/chemistry_agents/models/qsar_surrogate.py` is tracked while runtime `models/registry/` artifacts remain ignored.
+- `src/chemistry_agents/models/qsar_surrogate.py`: added to git tracking and updated `QSARSurrogateAgent.load_model()` to transparently resolve `model_name@stage` registry specs via `ModelRegistry` while preserving direct filesystem path loading.
+- `.github/workflows/ci.yml`: added `mlflow-skinny fastapi uvicorn httpx` to CI test job and added `docker-smoke` job building `Dockerfile` and hitting `/health` and `/predict`.
+
 ## Phase 6 — Retrospective ChEMBL replay & medchem knowledge extraction (`main`)
 
 ### Added
