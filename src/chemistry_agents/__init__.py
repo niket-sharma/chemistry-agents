@@ -6,12 +6,17 @@ CPU-optimized with API integration support
 __version__ = "0.1.0"
 __author__ = "Chemistry Agents Team"
 
+import logging
+import sys
+
+_logger = logging.getLogger(__name__)
+
 # Core models and agents
 try:
     from .models import MolecularPropertyPredictor
     _MODELS_AVAILABLE = True
 except ImportError as e:
-    print(f"Warning: Some models unavailable due to missing dependencies: {e}")
+    _logger.debug("Some models unavailable due to missing dependencies: %s", e)
     _MODELS_AVAILABLE = False
 
 from .agents import PropertyPredictionAgent, SolubilityAgent, ToxicityAgent, DrugDiscoveryAgent, UnitOperationsAgent
@@ -67,10 +72,8 @@ if _API_AVAILABLE:
         "HuggingFaceInferenceAPI"
     ])
 
-# CPU optimization message
-import sys
+# CPU optimization status (logged at debug level to avoid polluting stdout)
 if 'torch' in sys.modules:
     import torch
     if not torch.cuda.is_available():
-        print("Chemistry Agents: CPU mode enabled")
-        print("For faster performance, see CPU_OPTIMIZATION_GUIDE.md")
+        _logger.debug("Chemistry Agents: CPU mode enabled (see docs/CPU_OPTIMIZATION_GUIDE.md)")

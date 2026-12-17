@@ -27,7 +27,7 @@ class TestProjectStructure:
             'src/chemistry_agents/utils/__init__.py',
             'src/chemistry_agents/utils/api_integration.py',
             'configs/cpu_config.json',
-            'CPU_OPTIMIZATION_GUIDE.md'
+            'docs/CPU_OPTIMIZATION_GUIDE.md'
         ]
         
         for file_path in required_files:
@@ -50,7 +50,7 @@ class TestProjectStructure:
     
     def test_optimization_guide_exists(self):
         """Test that optimization guide exists and has content"""
-        guide_path = project_root / 'CPU_OPTIMIZATION_GUIDE.md'
+        guide_path = project_root / 'docs' / 'CPU_OPTIMIZATION_GUIDE.md'
         
         assert guide_path.exists()
         
@@ -153,7 +153,7 @@ class TestTestInfrastructure:
             'test_api_integration.py',
             'test_agent_integration.py',
             'test_cloud_training.py',
-            'conftest.py.bak',
+            'conftest.py',
             'test_runner.py'
         ]
         

@@ -112,14 +112,15 @@ class TestGoogleColabIntegration:
         assert target_prop in notebook_json
         assert "fine_tune_transformer.py" in notebook_json
     
-    @patch('chemistry_agents.utils.api_integration.google.colab')
-    def test_colab_environment_detection_positive(self, mock_colab):
+    def test_colab_environment_detection_positive(self):
         """Test positive detection of Colab environment"""
-        # Mock successful import
-        mock_colab.return_value = Mock()
-        
-        result = GoogleColabIntegration.is_colab_environment()
-        assert result == True
+        import sys
+        mock_google = Mock()
+        mock_colab = Mock()
+        mock_google.colab = mock_colab
+        with patch.dict(sys.modules, {'google': mock_google, 'google.colab': mock_colab}):
+            result = GoogleColabIntegration.is_colab_environment()
+            assert result == True
     
     def test_colab_environment_detection_negative(self):
         """Test negative detection of Colab environment"""
@@ -189,7 +190,7 @@ class TestAzureMLIntegration:
         assert "instance_type" in compute
         
         # Should specify GPU instance
-        assert "gpu" in compute["instance_type"].lower() or "nc" in compute["instance_type"]
+        assert "gpu" in compute["instance_type"].lower() or "nc" in compute["instance_type"].lower()
 
 
 class TestCloudTrainingManager:

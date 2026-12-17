@@ -123,7 +123,8 @@ class TestHuggingFaceInferenceAPI:
     @patch('requests.post')
     def test_api_request_failure(self, mock_post):
         """Test handling of API request failures"""
-        mock_post.side_effect = Exception("Network error")
+        import requests
+        mock_post.side_effect = requests.exceptions.RequestException("Network error")
         
         api = HuggingFaceInferenceAPI(api_key="test_key")
         results = api.predict_text_classification(["CCO"])
@@ -235,15 +236,18 @@ class TestGoogleColabIntegration:
         assert "test_property" in notebook_text
         assert "colab" in notebook_text.lower()
     
-    @patch('chemistry_agents.utils.api_integration.google.colab')
-    def test_colab_environment_detection(self, mock_colab):
+    def test_colab_environment_detection(self):
         """Test detection of Google Colab environment"""
-        # Mock successful import of google.colab
-        assert GoogleColabIntegration.is_colab_environment() == True
+        import sys
+        mock_google = Mock()
+        mock_colab = Mock()
+        mock_google.colab = mock_colab
+        with patch.dict(sys.modules, {'google': mock_google, 'google.colab': mock_colab}):
+            assert GoogleColabIntegration.is_colab_environment() == True
     
     def test_non_colab_environment_detection(self):
         """Test detection when not in Google Colab"""
-        with patch('chemistry_agents.utils.api_integration.google.colab', side_effect=ImportError):
+        with patch('builtins.__import__', side_effect=ImportError):
             assert GoogleColabIntegration.is_colab_environment() == False
 
 
@@ -393,9 +397,10 @@ class TestAPIErrorHandling:
     @patch('requests.post')
     def test_api_rate_limit_handling(self, mock_post):
         """Test handling of API rate limits"""
+        import requests
         mock_response = Mock()
         mock_response.status_code = 429  # Rate limit exceeded
-        mock_response.raise_for_status.side_effect = Exception("Rate limit exceeded")
+        mock_response.raise_for_status.side_effect = requests.exceptions.HTTPError("Rate limit exceeded")
         mock_post.return_value = mock_response
         
         api = HuggingFaceInferenceAPI(api_key="test_key")

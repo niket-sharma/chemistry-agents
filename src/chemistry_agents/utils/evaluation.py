@@ -8,8 +8,6 @@ from sklearn.metrics import (
     roc_auc_score, confusion_matrix, classification_report
 )
 from scipy.stats import pearsonr, spearmanr
-import matplotlib.pyplot as plt
-import seaborn as sns
 import logging
 
 class ModelEvaluator:

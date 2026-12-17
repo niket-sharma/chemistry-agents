@@ -132,8 +132,8 @@ class GoogleColabIntegration:
                     "cell_type": "code",
                     "source": [
                         "# Install chemistry-agents\n",
-                        "!pip install chemistry-agents torch transformers rdkit-pypi\n",
-                        "!git clone https://github.com/yourusername/chemistry-agents.git\n",
+                        "!pip install chemistry-agents torch transformers rdkit\n",
+                        "!git clone https://github.com/niket-sharma/chemistry-agents.git\n",
                         "%cd chemistry-agents"
                     ]
                 },
@@ -252,7 +252,9 @@ class APIModelWrapper:
             # Extract predictions (this is a simplified example)
             predictions = []
             for result in results:
-                if isinstance(result, list) and result:
+                if isinstance(result, dict):
+                    predictions.append(result.get('score', 0.0))
+                elif isinstance(result, list) and result and isinstance(result[0], dict):
                     # Take the score of the first prediction
                     predictions.append(result[0].get('score', 0.0))
                 else:

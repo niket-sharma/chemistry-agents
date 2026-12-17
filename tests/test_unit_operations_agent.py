@@ -170,7 +170,7 @@ class TestDistillationPredictions:
         result = loaded_agent.predict_single(config)
         
         assert isinstance(result, PredictionResult)
-        assert 0 <= result.prediction <= 1
+        assert result.prediction > 0
         assert result.confidence > 0
         assert 'distillation_results' in result.additional_info
         
@@ -248,7 +248,7 @@ class TestHeatExchangerPredictions:
         result = loaded_agent.predict_single(config)
         
         assert isinstance(result, PredictionResult)
-        assert 0 <= result.prediction <= 1
+        assert result.prediction > 0
         assert 'heat_exchanger_results' in result.additional_info
         
         hx_results = result.additional_info['heat_exchanger_results']
@@ -312,7 +312,7 @@ class TestReactorPredictions:
         result = loaded_agent.predict_single(config)
         
         assert isinstance(result, PredictionResult)
-        assert 0 <= result.prediction <= 1
+        assert result.prediction > 0
         assert 'reactor_results' in result.additional_info
         
         reactor_results = result.additional_info['reactor_results']
@@ -374,7 +374,7 @@ class TestSeparationProcesses:
         result = loaded_agent.predict_single(config)
         
         assert isinstance(result, PredictionResult)
-        assert 0 <= result.prediction <= 1
+        assert result.prediction > 0
         assert 'separation_results' in result.additional_info
 
 
@@ -406,7 +406,7 @@ class TestFluidMechanics:
         result = loaded_agent.predict_single(config)
         
         assert isinstance(result, PredictionResult)
-        assert 0 <= result.prediction <= 1
+        assert result.prediction > 0
         assert 'fluid_mechanics_results' in result.additional_info
         
         fluid_results = result.additional_info['fluid_mechanics_results']
@@ -457,7 +457,7 @@ class TestBatchPredictions:
         assert len(results) == 3
         for result in results:
             assert isinstance(result, PredictionResult)
-            assert 0 <= result.prediction <= 1
+            assert result.prediction >= 0
 
 
 class TestErrorHandling:

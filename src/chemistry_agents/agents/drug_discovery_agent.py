@@ -149,9 +149,9 @@ class DrugDiscoveryAgent(BaseChemistryAgent):
             veber_compliant = tpsa <= 140 and rotatable_bonds <= 10
             
             # Ghose Filter
-            ghose_compliant = (160 <= mw <= 480 and 
-                             -0.4 <= logp <= 5.6 and 
-                             20 <= mw/hba <= 70 and
+            ghose_compliant = (160 <= mw <= 480 and
+                             -0.4 <= logp <= 5.6 and
+                             hba > 0 and 20 <= mw / hba <= 70 and
                              aromatic_rings >= 1)
             
             # Muegge Rules
@@ -415,7 +415,7 @@ class DrugDiscoveryAgent(BaseChemistryAgent):
         
         # Solubility
         solubility_pred = additional_info.get("solubility", {}).get("prediction")
-        if solubility_pred and solubility_pred < targets.get("min_solubility", -3):
+        if solubility_pred is not None and solubility_pred < targets.get("min_solubility", -3):
             needs["solubility"] = {
                 "current": solubility_pred,
                 "target": targets["min_solubility"],

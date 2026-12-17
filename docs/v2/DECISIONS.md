@@ -1,0 +1,27 @@
+# Architecture Decision Records (ADRs)
+
+Short entries documenting non-obvious design choices in v2.
+
+## ADR-001: Python >=3.10 and `rdkit` over `rdkit-pypi`
+- **Date:** 2026-12-16
+- **Context:** `pyproject.toml` listed Python `>=3.8` with exact pinned versions (`torch==2.4.0`, `rdkit==2024.3.3`) while `requirements-core.txt` and `setup.py` specified `rdkit-pypi`, which is unmaintained and lacks wheels on modern Python versions.
+- **Decision:** Standardize on Python `>=3.10` (CI matrix `3.10` and `3.12`), replace `rdkit-pypi` with `rdkit`, and use compatible `>=` ranges in `pyproject.toml`.
+- **Consequence:** Clean CPU installs on Python 3.10–3.12 via `pip` and `uv` without version deadlocks when adding v2 extras.
+
+## ADR-002: Single source of package metadata in `pyproject.toml`
+- **Date:** 2026-12-16
+- **Context:** `setup.py` and `pyproject.toml` had drifted dependencies and metadata.
+- **Decision:** Keep all package metadata in `pyproject.toml` and reduce `setup.py` to a minimal shim reserved exclusively for Phase 5's optional C extension (`_tanimoto.c`).
+- **Consequence:** No metadata drift; optional C compilation remains easy to hook in Phase 5.
+
+## ADR-003: Blocking-only `ruff` rules on legacy modules in Phase 0
+- **Date:** 2026-12-16
+- **Context:** Legacy modules contain dozens of unused imports; refactoring all existing agents would violate Plan Rule 3 ("Do not rewrite working code").
+- **Decision:** Configure `[tool.ruff.lint]` with blocking syntax/undefined-name checks (`E9, F63, F7, F82`) repository-wide in Phase 0, and enforce stricter style/import hygiene on all newly added v2 packages.
+- **Consequence:** CI immediately catches real breakage while keeping Phase 0 diffs minimal and reviewable.
+
+## ADR-004: Reproducible QSAR surrogates (Phase 2.5) and LLM adapter before DMTA/Replay
+- **Date:** 2026-12-16
+- **Context:** Pre-v2 audit confirmed `PropertyPredictionAgent._predict_transformer()` outputs `tanh(mean(embedding))` with no trained head and `ChemistryLLMAgent` makes no live LLM calls.
+- **Decision:** Introduce a deterministic Morgan-FP QSAR surrogate (`BaseChemistryAgent` subclass supporting scaffold and temporal splits) and a minimal `LLMClient` adapter (with deterministic offline mock) in Phase 2/2.5 before running Phase 3 DMTA loops and Phase 6 retrospective replays.
+- **Consequence:** Closed-loop DMTA and time-split replay run against real, calibrated, non-leaky predictors rather than placeholder outputs.

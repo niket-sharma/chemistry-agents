@@ -30,8 +30,11 @@ class TestCPUConfiguration:
         
     def test_device_setup_prioritizes_cpu(self):
         """Test that device setup prioritizes CPU even when GPU is available"""
-        # Import the function we want to test
-        from chemistry_agents.scripts.fine_tune_transformer import setup_device
+        import sys
+        scripts_path = os.path.join(os.path.dirname(__file__), '..', 'scripts')
+        if scripts_path not in sys.path:
+            sys.path.insert(0, scripts_path)
+        from fine_tune_transformer import setup_device
         
         # Test auto device selection (should default to CPU)
         device = setup_device('auto')
@@ -45,14 +48,17 @@ class TestCPUConfiguration:
 class TestAgentCPUIntegration:
     """Test agent integration with CPU optimizations"""
     
-    @patch('chemistry_agents.models.transformer_model.AutoModel')
-    @patch('chemistry_agents.models.transformer_model.AutoTokenizer')
+    @patch('transformers.AutoModel')
+    @patch('transformers.AutoTokenizer')
     def test_agent_loads_on_cpu(self, mock_tokenizer, mock_model, cpu_config):
         """Test that agent loads properly on CPU"""
         # Mock the model and tokenizer
-        mock_tokenizer.from_pretrained.return_value = Mock()
+        mock_tok_instance = Mock()
+        mock_tok_instance.vocab_size = 600
+        mock_tokenizer.from_pretrained.return_value = mock_tok_instance
         mock_model_instance = Mock()
-        mock_model_instance.config.hidden_size = 768
+        mock_model_instance.to.return_value = mock_model_instance
+        mock_model_instance.config.hidden_size = 384
         mock_model.from_pretrained.return_value = mock_model_instance
         
         agent = PropertyPredictionAgent(
@@ -66,18 +72,19 @@ class TestAgentCPUIntegration:
     
     def test_cpu_thread_optimization(self, cpu_config):
         """Test that CPU thread optimization is applied"""
-        original_threads = torch.get_num_threads()
-        
         with patch('torch.set_num_threads') as mock_set_threads:
             agent = PropertyPredictionAgent(
                 config=cpu_config,
                 model_type="neural_network"
             )
             
+            mock_model = Mock()
+            mock_model.to.return_value = mock_model
             # Mock the feature extractor and model loading
             with patch.object(agent, 'feature_extractor'):
-                with patch('chemistry_agents.models.molecular_predictor.MolecularPropertyPredictor'):
-                    agent.load_model()
+                with patch('chemistry_agents.agents.property_prediction_agent.MolecularPropertyPredictor') as mock_pred:
+                    mock_pred.load_model.return_value = mock_model
+                    agent.load_model("mock_model.pt")
                     
                     # Should have called set_num_threads if CPU optimization is enabled
                     if cpu_config.cpu_optimization:
@@ -149,11 +156,10 @@ class TestCPUPerformanceFeatures:
         cpu_config.batch_size = 2
         
         agent = PropertyPredictionAgent(config=cpu_config)
+        agent.is_loaded = True
         
         # Mock the prediction methods
-        with patch.object(agent, 'predict_single') as mock_predict:
-            mock_predict.return_value = Mock(prediction=0.5, confidence=0.8)
-            
+        with patch.object(agent, '_predict_batch_impl', return_value=[Mock(prediction=0.5, confidence=0.8)] * 4):
             # Should handle small batches without issues
             results = agent.predict_batch(sample_smiles[:4])
             assert len(results) == 4
@@ -172,8 +178,8 @@ class TestCPUErrorHandling:
                 # Force a CUDA device error
                 agent.config.device = 'cuda'
                 with patch('torch.device', side_effect=RuntimeError("CUDA not available")):
-                    agent.load_model()
-            except:
+                    agent.load_model("mock_model.pt")
+            except RuntimeError:
                 pass
             
             # Should log helpful message about using CPU

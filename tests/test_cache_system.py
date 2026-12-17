@@ -402,9 +402,9 @@ class TestPerformanceProfiler:
             return x * 2
 
         result = profiler.profile_operation(
-            operation_name="test_op",
-            func=test_function,
-            5
+            "test_op",
+            test_function,
+            5,
         )
 
         assert result == 10
