@@ -25,12 +25,14 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: "pip"
 
-      - name: Install core dependencies (CPU-only PyTorch)
+      - name: Install core + eval/chemstore dependencies (CPU-only, no C extension required)
+        env:
+          CHEMISTRY_AGENTS_NO_C_EXT: "1"
         run: |
           python -m pip install --upgrade pip
           pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-core.txt
-          pip install pytest pytest-cov ruff
-          pip install --no-deps -e .
+          pip install pyarrow hnswlib pytest pytest-cov ruff
+          pip install --no-deps --no-build-isolation -e .
 
       - name: Verify package imports
         run: |

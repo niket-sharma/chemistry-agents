@@ -10,6 +10,7 @@ This module provides specialized tools that allow LLMs to:
 from .pubchem_tool import PubChemTool, query_pubchem
 from .lammps_tool import LAMMPSTool, run_molecular_dynamics
 from .simulation_ai_coupling import SimulationAICoupler
+from .chemstore_tool import ChemStoreTool
 
 __all__ = [
     "PubChemTool",
@@ -17,4 +18,5 @@ __all__ = [
     "LAMMPSTool",
     "run_molecular_dynamics",
     "SimulationAICoupler",
+    "ChemStoreTool",
 ]

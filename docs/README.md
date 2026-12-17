@@ -8,6 +8,7 @@
 - [DATA_PROVENANCE.md](v2/DATA_PROVENANCE.md) — External dataset licences, versions, access dates, and checksums.
 - [TRAJECTORY_SCHEMA.md](v2/TRAJECTORY_SCHEMA.md) — Versioned trajectory JSONL/manifest schema and instrumentation API.
 - [FAILURE_TAXONOMY.md](v2/FAILURE_TAXONOMY.md) — Agent failure taxonomy, baseline rates, cited excerpts, and Phase 4B before/after remediation results.
+- [SEARCH_ARCHITECTURE.md](v2/SEARCH_ARCHITECTURE.md) — ChemStore indexing architecture, C/AVX2 vs. NumPy benchmarks (T0–T2), and unrun T4 sharding design.
 
 ## User & Developer Guides
 

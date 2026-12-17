@@ -2,6 +2,29 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 5 — Chemical search and analytics at scale (`main`)
+
+### Added
+- `src/chemistry_agents/chemstore/`:
+  - `standardize.py`: deterministic, idempotent RDKit molecular standardization (largest organic fragment, salt stripping, neutralization, optional tautomer canonicalization, canonical SMILES + InChIKey).
+  - `distributed.py`: `ChunkExecutor` (single-process for CI, `ProcessPoolExecutor` locally, optional guarded Dask backend).
+  - `ingest.py`: streaming, resumable chunked SMILES/CSV/TSV/SDF ingestion to Snappy Parquet shards (with JSONL fallback) and SHA-256 provenance manifest.
+  - `fpstore.py`: packed 2048-bit Morgan fingerprint store (`256 B/mol`, `uint64[32]`) with `np.memmap` support and Parquet sidecar.
+  - `_tanimoto.c` & `tanimoto.py`: zero-copy C Tanimoto top-k min-heap kernel (GIL-released, `__builtin_popcountll` + optional AVX2 SIMD nibble-LUT popcount) with chunked NumPy fallback; measured **69–97× speedup** over NumPy at T0–T2.
+  - `substructure.py`: RDKit `SubstructLibrary` (`CachedTrustedSmilesMolHolder` + `PatternHolder`) reporting prescreen selectivity.
+  - `vectorstore.py`: `HNSWVectorStore` (`hnswlib` cosine ANN with exact NumPy fallback and `measure_recall_at_k()`).
+  - `query.py`: unified `ChemStore.search(query, mode={similarity, substructure, embedding}, k, threshold, filters)`.
+- `src/chemistry_agents/tools/chemstore_tool.py`: traced, strictly offline `ChemStoreTool`.
+- `scripts/build_index.py`: resumable index builder CLI.
+- `benchmarks/chemstore/run_benchmarks.py` & `benchmarks/chemstore/results.json`: reproducible T0/T1/T2 benchmarks (plus opt-in T3).
+- `docs/v2/SEARCH_ARCHITECTURE.md`: architecture, hardware specs, measured T0–T2 numbers, and unrun T4 sharding design + cloud cost estimate.
+- `tests/test_chemstore.py`: standardization idempotence (>1,000 molecules), C vs NumPy 10k exact agreement + fallback test, substructure + prescreen selectivity, HNSW `recall@100 >= 0.95` on 10k, offline `ChemStoreTool` socket-blocked test, and DMTA wiring test.
+
+### Existing modules modified
+- `setup.py`: added optional `OptionalBuildExt` building `chemistry_agents.chemstore._tanimoto` (portable `-O3` default, `-march=native` opt-in via `CHEMISTRY_AGENTS_NATIVE=1`, degrades cleanly to NumPy fallback on compile failure or `CHEMISTRY_AGENTS_NO_C_EXT=1`).
+- `src/chemistry_agents/tools/__init__.py`: exported `ChemStoreTool`.
+- `src/chemistry_agents/loop/orchestrator.py`: added optional `chemstore` novelty filter in `design` and SAR neighbor lookup in `analyze`.
+
 ## Phase 4 & 4B — Agent-level evaluation harness and remediation (`main`)
 
 ### Added

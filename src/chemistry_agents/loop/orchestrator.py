@@ -197,9 +197,11 @@ class DMTALoop:
         designers: Optional[Dict[str, Designer]] = None,
         predictors: Optional[Dict[str, PredictorFn]] = None,
         lead_advisor: Optional[DrugDiscoveryAgent] = None,
+        chemstore: Optional[Any] = None,
     ) -> None:
         self.config = config
         self.lead_advisor = lead_advisor
+        self.chemstore = chemstore
         self.designers: Dict[str, Designer] = designers or self._default_designers()
         self.predictors: Dict[str, PredictorFn] = {
             **builtin_property_predictors(),
@@ -580,6 +582,8 @@ class DMTALoop:
                 )
                 for p in props:
                     if p.smiles not in cycle_seen:
+                        if self.chemstore is not None and self.chemstore.is_known(p.smiles):
+                            continue
                         cycle_seen.add(p.smiles)
                         cycle_proposals.append(p)
 
@@ -653,6 +657,14 @@ class DMTALoop:
                     sum(r.aggregate_desirability for r in front) / len(front) if front else 0.0
                 )
                 sar_summary = self._extract_sar_summary(new_records, all_compounds)
+                neighbor_context: Dict[str, Any] = {}
+                if self.chemstore is not None and front:
+                    top_smi = front[0].smiles
+                    nns = self.chemstore.nearest_neighbors(top_smi, k=3, threshold=0.3)
+                    neighbor_context = {
+                        "query_smiles": top_smi,
+                        "neighbors": [{"smiles": h.smiles, "score": round(h.score, 4)} for h in nns],
+                    }
                 handle.set_outputs(
                     {
                         "config_hash": cfg_hash,
@@ -663,6 +675,7 @@ class DMTALoop:
                         "hypervolume_delta": hv_delta,
                         "mean_front_desirability": mean_desirability,
                         "sar_summary": sar_summary,
+                        **({"chemstore_neighbors": neighbor_context} if neighbor_context else {}),
                     }
                 )
 
