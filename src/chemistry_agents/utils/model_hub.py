@@ -3,6 +3,7 @@ Utilities for working with Hugging Face Model Hub and pre-trained models
 """
 
 import os
+from datetime import datetime
 import json
 from typing import Dict, List, Optional, Tuple
 import logging
@@ -168,7 +169,7 @@ class ModelHub:
             # Save metadata
             metadata = {
                 "original_name": full_name,
-                "download_date": str(pd.Timestamp.now()),
+                "download_date": datetime.now().isoformat(),
                 "local_path": local_path
             }
             

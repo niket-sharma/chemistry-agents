@@ -13,7 +13,8 @@ import pandas as pd
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader
-from transformers import AutoTokenizer, AdamW, get_linear_schedule_with_warmup
+from torch.optim import AdamW
+from transformers import AutoTokenizer, get_linear_schedule_with_warmup
 from tqdm import tqdm
 
 # Add src to path

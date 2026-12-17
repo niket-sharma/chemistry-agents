@@ -1,0 +1,26 @@
+# Documentation Index
+
+## v2 Engineering Documentation (`docs/v2/`)
+
+- [CHANGELOG-v2.md](v2/CHANGELOG-v2.md) — Phase-by-phase changes and minimal fixes to existing modules.
+- [DECISIONS.md](v2/DECISIONS.md) — Architecture Decision Records (ADRs).
+- [BLOCKERS.md](v2/BLOCKERS.md) — Recorded blockers and security/audit checks.
+- [DATA_PROVENANCE.md](v2/DATA_PROVENANCE.md) — External dataset licences, versions, access dates, and checksums.
+
+## User & Developer Guides
+
+- [START_HERE.md](START_HERE.md) — Original repository orientation guide.
+- [CPU_OPTIMIZATION_GUIDE.md](CPU_OPTIMIZATION_GUIDE.md) — Running models on CPU-only environments.
+- [CACHING_GUIDE.md](CACHING_GUIDE.md) and [CACHING_SUMMARY.md](CACHING_SUMMARY.md) — Two-tier memory/SQLite prediction and embedding caching.
+- [LLM_AGENT_README.md](LLM_AGENT_README.md) — Original notes on conversational and hybrid agent demos.
+- [TOOLS_AND_SIMULATION.md](TOOLS_AND_SIMULATION.md) — PubChem, LAMMPS, and simulation-AI coupling tools.
+- [PACKAGE_DISTRIBUTION_GUIDE.md](PACKAGE_DISTRIBUTION_GUIDE.md) and [PYPI_PUBLISHING_GUIDE.md](PYPI_PUBLISHING_GUIDE.md) — Packaging and distribution workflow.
+- [CHANGES_SUMMARY.md](CHANGES_SUMMARY.md) — Historical v0.1 change summary.
+
+## Archived Pre-v2 Documents (`docs/legacy/`)
+
+> [!NOTE]
+> The documents under `docs/legacy/` predate the v2 evaluation harness and contain unverified benchmark claims. They are preserved for historical reference only and do not represent measured v2 metrics.
+
+- [legacy/V2_IMPLEMENTATION_SUMMARY.md](legacy/V2_IMPLEMENTATION_SUMMARY.md) — Earlier summary of the PubChem/LAMMPS tools PR.
+- [legacy/TECHNICAL_REPORT.md](legacy/TECHNICAL_REPORT.md) — Unverified pre-v2 technical report draft.

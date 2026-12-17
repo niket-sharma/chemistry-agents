@@ -11,7 +11,12 @@ Tools for measuring and optimizing performance:
 
 import time
 import functools
-import psutil
+try:
+    import psutil
+    _PSUTIL_AVAILABLE = True
+except ImportError:
+    psutil = None  # type: ignore[assignment]
+    _PSUTIL_AVAILABLE = False
 import logging
 from typing import Dict, List, Optional, Any, Callable
 from dataclasses import dataclass, field
@@ -80,7 +85,7 @@ class PerformanceProfiler:
     def __init__(self, logger: Optional[logging.Logger] = None):
         self.logger = logger or logging.getLogger(__name__)
         self._metrics: List[PerformanceMetrics] = []
-        self._process = psutil.Process()
+        self._process = psutil.Process() if _PSUTIL_AVAILABLE else None
         self._enabled = True
 
     def enable(self):
@@ -95,7 +100,13 @@ class PerformanceProfiler:
 
     def _get_memory_mb(self) -> float:
         """Get current memory usage in MB"""
-        return self._process.memory_info().rss / 1024 / 1024
+        if self._process is not None:
+            return self._process.memory_info().rss / 1024 / 1024
+        try:
+            import resource
+            return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024.0
+        except Exception:
+            return 0.0
 
     def profile_operation(
         self,

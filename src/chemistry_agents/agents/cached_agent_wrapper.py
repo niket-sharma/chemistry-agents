@@ -8,7 +8,7 @@ import logging
 from typing import Optional, Any, Dict, List
 import time
 
-from .base_agent import BaseAgent, AgentConfig, PredictionResult
+from .base_agent import BaseChemistryAgent, AgentConfig, PredictionResult
 from ..utils.prediction_cache import PredictionCache, EmbeddingCache
 from ..utils.performance_profiler import PerformanceProfiler, profile
 
@@ -33,7 +33,7 @@ class CachedAgentWrapper:
 
     def __init__(
         self,
-        agent: BaseAgent,
+        agent: BaseChemistryAgent,
         enable_cache: bool = True,
         enable_profiling: bool = True,
         cache_dir: str = "cache",
@@ -286,7 +286,7 @@ class CachedAgentWrapper:
 
 
 def create_cached_agent(
-    agent: BaseAgent,
+    agent: BaseChemistryAgent,
     enable_cache: bool = True,
     enable_profiling: bool = True,
     cache_dir: str = "cache",

@@ -28,7 +28,7 @@ class TestBasicStructure:
             'src/chemistry_agents/utils/api_integration.py',
             'configs/cpu_config.json',
             'examples/cpu_optimized_usage.py',
-            'CPU_OPTIMIZATION_GUIDE.md'
+            'docs/CPU_OPTIMIZATION_GUIDE.md'
         ]
         
         for file_path in required_files:
@@ -132,8 +132,9 @@ class TestAPIIntegrationBasics:
         assert "Authorization" in api.headers
         
         # Test without API key
-        api_no_key = HuggingFaceInferenceAPI()
-        assert api_no_key.api_key is None or api_no_key.api_key == ""
+        with patch.dict(os.environ, {}, clear=True):
+            api_no_key = HuggingFaceInferenceAPI()
+            assert api_no_key.api_key is None or api_no_key.api_key == ""
     
     def test_cloud_training_manager(self):
         """Test cloud training manager basics"""
@@ -235,7 +236,7 @@ class TestScriptIntegration:
     
     def test_cpu_optimization_guide_exists(self):
         """Test that CPU optimization guide exists and has content"""
-        guide_path = os.path.join(os.path.dirname(__file__), '..', 'CPU_OPTIMIZATION_GUIDE.md')
+        guide_path = os.path.join(os.path.dirname(__file__), '..', 'docs', 'CPU_OPTIMIZATION_GUIDE.md')
         
         assert os.path.exists(guide_path)
         

@@ -109,6 +109,7 @@ venv.bak/
 chemenv/
 
 # API Keys and Secrets
+.pypirc
 api_keys.txt
 secrets/
 credentials/
@@ -131,7 +132,7 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-# Model files and data
+# Model files and bulk data (tracked eval fixtures live under data/evals/)
 *.pth
 *.pt
 *.pkl
@@ -139,11 +140,16 @@ dmypy.json
 *.hdf5
 *.bin
 *.safetensors
-data/
+data/chembl/
+data/index/
+data/raw/
+data/processed/
+data/building_blocks/
 datasets/
 checkpoints/
 logs/
 models/
+runs/
 trained_models/
 test_models/
 benchmark_results/
@@ -180,3 +186,5 @@ paper/
 *.tex
 *.docx
 *.docx.md
+
+/plan

@@ -305,7 +305,13 @@ class PredictionCache:
         all_keys = self.cache_manager.list_keys()
 
         for key in all_keys:
-            # Parse prediction type from key (format: model_version_type_smiles)
+            entry = self.cache_manager.get(key)
+            if isinstance(entry, dict) and isinstance(entry.get("metadata"), dict):
+                prediction_type = entry["metadata"].get("prediction_type")
+                if prediction_type:
+                    stats[prediction_type] = stats.get(prediction_type, 0) + 1
+                    continue
+            # Fallback: parse prediction type from key (format: model_version_type_smiles)
             parts = key.split("_")
             if len(parts) >= 3:
                 prediction_type = parts[2]

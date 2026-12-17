@@ -1,0 +1,36 @@
+# Chemistry Agents v2 Changelog
+
+All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
+
+## Phase 0 — Hygiene and CI baseline (`v2/phase-0-hygiene-ci`)
+
+### Repository organization
+- Flattened repo root from ~35 Python scripts to 1 (`setup.py`):
+  - Moved interactive/demo scripts to `scripts/demos/`.
+  - Moved training, benchmarking, dataset, and packaging scripts to `scripts/`.
+  - Moved standalone root `test_*.py` and `quick_test.py` scripts to `tests/legacy/`.
+  - Moved markdown guides to `docs/` and archived pre-v2 reports (`V2_IMPLEMENTATION_SUMMARY.md`, `TECHNICAL_REPORT.md`) under `docs/legacy/`.
+  - Added `docs/README.md` and `docs/v2/` scaffolding (`CHANGELOG-v2.md`, `DECISIONS.md`, `BLOCKERS.md`, `DATA_PROVENANCE.md`).
+- Removed tracked `.pypirc` (verified via `git log -p -- .pypirc` that only placeholder tokens were ever committed) and added `.pypirc` to `.gitignore`.
+- Updated `.gitignore` to ignore bulk data directories (`data/chembl/`, `data/index/`, `data/raw/`, `data/processed/`, `data/building_blocks/`, `runs/`) without ignoring tracked evaluation fixtures under `data/evals/`.
+- Rewrote `README.md` with accurate clone URL, architecture diagram, honest `TBD` results table, and explicit current limitations.
+- Added `.github/workflows/ci.yml` testing Python 3.10 and 3.12 on CPU with `ruff` and `pytest`.
+
+### Packaging and configuration
+- `requirements-core.txt`: replaced deprecated `rdkit-pypi>=2022.3.0` with `rdkit>=2023.9.1`.
+- `pyproject.toml`: updated `requires-python = ">=3.10"`, relaxed exact `==` pins to compatible `>=` ranges, added v2 optional extras (`evals`, `replay`, `chemstore`, `mlops`, `llm`, `reinvent`), configured `[tool.ruff]` and `[tool.pytest.ini_options]` markers/norecursedirs, and fixed `[project.urls]`.
+- `setup.py`: reduced to minimal `setuptools.setup()` delegating metadata to `pyproject.toml`.
+
+### Minimal fixes to pre-existing code and tests
+- `src/chemistry_agents/__init__.py`: replaced unconditional `print()` on import with `logging.getLogger(__name__).debug()`.
+- `src/chemistry_agents/models/__init__.py`: guarded optional `GraphNeuralNetwork` (`torch_geometric`) import so core imports succeed on CPU-only installs without `torch_geometric`.
+- `src/chemistry_agents/agents/base_agent.py`: fixed truthiness bug (`if self.prediction_cache:` -> `if self.prediction_cache is not None:`) that prevented an empty dict cache from ever storing entries.
+- `src/chemistry_agents/agents/cached_agent_wrapper.py`: fixed broken `BaseAgent` references -> `BaseChemistryAgent`.
+- `src/chemistry_agents/agents/drug_discovery_agent.py`: guarded `hba > 0` before `mw / hba` in Ghose filter and changed `if solubility_pred` -> `if solubility_pred is not None`.
+- `src/chemistry_agents/utils/evaluation.py`: removed unused module-level `matplotlib.pyplot` and `seaborn` imports so core imports do not require `seaborn`.
+- `src/chemistry_agents/utils/model_hub.py`: replaced undefined `pd.Timestamp.now()` with `datetime.now().isoformat()`.
+- `src/chemistry_agents/utils/performance_profiler.py`: guarded optional `psutil` import with `resource.getrusage` fallback.
+- `src/chemistry_agents/utils/prediction_cache.py`: fixed `get_stats_by_type()` to read `prediction_type` from entry metadata (fixes bug when `model_name` contains underscores).
+- `src/chemistry_agents/utils/api_integration.py`: updated Colab snippet (`yourusername` -> `niket-sharma`, `rdkit-pypi` -> `rdkit`) and handled dict responses in `APIModelWrapper.predict()`.
+- `scripts/fine_tune_transformer.py`: imported `AdamW` from `torch.optim` (removed in `transformers>=5`).
+- `tests/`: fixed syntax error in `test_cache_system.py:407`, updated moved guide paths in `test_basic_structure.py` and `test_minimal.py`, removed stale `conftest.py.bak` assertion, fixed `google.colab` and `MolecularPropertyPredictor` mock targets, and isolated `HUGGINGFACE_API_KEY` env checks.

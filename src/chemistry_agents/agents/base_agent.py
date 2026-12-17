@@ -78,7 +78,7 @@ class BaseChemistryAgent(ABC):
         results = []
         
         # Check cache first
-        if self.prediction_cache:
+        if self.prediction_cache is not None:
             cached_results = []
             uncached_smiles = []
             uncached_indices = []
@@ -99,7 +99,7 @@ class BaseChemistryAgent(ABC):
             new_results = self._predict_batch_impl(uncached_smiles)
             
             # Cache new results
-            if self.prediction_cache:
+            if self.prediction_cache is not None:
                 for smiles, result in zip(uncached_smiles, new_results):
                     self.prediction_cache[smiles] = result
         else:
@@ -182,10 +182,10 @@ class BaseChemistryAgent(ABC):
     
     def clear_cache(self) -> None:
         """Clear prediction cache"""
-        if self.prediction_cache:
+        if self.prediction_cache is not None:
             self.prediction_cache.clear()
             self.logger.info("Prediction cache cleared")
     
     def get_cache_size(self) -> int:
         """Get number of cached predictions"""
-        return len(self.prediction_cache) if self.prediction_cache else 0
+        return len(self.prediction_cache) if self.prediction_cache is not None else 0

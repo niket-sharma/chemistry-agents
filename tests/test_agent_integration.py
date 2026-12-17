@@ -17,12 +17,13 @@ from chemistry_agents.agents.drug_discovery_agent import DrugDiscoveryAgent
 class TestAgentCPUIntegration:
     """Test agent integration with CPU optimization"""
     
-    @patch('chemistry_agents.models.molecular_predictor.MolecularPropertyPredictor')
+    @patch('chemistry_agents.agents.property_prediction_agent.MolecularPropertyPredictor')
     def test_property_prediction_agent_cpu(self, mock_predictor, cpu_config, sample_smiles):
         """Test PropertyPredictionAgent works on CPU"""
         # Mock the predictor
         mock_model = Mock()
-        mock_model.predict.return_value = [0.5, 0.3, 0.8]
+        mock_model.to.return_value = mock_model
+        mock_model.return_value = torch.tensor([[0.5]])
         mock_predictor.return_value = mock_model
         mock_predictor.load_model.return_value = mock_model
         
@@ -36,7 +37,7 @@ class TestAgentCPUIntegration:
         with patch.object(agent, 'feature_extractor') as mock_extractor:
             mock_extractor.extract_features.return_value = [0.1, 0.2, 0.3]
             
-            agent.load_model()
+            agent.load_model("mock_model.pt")
             assert agent.is_loaded
             
             # Test single prediction
@@ -45,12 +46,13 @@ class TestAgentCPUIntegration:
             assert result.smiles == sample_smiles[0]
             assert isinstance(result.prediction, float)
     
-    @patch('chemistry_agents.models.molecular_predictor.MolecularPropertyPredictor')
+    @patch('chemistry_agents.agents.property_prediction_agent.MolecularPropertyPredictor')
     def test_batch_prediction_cpu(self, mock_predictor, cpu_config, sample_smiles):
         """Test batch prediction on CPU"""
         # Mock the predictor
         mock_model = Mock()
-        mock_model.predict.return_value = [[0.5], [0.3], [0.8]]
+        mock_model.to.return_value = mock_model
+        mock_model.return_value = torch.tensor([[0.5], [0.3], [0.8]])
         mock_predictor.return_value = mock_model
         mock_predictor.load_model.return_value = mock_model
         
@@ -66,7 +68,7 @@ class TestAgentCPUIntegration:
                 [True, True, True]
             )
             
-            agent.load_model()
+            agent.load_model("mock_model.pt")
             
             # Test batch prediction
             results = agent.predict_batch(sample_smiles[:3])
@@ -83,7 +85,7 @@ class TestAgentCPUIntegration:
         # Mock the underlying prediction
         with patch.object(agent, '_predict_neural_network', return_value=-1.5):
             with patch.object(agent, 'feature_extractor'):
-                agent.load_model()
+                agent.is_loaded = True
                 
                 result = agent.predict_single(sample_smiles[0])
                 
@@ -103,7 +105,7 @@ class TestAgentCPUIntegration:
         # Mock the underlying prediction
         with patch.object(agent, '_predict_neural_network', return_value=50.0):
             with patch.object(agent, 'feature_extractor'):
-                agent.load_model()
+                agent.is_loaded = True
                 
                 result = agent.predict_single(sample_smiles[0])
                 
@@ -116,10 +118,13 @@ class TestAgentCPUIntegration:
         """Test DrugDiscoveryAgent works on CPU"""
         agent = DrugDiscoveryAgent(config=cpu_config)
         
-        # Mock all sub-agents
-        with patch.object(agent.solubility_agent, 'predict_single') as mock_sol:
-            with patch.object(agent.toxicity_agent, 'predict_single') as mock_tox:
-                with patch.object(agent.bioactivity_agent, 'predict_single') as mock_bio:
+        # Mock all sub-agents (avoid network downloads in unit tests)
+        with patch.object(agent.solubility_agent, 'load_model'), \
+             patch.object(agent.toxicity_agent, 'load_model'), \
+             patch.object(agent.bioactivity_agent, 'load_model'), \
+             patch.object(agent.solubility_agent, 'predict_single') as mock_sol, \
+             patch.object(agent.toxicity_agent, 'predict_single') as mock_tox, \
+             patch.object(agent.bioactivity_agent, 'predict_single') as mock_bio:
                     
                     # Setup mock responses
                     mock_sol.return_value = PredictionResult(
@@ -243,12 +248,13 @@ class TestAgentConfigurationIntegration:
 class TestAgentCaching:
     """Test agent caching functionality"""
     
-    @patch('chemistry_agents.models.molecular_predictor.MolecularPropertyPredictor')
+    @patch('chemistry_agents.agents.property_prediction_agent.MolecularPropertyPredictor')
     def test_prediction_caching(self, mock_predictor, cpu_config, sample_smiles):
         """Test that predictions are properly cached"""
         # Mock predictor
         mock_model = Mock()
-        mock_model.predict.return_value = [0.5]
+        mock_model.to.return_value = mock_model
+        mock_model.return_value = torch.tensor([[0.5]])
         mock_predictor.return_value = mock_model
         mock_predictor.load_model.return_value = mock_model
         
@@ -258,15 +264,15 @@ class TestAgentCaching:
         )
         
         with patch.object(agent, 'feature_extractor') as mock_extractor:
-            mock_extractor.extract_features.return_value = [0.1, 0.2, 0.3]
+            mock_extractor.extract_batch_features.return_value = ([[0.1, 0.2, 0.3]], [True])
             
-            agent.load_model()
+            agent.load_model("mock_model.pt")
             
-            # First prediction
-            result1 = agent.predict_single(sample_smiles[0])
+            # First batch prediction populates prediction_cache
+            result1 = agent.predict_batch([sample_smiles[0]])[0]
             
             # Second prediction of same molecule (should use cache)
-            result2 = agent.predict_single(sample_smiles[0])
+            result2 = agent.predict_batch([sample_smiles[0]])[0]
             
             assert result1.smiles == result2.smiles
             assert result1.prediction == result2.prediction
@@ -294,6 +300,7 @@ class TestAgentErrorHandling:
     def test_invalid_smiles_handling(self, cpu_config):
         """Test handling of invalid SMILES strings"""
         agent = PropertyPredictionAgent(config=cpu_config)
+        agent.is_loaded = True
         
         # Test with invalid SMILES
         invalid_smiles = "INVALID_SMILES_123"
@@ -316,12 +323,13 @@ class TestAgentErrorHandling:
         with pytest.raises(RuntimeError, match="Model not loaded"):
             agent.predict_single(sample_smiles[0])
     
-    @patch('chemistry_agents.models.molecular_predictor.MolecularPropertyPredictor')
+    @patch('chemistry_agents.agents.property_prediction_agent.MolecularPropertyPredictor')
     def test_prediction_error_handling(self, mock_predictor, cpu_config, sample_smiles):
         """Test handling of prediction errors"""
         # Mock predictor that raises an error
         mock_model = Mock()
-        mock_model.predict.side_effect = Exception("Prediction failed")
+        mock_model.to.return_value = mock_model
+        mock_model.side_effect = Exception("Prediction failed")
         mock_predictor.return_value = mock_model
         mock_predictor.load_model.return_value = mock_model
         
@@ -333,7 +341,7 @@ class TestAgentErrorHandling:
         with patch.object(agent, 'feature_extractor') as mock_extractor:
             mock_extractor.extract_features.return_value = [0.1, 0.2, 0.3]
             
-            agent.load_model()
+            agent.load_model("mock_model.pt")
             
             result = agent.predict_single(sample_smiles[0])
             
@@ -346,12 +354,13 @@ class TestAgentErrorHandling:
 class TestAgentPerformance:
     """Test agent performance characteristics"""
     
-    @patch('chemistry_agents.models.molecular_predictor.MolecularPropertyPredictor')
+    @patch('chemistry_agents.agents.property_prediction_agent.MolecularPropertyPredictor')
     def test_small_batch_performance(self, mock_predictor, cpu_config, sample_smiles):
         """Test performance with small batches (CPU-optimized)"""
         # Mock predictor
         mock_model = Mock()
-        mock_model.predict.return_value = [[0.5], [0.3], [0.8], [0.6]]
+        mock_model.to.return_value = mock_model
+        mock_model.return_value = torch.tensor([[0.5], [0.3], [0.8], [0.6]])
         mock_predictor.return_value = mock_model
         mock_predictor.load_model.return_value = mock_model
         
@@ -369,7 +378,7 @@ class TestAgentPerformance:
                 [True, True, True, True]
             )
             
-            agent.load_model()
+            agent.load_model("mock_model.pt")
             
             # Process batch
             results = agent.predict_batch(sample_smiles[:4])
