@@ -2,6 +2,27 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 2 & 2.5 — Design arm, LLM adapter, and QSAR surrogate (`main`)
+
+### Added
+- `src/chemistry_agents/llm/client.py`: `LLMClient` protocol, deterministic `MockLLMClient`, and guarded `OpenAICompatibleClient` (default `temperature=0.0`, prompt/response SHA-256 hashing into `TrajectoryRecorder`).
+- `src/chemistry_agents/data/transforms.yaml`: 39 curated RDKit reaction-SMARTS medicinal-chemistry transforms (halogen scans, alkyl/polar walks, aza-scans, acid/ester/ether bioisosteres, R-group swaps, ring-size changes).
+- `src/chemistry_agents/data/reactions.yaml`: 10 robust two-component medicinal-chemistry reaction SMARTS with monofunctional building-block filters.
+- `src/chemistry_agents/design/`:
+  - `base.py`: `Designer` ABC (auto-instrumented as `Step(kind="design")`), `Proposal`, `SynthesisRoute`, `DesignConstraints`, `DesignBatchStats`.
+  - `filters.py`: validity, novelty, RDKit PAINS + Brenk/REOS alerts, and physicochemical property-window filter with explicit rejection accounting.
+  - `feasibility.py`: SA score (`sascorer` + deterministic fallback), `verify_route()` re-enumeration check, and `assess_feasibility()` strictly separating `route_backed` vs `score_estimated` evidence.
+  - `rdkit_transforms.py`: `RDKitTransformDesigner` with strategy-tag prioritization.
+  - `synthesizable.py`: `BuildingBlockCatalogue` (including deterministic toy catalogue) and `SynthesizableDesigner` enumerating route-backed products by construction.
+  - `llm_designer.py`: constrained `LLMDesigner` recording every rejected SMILES as `invalid_generation`.
+  - `mmp.py`: `MMPDesigner` / `MinedMMPTransform` scaffold for Phase 6 mined knowledge.
+  - `reinvent_designer.py`: optional guarded REINVENT 4 shim (CI passes without it).
+- `src/chemistry_agents/models/qsar_surrogate.py`: deterministic Morgan-FP + RDKit descriptor `QSARSurrogateAgent` (`BaseChemistryAgent` subclass) with ensemble uncertainty, Tanimoto applicability domain, `scaffold_split()`, `temporal_split()`, and joblib save/load.
+- `tests/test_design.py` and `tests/test_qsar_surrogate.py`.
+
+### Existing modules modified
+- `src/chemistry_agents/models/__init__.py`: exported `QSARSurrogateAgent`, `QSARSurrogateConfig`, `scaffold_split`, `temporal_split`.
+
 ## Phase 1 — Trajectory instrumentation (`v2/phase-1-telemetry`)
 
 ### Added

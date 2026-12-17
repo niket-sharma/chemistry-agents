@@ -1,0 +1,85 @@
+# Curated robust medicinal-chemistry reactions for route-backed enumeration (v2 Phase 2)
+# Every reaction includes monofunctional reactant SMARTS filters (max_matches=1) to
+# prevent combinatorial multi-site regioisomer blowup and ensure deterministic routes.
+
+version: "1.0"
+reactions:
+  - name: "amide_coupling"
+    smarts: "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+    reactant_smarts:
+      - "[CX3](=O)[OX2H1]"
+      - "[NX3;H2,H1;!$(NC=O);!$(NS=O)]"
+    description: "Carboxylic acid + primary/secondary amine amide coupling (HATU/EDC)"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "suzuki_coupling"
+    smarts: "[c:1][Br,I].[#6:2]B(O)O>>[c:1][#6:2]"
+    reactant_smarts:
+      - "[c][Br,I]"
+      - "[#6]B(O)O"
+    description: "Suzuki-Miyaura cross-coupling of aryl bromide/iodide with boronic acid"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "reductive_amination"
+    smarts: "[CX3H1:1]=O.[N;H2,H1;!$(NC=O):2]>>[CH2:1][N:2]"
+    reactant_smarts:
+      - "[CX3H1](=O)[#6]"
+      - "[NX3;H2,H1;!$(NC=O);!$(NS=O)]"
+    description: "Reductive amination of aldehyde with primary or secondary amine"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "snar_displacement"
+    smarts: "[c:1]([F,Cl,Br,I]):[n:2].[N;H2,H1;!$(NC=O):3]>>[c:1]([N:3]):[n:2]"
+    reactant_smarts:
+      - "[c]([F,Cl,Br,I]):[n]"
+      - "[NX3;H2,H1;!$(NC=O);!$(NS=O)]"
+    description: "Nucleophilic aromatic substitution on 2-halopyridine/aza-aryl with amine"
+    reference: "Bostrom et al., Nat. Rev. Drug Discov. 2018"
+
+  - name: "sulfonamide_formation"
+    smarts: "[S:1](=[O:2])(=[O:3])Cl.[N;H2,H1;!$(NC=O):4]>>[S:1](=[O:2])(=[O:3])[N:4]"
+    reactant_smarts:
+      - "[SX4](=O)(=O)Cl"
+      - "[NX3;H2,H1;!$(NC=O);!$(NS=O)]"
+    description: "Sulfonyl chloride + primary/secondary amine sulfonamide formation"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "buchwald_hartwig"
+    smarts: "[c:1][Br,Cl].[N;H2,H1;!$(NC=O):2]>>[c:1][N:2]"
+    reactant_smarts:
+      - "[c][Br,Cl]"
+      - "[NX3;H2,H1;!$(NC=O);!$(NS=O)]"
+    description: "Buchwald-Hartwig C-N coupling of aryl halide with amine"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "esterification"
+    smarts: "[C:1](=[O:2])[OH].[O;H1;!$(OC=O):3][#6:4]>>[C:1](=[O:2])[O:3][#6:4]"
+    reactant_smarts:
+      - "[CX3](=O)[OX2H1]"
+      - "[OX2H1;!$(OC=O)][#6]"
+    description: "Fischer/Steglich esterification of carboxylic acid with alcohol/phenol"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "urea_formation"
+    smarts: "[#6:1][N:2]=C=[O:3].[N;H2,H1;!$(NC=O):4]>>[#6:1][NH:2]C(=[O:3])[N:4]"
+    reactant_smarts:
+      - "[#6]N=C=O"
+      - "[NX3;H2,H1;!$(NC=O);!$(NS=O)]"
+    description: "Isocyanate + amine urea formation"
+    reference: "Bostrom et al., Nat. Rev. Drug Discov. 2018"
+
+  - name: "williamson_ether"
+    smarts: "[c:1][OH:2].[CH2:3][Br,Cl,I]>>[c:1][O:2][CH2:3]"
+    reactant_smarts:
+      - "[c][OX2H1]"
+      - "[CH2][Br,Cl,I]"
+    description: "Williamson ether synthesis from phenol and primary alkyl halide"
+    reference: "Roughley & Jordan, J. Med. Chem. 2011"
+
+  - name: "click_triazole"
+    smarts: "[#6:1][N:2]=[N+:3]=[N-:4].[CH1:5]#[C:6][#6:7]>>[#6:1][N+0:2]1[N+0:3]=[N+0:4][C:6]([#6:7])=[CH1:5]1"
+    reactant_smarts:
+      - "[#6][N]=[N+]=[N-]"
+      - "[CH1]#[C][#6]"
+    description: "Copper-catalyzed azide-alkyne cycloaddition (1,4-disubstituted 1,2,3-triazole)"
+    reference: "Kolb, Finn & Sharpless, Angew. Chem. 2001"
