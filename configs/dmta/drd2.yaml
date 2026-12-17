@@ -1,0 +1,65 @@
+# DMTA campaign configuration for DRD2 (dopamine D2 receptor, CNS MPO profile)
+# Public arylpiperazine and fluorinated benzamide CNS starting scaffolds.
+
+target_id: "drd2"
+starting_series:
+  - "c1ccc(N2CCNCC2)cc1"
+  - "COc1ccccc1N1CCNCC1"
+  - "O=C(O)c1ccc(F)cc1"
+
+objectives:
+  - property_name: "qed"
+    direction: "maximize"
+    low: 0.40
+    high: 0.92
+    weight: 1.5
+    hard_min: 0.30
+
+  - property_name: "tpsa"
+    direction: "range"
+    low: 20.0
+    high: 85.0
+    weight: 1.2
+    hard_max: 105.0
+
+  - property_name: "logp"
+    direction: "range"
+    low: 1.5
+    high: 3.8
+    weight: 1.2
+    hard_min: 0.0
+    hard_max: 5.0
+
+  - property_name: "sa_score"
+    direction: "minimize"
+    low: 1.5
+    high: 4.5
+    weight: 1.0
+    hard_max: 5.0
+
+max_cycles: 5
+n_proposals_per_cycle: 24
+oracle_budget: 600
+cost_budget_usd: 1.0
+review_mode: "auto"
+patience_cycles: 2
+seed: 0
+runs_dir: "runs"
+
+designer_mix:
+  rdkit_transforms: 0.55
+  synthesizable: 0.45
+
+constraints:
+  mw_range: [120.0, 480.0]
+  logp_range: [0.0, 5.0]
+  tpsa_range: [10.0, 105.0]
+  hbd_max: 3
+  hba_max: 8
+  rotbonds_max: 8
+  exclude_pains: true
+  exclude_reos: false
+  require_route: false
+
+enable_3d_strain_check: false
+top_k_validate: 3

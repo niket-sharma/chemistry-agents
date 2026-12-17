@@ -2,6 +2,20 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Phase 3 — DMTA loop orchestrator (`main`)
+
+### Added
+- `src/chemistry_agents/loop/config.py`: `ObjectiveSpec`, `DMTAConfig`, YAML loader, and deterministic `config_hash()`.
+- `src/chemistry_agents/loop/objectives.py`: desirability scaling (`maximize`/`minimize`/`range`), weighted geometric-mean aggregate, hard-constraint validation, Pareto non-dominated front extraction, exact recursive-slicing dominated hypervolume, and `scorer_hash()`.
+- `src/chemistry_agents/loop/orchestrator.py`: `DMTALoop`, `CompoundRecord`, `CycleSummary`, `LoopResult`, built-in offline RDKit property calculators, optional RDKit ETKDGv3 + MMFF94 3D strain validation, `DrugDiscoveryAgent.optimize_lead_compound` strategy-prior wiring, and first-class gated human-in-the-loop review (`review_request.json` / `review_decision.json`).
+- `src/chemistry_agents/loop/report.py`: per-run `report.md` and `report.json` with cycle-by-cycle hypervolume movement, per-transform SAR attribution, full provenance chains, and separated `route_backed` vs `score_estimated` synthesizability reporting.
+- `src/chemistry_agents/loop/cli.py`: `python -m chemistry_agents.loop.cli --config ... --seed ...`.
+- `configs/dmta/akt1.yaml` and `configs/dmta/drd2.yaml`.
+- `tests/test_loop.py`: hypervolume monotonicity, determinism, gated review block/resume/stop, `DrugDiscoveryAgent` strategy-prior wiring, hard-constraint enforcement, and AKT1/DRD2 CLI tests.
+
+### Existing modules modified
+- None.
+
 ## Phase 2 & 2.5 — Design arm, LLM adapter, and QSAR surrogate (`main`)
 
 ### Added
