@@ -24,15 +24,18 @@ Every number below was produced by a committed command in this repository on CPU
 
 | Capability / Metric | Scope | Measured Result | Reproducible Command / Source |
 |---|---|---|---|
-| Unit test suite (CPU, offline) | `tests/` | `216 passed, 2 skipped` | `pytest -m "not slow and not network and not legacy and not llm and not gpu and not bigdata" -q` |
+| Unit test suite (CPU, offline) | `tests/` | `220 passed, 2 skipped` | `pytest -m "not slow and not network and not legacy and not llm and not gpu and not bigdata" -q` |
 | Static lint (`ruff`) | `src/`, `tests/` | `0 errors` | `ruff check src/ tests/` |
 | Release criteria gate | `configs/release_criteria.yaml` | **9/9 PASS** (`0.12 ms` C / `9.32 ms` NumPy T0 p95) | `python -m chemistry_agents.evals.gate --criteria configs/release_criteria.yaml --out eval_results/smoke` |
 | DMTA trajectory checks | Phase 4 / 8 smoke & AKT1 runs | `100.0%` SMILES validity, tool fidelity, budget honesty, route integrity; deterministic pass (`$0.00` offline) | `python -m chemistry_agents.evals.run --runs runs/ --out eval_results/` |
 | Specialist routing accuracy | `data/evals/routing_v1.jsonl` (`n=120`) | `74.17%` → **`100.0%`*** (3 bugs fixed) | [docs/v2/FAILURE_TAXONOMY.md](docs/v2/FAILURE_TAXONOMY.md) |
-| Chemical similarity top-100 (T0 / T1 / T2) | `10^4` / `10^6` / `10^7` packed FPs | `0.140 / 12.252 / 131.911 ms` C/AVX2 (**69–97×** vs NumPy); `1.000` HNSW recall@100 at T0 | `python benchmarks/chemstore/run_benchmarks.py` ([docs/v2/SEARCH_ARCHITECTURE.md](docs/v2/SEARCH_ARCHITECTURE.md)) |
+| Chemical similarity top-100 (T0 / T1 / T2 / T3) | `10^4` / `10^6` / `10^7` / `10^8` packed FPs | `0.133 ms` / `12.01 ms` / `144.6 ms` / `32.49 s` C/AVX2 (**79–111×** vs NumPy); `1.000` HNSW recall@100 at T0 | `python benchmarks/chemstore/run_benchmarks.py --include-t3` ([docs/v2/SEARCH_ARCHITECTURE.md](docs/v2/SEARCH_ARCHITECTURE.md)) |
 | Retrospective AKT1 pool replay (`ChEMBL_37`) | 5 seeds, `split_year=2015` (100 / 738 future) | `dmta_ucb_agent` **`92.0 ± 1.4%`** active recall (`1.581×` EF) vs `baseline_random` `59.4 ± 6.0%` (`1.023×` EF); static greedy `92.6 ± 1.1%` | `python scripts/run_phase6_replay.py` ([docs/v2/REPLAY_RESULTS.md](docs/v2/REPLAY_RESULTS.md)) |
 | De novo mined-MMP ablation (`<= 2015` rules) | 5 seeds, 30 mined rules from 1,852 MMPs | `0.3428 ± 0.0103` (with) vs `0.3426 ± 0.0098` (without) — **null result** | [docs/v2/REPLAY_RESULTS.md](docs/v2/REPLAY_RESULTS.md), [docs/v2/DESIGN_RULES.md](docs/v2/DESIGN_RULES.md) |
 | Registered QSAR models (Bemis–Murcko split) | `solubility@1.0.0`, `toxicity@1.0.0` (`seed=0`) | Solubility `RMSE=0.2770`, `R²=0.8398`; Toxicity `ROC-AUC=0.9868`, `F1=0.9342` (bit-for-bit reproducible) | `python -m chemistry_agents.mlops.pipeline --config configs/pipelines/solubility.yaml --seed 0` ([docs/v2/MLOPS.md](docs/v2/MLOPS.md)) |
+| DEL lazy virtual-space scoring (`del_analysis/`) | 3-cycle `10^9` virtual library (simulated NB counts) | `10^9` scored in `1.56 ms` (440 candidates evaluated, never materialized); `100%` planted synthon recovery | `pytest tests/test_del_analysis.py -v` |
+| Build-vs-buy audit (`ChemCrow 0.3.24`) | 9-case offline Phase 4 harness comparison | `chemistry-agents` `7/7` valid tasks vs `ChemCrow` `5/7` (salt-delimiter bug + no offline design; ChemCrow wins on `ControlChemCheck`) | [docs/v2/BUILD_VS_BUY.md](docs/v2/BUILD_VS_BUY.md) |
+| Static Evaluation Dashboard (`dashboard/`) | React + TypeScript (Vite) zero-backend SPA | Reads 7 real JSON artifacts (`runs`, `evals`, `replay`, `chemstore`, `mlops`, `gate`, `history`); Pages CI | `cd dashboard && npm ci && npm run build` |
 
 *\*`100.0%` on `data/evals/routing_v1.jsonl` is post-fix regression accuracy on the diagnosed benchmark, not blind out-of-distribution generalization.*
 
@@ -83,6 +86,7 @@ src/chemistry_agents/
   agents/     # BaseChemistryAgent, DrugDiscoveryAgent, UnitOperationsAgent, IntelligentChemBERTaAgent, ...
   chemstore/  # Standardizer, streaming Parquet ingest, packed FP store, _tanimoto.c (AVX2), SubstructLibrary, HNSW
   data/       # Curated SMARTS transforms (39) and 2-component reaction schemes (10)
+  del_analysis/ # Lazy 3-cycle DEL enumeration (>=10^9), NB enrichment, synthon ML, off-DNA hit triage
   design/     # RDKitTransformDesigner, SynthesizableDesigner (route-backed), LLMDesigner, MMPDesigner, filters
   evals/      # Deterministic trajectory checks, failure taxonomy, routing eval, CI release gate, ChEMBL replay
   knowledge/  # Prior-split RDKit MMP mining, ranked design rules, transforms.yaml export
@@ -94,7 +98,8 @@ src/chemistry_agents/
   tools/      # ChemStoreTool, PubChemTool, LAMMPSTool, SimulationAICoupler
   utils/      # ModelEvaluator, MetricsCalculator, caching, profiling
 configs/      # DMTA campaign configs, monitoring thresholds, MLOps training pipelines, release_criteria.yaml
-benchmarks/   # ChemStore T0-T2 benchmark suite & results, Phase 6 AKT1 replay results & mined transforms
+dashboard/    # Static React + TypeScript (Vite) evaluation & lifecycle SPA reading public/data/*.json
+benchmarks/   # ChemStore T0-T3 benchmarks, Phase 6 AKT1 replay results, Phase 10.3 ChemCrow comparison
 data/evals/   # Committed routing_v1.jsonl (120 queries) and smoke DMTA fixture
 docs/v2/      # Engineering notes, roadmap, release criteria, MLOps, search architecture, replay results, model cards
 tests/        # Offline CPU pytest suite (legacy scripts preserved in tests/legacy/)
@@ -105,14 +110,16 @@ tests/        # Offline CPU pytest suite (legacy scripts preserved in tests/lega
 - **No biological efficacy or clinical safety claims:** Retrospective ChEMBL replay measures agreement with historical SAR, not prospective biological validity or in vivo safety.
 - **Route-backed vs. SA-score synthesizability:** Only `SynthesizableDesigner` outputs carry `evidence_type="route_backed"` with verified building blocks and SMARTS steps; all other proposals carry heuristic `score_estimated` SA scores only.
 - **No automatic model promotion:** Scheduled retraining (`.github/workflows/retrain.yml`) trains `dev` candidates and emits a metric-diff PR body only; promotion to `production` is always a human review and merge.
-- **Tier T4 (`10^9+` compounds) is an unrun design:** Local benchmarks cover T0–T2 (`10^4`–`10^7`); T4 sharding and cloud cost estimates in [docs/v2/SEARCH_ARCHITECTURE.md](docs/v2/SEARCH_ARCHITECTURE.md) are explicitly labelled unrun.
+- **Tier T4 (`10^9+` compounds) is an unrun design:** Local benchmarks cover T0–T3 (`10^4`–`10^8`); T4 sharding and cloud cost estimates in [docs/v2/SEARCH_ARCHITECTURE.md](docs/v2/SEARCH_ARCHITECTURE.md) are explicitly labelled unrun.
 - **Legacy prototypes retained for compatibility:** `PropertyPredictionAgent._predict_transformer()` uses `tanh(mean(embedding))` unless fine-tuned weights are supplied; `ChemistryLLMAgent` is keyword/template-based; `LAMMPSTool` uses a toy zero-charge LJ/harmonic script. Use `QSARSurrogateAgent`, `llm/client.py`, and `chemstore/` for v2 workflows.
 
 ## Documentation
 
 - Full index: [docs/README.md](docs/README.md)
 - Before/after engineering narrative: [docs/v2/ENGINEERING_NOTES.md](docs/v2/ENGINEERING_NOTES.md)
-- Strategic roadmap & build-vs-buy: [docs/v2/ROADMAP.md](docs/v2/ROADMAP.md)
+- Build-vs-buy harness audit (`ChemCrow 0.3.24`): [docs/v2/BUILD_VS_BUY.md](docs/v2/BUILD_VS_BUY.md)
+- Workshop paper draft: [docs/v2/PAPER_DRAFT.md](docs/v2/PAPER_DRAFT.md)
+- Strategic roadmap: [docs/v2/ROADMAP.md](docs/v2/ROADMAP.md)
 - Release criteria & human-oversight matrix: [docs/v2/RELEASE_CRITERIA.md](docs/v2/RELEASE_CRITERIA.md)
 - Changelog & ADRs: [docs/v2/CHANGELOG-v2.md](docs/v2/CHANGELOG-v2.md), [docs/v2/DECISIONS.md](docs/v2/DECISIONS.md)
 

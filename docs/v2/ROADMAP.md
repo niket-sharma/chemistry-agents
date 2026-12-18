@@ -26,12 +26,10 @@ In real small-molecule discovery programs, cycle time is dominated by **Make** (
 
 ---
 
-## 3. Deferred Post-`v2.0.0` Milestones (In Priority Order)
+## 3. Next Post-`v2.0.0` Milestones (In Priority Order)
 
-These items were intentionally scoped out of the `v2.0.0` core release so the foundation shipped cleanly, and are ready to execute as standalone modules:
+Phase 9 (`dashboard/`), Phase 10.3 ([BUILD_VS_BUY.md](BUILD_VS_BUY.md)), Phase 10.5 ([PAPER_DRAFT.md](PAPER_DRAFT.md)), and Appendix D (`src/chemistry_agents/del_analysis/`) are now implemented on `main`. The next scientific milestones for `v2.1+` are:
 
 1. **Scaffold-conditional MMP & multi-target replay (`v2.1`):** Extend Phase 6 replay to a scaffold-hopping benchmark (e.g., DRD2 or kinase selectivity panels) and condition mined MMPs on local pharmacophore/environment hashes to test whether context-aware rules overcome the `v2.0.0` single-cut null result.
 2. **Real public ADMET endpoint training (`v2.1`):** Wire versioned TDC / MoleculeNet datasets (ESOL, Lipophilicity, ClinTox, hERG) with checksummed fetchers into `configs/pipelines/` alongside the deterministic offline CI datasets.
-3. **Static Evaluation & Registry Dashboard (Deferred Phase 9):** Zero-backend TypeScript + React (Vite) SPA reading `eval_results/`, `benchmarks/`, and registry JSON artifacts, published via GitHub Pages for 30-second campaign/drift inspection.
-4. **External Agent Build-vs-Buy Benchmark & Workshop Paper (Deferred Phase 10.3 / 10.5):** Run one external open agentic chemistry system (e.g., ChemCrow / CACTUS) through the Phase 4 harness on identical budgets and publish the evaluation harness + failure taxonomy + retrospective replay methodology.
-5. **DNA-Encoded Library (DEL) Analysis Module (Deferred Appendix D):** Independent `src/chemistry_agents/del/` package for lazy 3-cycle synthon enumeration (`>= 10^8` virtual space), count-dispersion enrichment modeling, and off-DNA resynthesis triage via `chemstore`.
+3. **Licensed commercial building-block catalogue & biosecurity screening (`v2.1`):** Integrate a licensed public building-block catalogue into `SynthesizableDesigner` (recorded in `DATA_PROVENANCE.md`) and add a standalone controlled-chemical biosecurity check informed by our Phase 10.3 `ChemCrow` comparison.

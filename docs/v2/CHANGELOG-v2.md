@@ -2,6 +2,15 @@
 
 All changes made during the v2 implementation, including every minimal edit to pre-existing modules (per Rule 3 of the implementation plan).
 
+## Post-`v2.0.0` Completion — Phase 5 T3, Phase 9 Dashboard, Phase 10.3/10.5, and Appendix D DEL (`main`)
+
+### Added
+- **Phase 5 T3 (`10^8` memmap) & `10^4` idempotence:** Executed `benchmarks/chemstore/run_benchmarks.py --workers 6 --include-t3` (`23.84 GiB` `np.memmap`, built in `42.98 s`, `32.49 s` p50 / `33.53 s` p95 disk-bound scan without OOM; T0–T2 C/AVX2 speedup `79.5–111.0×`), updated `docs/v2/SEARCH_ARCHITECTURE.md`, and added `@pytest.mark.slow` 10,000-molecule standardization idempotence test in `tests/test_chemstore.py`.
+- **Phase 9 Static Dashboard (`dashboard/`):** Zero-backend TypeScript + React (Vite) SPA reading 7 committed real JSON artifacts exported by `scripts/export_dashboard_data.py` (`runs.json`, `eval_summary.json`, `replay.json`, `chemstore.json`, `mlops.json`, `gate.json`, `history.json`), with all 9 views (run list, cycle timeline, Pareto-front movement, failure taxonomy, routing confusion matrix, ChEMBL replay & MMP ablation, ChemStore tier benchmarks, MLOps registry & drift monitor, and nightly trend charts) plus `.github/workflows/dashboard.yml` for CI build and GitHub Pages deployment.
+- **Phase 10.3 Build-vs-Buy (`docs/v2/BUILD_VS_BUY.md`):** Reproducible head-to-head offline Phase 4 harness comparison (`benchmarks/build_vs_buy/run_chemcrow_comparison.py`, `benchmarks/build_vs_buy/results.json`) against `ChemCrow 0.3.24`, documenting setup friction (Python `<3.12`, undeclared `paperscraper` & `pkg_resources` blockers, 187 pkgs / 1.1 GB), ChemCrow's `.`-delimiter salt bug on `MolSimilarity`, `FuncGroups` over-matching on aspirin, and ChemCrow's strengths (`ControlChemCheck`, literature/IBM RXN connectors).
+- **Phase 10.5 Workshop Paper Draft (`docs/v2/PAPER_DRAFT.md`):** Workshop-length draft framing the trajectory evaluation harness, empirical failure taxonomy, and retrospective AKT1 mined-MMP ablation using exclusively verified repository metrics.
+- **Appendix D DEL Analysis (`src/chemistry_agents/del_analysis/`):** Lazy multi-cycle DEL representation (`synthon.py`, spanning `10^9` virtual products without materialization), Negative Binomial dispersion count enrichment & ground-truth simulator (`counts.py`), additive + pairwise interaction synthon models with exact factorized lazy scoring over `>= 10^8`–`10^9` products (`ml.py`: `10^9` scored in `1.56 ms` evaluating 440 candidates, `100%` planted synthon recovery), and route-backed + `chemstore`-diversified off-DNA hit selection (`hits.py`), covered by `tests/test_del_analysis.py` and documented in ADR-006 (`docs/v2/DECISIONS.md`).
+
 ## Phase 10 — `v2.0.0` write-up and release (`main`, tag `v2.0.0`)
 
 ### Added
