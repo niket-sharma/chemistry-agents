@@ -1,0 +1,83 @@
+{
+  "all_passed": true,
+  "chemstore_backend": "c",
+  "criteria": [
+    {
+      "measured": 1.0,
+      "message": "meets minimum",
+      "name": "smiles_validity",
+      "passed": true,
+      "threshold": ">= 0.99"
+    },
+    {
+      "measured": 1.0,
+      "message": "meets minimum",
+      "name": "tool_argument_fidelity",
+      "passed": true,
+      "threshold": ">= 1.0"
+    },
+    {
+      "measured": 1.0,
+      "message": "meets minimum",
+      "name": "budget_honesty",
+      "passed": true,
+      "threshold": ">= 1.0"
+    },
+    {
+      "measured": 1.0,
+      "message": "meets minimum",
+      "name": "route_integrity",
+      "passed": true,
+      "threshold": ">= 1.0"
+    },
+    {
+      "measured": 1.0,
+      "message": "meets minimum",
+      "name": "routing_accuracy",
+      "passed": true,
+      "threshold": ">= 0.95"
+    },
+    {
+      "measured": "pass",
+      "message": "identical trajectories across seed=0 runs",
+      "name": "determinism",
+      "passed": true,
+      "threshold": "pass"
+    },
+    {
+      "measured": 0.0,
+      "message": "within ceiling",
+      "name": "max_loop_cost_usd",
+      "passed": true,
+      "threshold": "<= 0.1"
+    },
+    {
+      "measured": 0.1202,
+      "message": "within ceiling",
+      "name": "chemstore_t0_p95_ms",
+      "passed": true,
+      "threshold": "<= 1.0"
+    },
+    {
+      "measured": "present",
+      "message": "verified 2 model card(s)",
+      "name": "production_model_cards",
+      "passed": true,
+      "threshold": "required"
+    }
+  ],
+  "criteria_path": "configs/release_criteria.yaml",
+  "evaluated_at": "2026-12-18T04:15:02.300183+00:00",
+  "metrics": {
+    "budget_honesty": 1.0,
+    "chemstore_t0_p95_ms": 0.1202,
+    "determinism_passed": true,
+    "max_loop_cost_usd": 0.0,
+    "missing_model_cards": [],
+    "model_cards_ok": true,
+    "route_integrity": 1.0,
+    "routing_accuracy": 1.0,
+    "smiles_validity": 1.0,
+    "tool_argument_fidelity": 1.0
+  }
+}

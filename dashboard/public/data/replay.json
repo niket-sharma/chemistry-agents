@@ -1,0 +1,1186 @@
+{
+  "denovo_replay": {
+    "baseline_greedy_hill_climb": {
+      "aggregate": {
+        "exact_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_max_tc_to_future_active": {
+          "mean": 0.3173,
+          "std": 0.0104
+        },
+        "n_unique_proposals": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "nn_active_tc70_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "nn_active_tc85_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "novel_and_plausible_count": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "scaffold_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3277,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3191,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3268,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.306,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.307,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        }
+      ]
+    },
+    "baseline_prior_nn": {
+      "aggregate": {
+        "exact_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_max_tc_to_future_active": {
+          "mean": 0.3916,
+          "std": 0.0
+        },
+        "n_unique_proposals": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "nn_active_tc70_rate": {
+          "mean": 0.1,
+          "std": 0.0
+        },
+        "nn_active_tc85_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "novel_and_plausible_count": {
+          "mean": 55.0,
+          "std": 0.0
+        },
+        "scaffold_rediscovery_rate": {
+          "mean": 0.0075,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3916,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.1,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 55,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3916,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.1,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 55,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3916,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.1,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 55,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3916,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.1,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 55,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3916,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.1,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 55,
+          "scaffold_rediscovery_rate": 0.00746
+        }
+      ]
+    },
+    "baseline_random_enum": {
+      "aggregate": {
+        "exact_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_max_tc_to_future_active": {
+          "mean": 0.4354,
+          "std": 0.0091
+        },
+        "n_unique_proposals": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "nn_active_tc70_rate": {
+          "mean": 0.0133,
+          "std": 0.0139
+        },
+        "nn_active_tc85_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "novel_and_plausible_count": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "scaffold_rediscovery_rate": {
+          "mean": 0.0075,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.4461,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0333,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.4338,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0167,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.4348,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.4407,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0167,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.00746
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.4218,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.00746
+        }
+      ]
+    },
+    "dmta_with_mined_mmp": {
+      "aggregate": {
+        "exact_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_max_tc_to_future_active": {
+          "mean": 0.3428,
+          "std": 0.0103
+        },
+        "n_unique_proposals": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "nn_active_tc70_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "nn_active_tc85_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "novel_and_plausible_count": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "scaffold_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3484,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3458,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3491,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3462,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3246,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        }
+      ]
+    },
+    "dmta_without_mined_mmp": {
+      "aggregate": {
+        "exact_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_max_tc_to_future_active": {
+          "mean": 0.3426,
+          "std": 0.0098
+        },
+        "n_unique_proposals": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "nn_active_tc70_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "nn_active_tc85_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "novel_and_plausible_count": {
+          "mean": 60.0,
+          "std": 0.0
+        },
+        "scaffold_rediscovery_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3484,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3458,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3478,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3458,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        },
+        {
+          "exact_rediscovery_rate": 0.0,
+          "mean_max_tc_to_future_active": 0.3252,
+          "n_unique_proposals": 60,
+          "nn_active_tc70_rate": 0.0,
+          "nn_active_tc85_rate": 0.0,
+          "novel_and_plausible_count": 60,
+          "scaffold_rediscovery_rate": 0.0
+        }
+      ]
+    }
+  },
+  "n_exported_design_rules": 30,
+  "n_mined_mmps_total": 1852,
+  "pool_replay": {
+    "baseline_prior_nn": {
+      "aggregate": {
+        "active_recall": {
+          "mean": 0.214,
+          "std": 0.0
+        },
+        "base_rate": {
+          "mean": 0.5827,
+          "std": 0.0
+        },
+        "enrichment_factor": {
+          "mean": 1.5776,
+          "std": 0.0
+        },
+        "hit_rate": {
+          "mean": 0.92,
+          "std": 0.0
+        },
+        "mean_pchembl": {
+          "mean": 7.9052,
+          "std": 0.0
+        },
+        "n_actives_found": {
+          "mean": 92.0,
+          "std": 0.0
+        },
+        "n_selected": {
+          "mean": 100.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "active_recall": 0.214,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.92,
+          "mean_pchembl": 7.9052,
+          "n_actives_found": 92,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.214,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.92,
+          "mean_pchembl": 7.9052,
+          "n_actives_found": 92,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.214,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.92,
+          "mean_pchembl": 7.9052,
+          "n_actives_found": 92,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.214,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.92,
+          "mean_pchembl": 7.9052,
+          "n_actives_found": 92,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.214,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.92,
+          "mean_pchembl": 7.9052,
+          "n_actives_found": 92,
+          "n_selected": 100
+        }
+      ]
+    },
+    "baseline_random": {
+      "aggregate": {
+        "active_recall": {
+          "mean": 0.1381,
+          "std": 0.0139
+        },
+        "base_rate": {
+          "mean": 0.5827,
+          "std": 0.0
+        },
+        "enrichment_factor": {
+          "mean": 1.0228,
+          "std": 0.1011
+        },
+        "hit_rate": {
+          "mean": 0.594,
+          "std": 0.0598
+        },
+        "mean_pchembl": {
+          "mean": 7.1811,
+          "std": 0.0856
+        },
+        "n_actives_found": {
+          "mean": 59.4,
+          "std": 5.9833
+        },
+        "n_selected": {
+          "mean": 100.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "active_recall": 0.1349,
+          "base_rate": 0.5827,
+          "enrichment_factor": 0.9882,
+          "hit_rate": 0.58,
+          "mean_pchembl": 7.1311,
+          "n_actives_found": 58,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.1395,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.0402,
+          "hit_rate": 0.6,
+          "mean_pchembl": 7.2301,
+          "n_actives_found": 60,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.1488,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.1095,
+          "hit_rate": 0.64,
+          "mean_pchembl": 7.2726,
+          "n_actives_found": 64,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.1163,
+          "base_rate": 0.5827,
+          "enrichment_factor": 0.8668,
+          "hit_rate": 0.5,
+          "mean_pchembl": 7.0586,
+          "n_actives_found": 50,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.1512,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.1095,
+          "hit_rate": 0.65,
+          "mean_pchembl": 7.2129,
+          "n_actives_found": 65,
+          "n_selected": 100
+        }
+      ]
+    },
+    "baseline_static_greedy": {
+      "aggregate": {
+        "active_recall": {
+          "mean": 0.2154,
+          "std": 0.0027
+        },
+        "base_rate": {
+          "mean": 0.5827,
+          "std": 0.0
+        },
+        "enrichment_factor": {
+          "mean": 1.588,
+          "std": 0.0198
+        },
+        "hit_rate": {
+          "mean": 0.926,
+          "std": 0.0114
+        },
+        "mean_pchembl": {
+          "mean": 8.0318,
+          "std": 0.0243
+        },
+        "n_actives_found": {
+          "mean": 92.6,
+          "std": 1.1402
+        },
+        "n_selected": {
+          "mean": 100.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "active_recall": 0.214,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.92,
+          "mean_pchembl": 8.0144,
+          "n_actives_found": 92,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2163,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5949,
+          "hit_rate": 0.93,
+          "mean_pchembl": 8.0591,
+          "n_actives_found": 93,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2163,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5949,
+          "hit_rate": 0.93,
+          "mean_pchembl": 8.0114,
+          "n_actives_found": 93,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2116,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5603,
+          "hit_rate": 0.91,
+          "mean_pchembl": 8.0165,
+          "n_actives_found": 91,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2186,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.6123,
+          "hit_rate": 0.94,
+          "mean_pchembl": 8.0575,
+          "n_actives_found": 94,
+          "n_selected": 100
+        }
+      ]
+    },
+    "dmta_ucb_agent": {
+      "aggregate": {
+        "active_recall": {
+          "mean": 0.2139,
+          "std": 0.0033
+        },
+        "base_rate": {
+          "mean": 0.5827,
+          "std": 0.0
+        },
+        "enrichment_factor": {
+          "mean": 1.5811,
+          "std": 0.0226
+        },
+        "hit_rate": {
+          "mean": 0.92,
+          "std": 0.0141
+        },
+        "mean_pchembl": {
+          "mean": 8.0101,
+          "std": 0.0184
+        },
+        "n_actives_found": {
+          "mean": 92.0,
+          "std": 1.4142
+        },
+        "n_selected": {
+          "mean": 100.0,
+          "std": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "active_recall": 0.2116,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5776,
+          "hit_rate": 0.91,
+          "mean_pchembl": 8.0006,
+          "n_actives_found": 91,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2163,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5949,
+          "hit_rate": 0.93,
+          "mean_pchembl": 8.0165,
+          "n_actives_found": 93,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2186,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.6123,
+          "hit_rate": 0.94,
+          "mean_pchembl": 8.0374,
+          "n_actives_found": 94,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2116,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5603,
+          "hit_rate": 0.91,
+          "mean_pchembl": 8.008,
+          "n_actives_found": 91,
+          "n_selected": 100
+        },
+        {
+          "active_recall": 0.2116,
+          "base_rate": 0.5827,
+          "enrichment_factor": 1.5603,
+          "hit_rate": 0.91,
+          "mean_pchembl": 7.9882,
+          "n_actives_found": 91,
+          "n_selected": 100
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "access_date": "2026-12-17",
+    "chembl_release": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01",
+    "licence": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+    "n_raw_records": 6146,
+    "n_unique_compounds": 3472,
+    "parquet_path": "data/chembl/akt1/bioactivity.parquet",
+    "sha256": "d327ca619c7a284f9e336b0a5170fadfe1c1ae4dcbac67ac7c16bdfe92a256ee",
+    "target_chembl_id": "CHEMBL4282",
+    "year_max": 2025,
+    "year_min": 2000
+  },
+  "seed_smiles": [
+    "Cn1ncc(Cl)c1-c1cc(C(=O)N[C@H](CN)Cc2cccc(F)c2)sc1Cl",
+    "Cc1cc(-c2cn(CCN3CCC3)c(C3CCN(c4ncnc(N)c4Br)CC3)n2)ccc1F",
+    "CC(C)c1cc(-c2cn(CCN3CCC3)c(C3CCN(c4ncnc(N)c4Br)CC3)n2)ccn1",
+    "Cc1n[nH]c2ccc(-c3cncc(OC[C@@H](N)Cc4c[nH]c5ccccc45)c3)cc12",
+    "N[C@H](COc1cncc(-c2ccc3c(c2)C(c2ccco2)C(=O)N3)c1)Cc1c[nH]c2ccccc12"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "split_summary": {
+    "active_threshold_pchembl": 7.0,
+    "future_active_rate": 0.5827,
+    "future_years": [
+      2016,
+      2025
+    ],
+    "n_future": 738,
+    "n_future_actives": 430,
+    "n_prior": 2734,
+    "n_prior_actives": 1351,
+    "prior_active_rate": 0.4941,
+    "prior_years": [
+      2000,
+      2015
+    ],
+    "split_year": 2015
+  },
+  "top_design_rules": [
+    {
+      "ci_high": 2.3448,
+      "ci_low": 2.1619,
+      "lhs": "C1CCC([*:1])CC1",
+      "mean_delta": 2.2533,
+      "property_name": "pchembl_value",
+      "rhs": "C1CC([*:1])CCN1",
+      "rule_id": "mmp_pchembl_value_001",
+      "scaffold_context": "c1cc(CCCOc2cncc(-c3ccc4[nH]ncc4c3)c2)cc(OCC2CCCCC2)c1",
+      "smarts": "C1CCC([#6:1])CC1>>C1CC([#6:1])CCN1",
+      "statement": "Transform `C1CCC([*:1])CC1 -> C1CC([*:1])CCN1` shifts `pchembl_value` by +2.253 \u00b1 0.091 (95% CI [+2.162, +2.345]) across n=3 pairs (top scaffold: `c1cc(CCCOc2cncc(-c3ccc4[nH]ncc4c3)c2)...`)",
+      "std_delta": 0.0808,
+      "support": 3
+    },
+    {
+      "ci_high": 2.0896,
+      "ci_low": 1.6704,
+      "lhs": "Cn1cc([*:1])cn1",
+      "mean_delta": 1.88,
+      "property_name": "pchembl_value",
+      "rhs": "COc1ncc([*:1])cc1F",
+      "rule_id": "mmp_pchembl_value_002",
+      "scaffold_context": "O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1",
+      "smarts": "Cn1cc([#6:1])cn1>>COc1ncc([#6:1])cc1F",
+      "statement": "Transform `Cn1cc([*:1])cn1 -> COc1ncc([*:1])cc1F` shifts `pchembl_value` by +1.880 \u00b1 0.210 (95% CI [+1.670, +2.090]) across n=3 pairs (top scaffold: `O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1`)",
+      "std_delta": 0.1852,
+      "support": 3
+    },
+    {
+      "ci_high": 2.3741,
+      "ci_low": 1.5926,
+      "lhs": "C1CCC([*:1])CC1",
+      "mean_delta": 1.9833,
+      "property_name": "pchembl_value",
+      "rhs": "Fc1ccc([*:1])cc1Cl",
+      "rule_id": "mmp_pchembl_value_003",
+      "scaffold_context": "c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)CC2)ncn1",
+      "smarts": "C1CCC([#6:1])CC1>>Fc1ccc([#6:1])cc1Cl",
+      "statement": "Transform `C1CCC([*:1])CC1 -> Fc1ccc([*:1])cc1Cl` shifts `pchembl_value` by +1.983 \u00b1 0.391 (95% CI [+1.593, +2.374]) across n=3 pairs (top scaffold: `c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)...`)",
+      "std_delta": 0.3453,
+      "support": 3
+    },
+    {
+      "ci_high": 1.8106,
+      "ci_low": 1.5161,
+      "lhs": "C1CC([*:1])CCN1",
+      "mean_delta": 1.6633,
+      "property_name": "pchembl_value",
+      "rhs": "C1CN(CC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_004",
+      "scaffold_context": "c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC([#6:1])CCN1>>C1CN(CC[#6:1])C1",
+      "statement": "Transform `C1CC([*:1])CCN1 -> C1CN(CC[*:1])C1` shifts `pchembl_value` by +1.663 \u00b1 0.147 (95% CI [+1.516, +1.811]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4...`)",
+      "std_delta": 0.1301,
+      "support": 3
+    },
+    {
+      "ci_high": 1.9954,
+      "ci_low": 1.4112,
+      "lhs": "C1CCC([*:1])CC1",
+      "mean_delta": 1.7033,
+      "property_name": "pchembl_value",
+      "rhs": "Cc1cc([*:1])ccc1F",
+      "rule_id": "mmp_pchembl_value_005",
+      "scaffold_context": "c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)CC2)ncn1",
+      "smarts": "C1CCC([#6:1])CC1>>Cc1cc([#6:1])ccc1F",
+      "statement": "Transform `C1CCC([*:1])CC1 -> Cc1cc([*:1])ccc1F` shifts `pchembl_value` by +1.703 \u00b1 0.292 (95% CI [+1.411, +1.995]) across n=3 pairs (top scaffold: `c1cc(N2CCC(c3nc(C4CCCCC4)cn3CCN3CCC3)...`)",
+      "std_delta": 0.2581,
+      "support": 3
+    },
+    {
+      "ci_high": 1.8606,
+      "ci_low": 1.3874,
+      "lhs": "Nc1cc([*:1])ncn1",
+      "mean_delta": 1.624,
+      "property_name": "pchembl_value",
+      "rhs": "Nc1ncnc([*:1])c1Cl",
+      "rule_id": "mmp_pchembl_value_006",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "Nc1cc([#6:1])ncn1>>Nc1ncnc([#6:1])c1Cl",
+      "statement": "Transform `Nc1cc([*:1])ncn1 -> Nc1ncnc([*:1])c1Cl` shifts `pchembl_value` by +1.624 \u00b1 0.237 (95% CI [+1.387, +1.861]) across n=5 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)",
+      "std_delta": 0.27,
+      "support": 5
+    },
+    {
+      "ci_high": 1.6967,
+      "ci_low": 1.3633,
+      "lhs": "C1CC([*:1])CCN1",
+      "mean_delta": 1.53,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN(CC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_007",
+      "scaffold_context": "c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC([#6:1])CCN1>>C1CCN(CC[#6:1])C1",
+      "statement": "Transform `C1CC([*:1])CCN1 -> C1CCN(CC[*:1])C1` shifts `pchembl_value` by +1.530 \u00b1 0.167 (95% CI [+1.363, +1.697]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4...`)",
+      "std_delta": 0.1473,
+      "support": 3
+    },
+    {
+      "ci_high": 1.8995,
+      "ci_low": 1.2938,
+      "lhs": "C1CC([*:1])CCN1",
+      "mean_delta": 1.5967,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN(CC[*:1])CC1",
+      "rule_id": "mmp_pchembl_value_008",
+      "scaffold_context": "c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC([#6:1])CCN1>>C1CCN(CC[#6:1])CC1",
+      "statement": "Transform `C1CC([*:1])CCN1 -> C1CCN(CC[*:1])CC1` shifts `pchembl_value` by +1.597 \u00b1 0.303 (95% CI [+1.294, +1.899]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(C3CCNCC3)c(C3CCN(c4ccncn4...`)",
+      "std_delta": 0.2676,
+      "support": 3
+    },
+    {
+      "ci_high": 2.2071,
+      "ci_low": 1.2463,
+      "lhs": "OCC[*:1]",
+      "mean_delta": 1.7267,
+      "property_name": "pchembl_value",
+      "rhs": "CC(C)(C)NCC[*:1]",
+      "rule_id": "mmp_pchembl_value_009",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OCC[#6:1]>>CC(C)(C)NCC[#6:1]",
+      "statement": "Transform `OCC[*:1] -> CC(C)(C)NCC[*:1]` shifts `pchembl_value` by +1.727 \u00b1 0.480 (95% CI [+1.246, +2.207]) across n=3 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.4245,
+      "support": 3
+    },
+    {
+      "ci_high": 2.2071,
+      "ci_low": 1.2463,
+      "lhs": "OC[*:1]",
+      "mean_delta": 1.7267,
+      "property_name": "pchembl_value",
+      "rhs": "CC(C)(C)NC[*:1]",
+      "rule_id": "mmp_pchembl_value_010",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OC[#6:1]>>CC(C)(C)NC[#6:1]",
+      "statement": "Transform `OC[*:1] -> CC(C)(C)NC[*:1]` shifts `pchembl_value` by +1.727 \u00b1 0.480 (95% CI [+1.246, +2.207]) across n=3 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.4245,
+      "support": 3
+    },
+    {
+      "ci_high": 1.6174,
+      "ci_low": 1.1592,
+      "lhs": "Nc1cc([*:1])ncn1",
+      "mean_delta": 1.3883,
+      "property_name": "pchembl_value",
+      "rhs": "Nc1ncnc([*:1])c1Br",
+      "rule_id": "mmp_pchembl_value_011",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "Nc1cc([#6:1])ncn1>>Nc1ncnc([#6:1])c1Br",
+      "statement": "Transform `Nc1cc([*:1])ncn1 -> Nc1ncnc([*:1])c1Br` shifts `pchembl_value` by +1.388 \u00b1 0.229 (95% CI [+1.159, +1.617]) across n=6 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)",
+      "std_delta": 0.2863,
+      "support": 6
+    },
+    {
+      "ci_high": 2.2331,
+      "ci_low": 1.0869,
+      "lhs": "OCC[*:1]",
+      "mean_delta": 1.66,
+      "property_name": "pchembl_value",
+      "rhs": "C1CN(CC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_012",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OCC[#6:1]>>C1CN(CC[#6:1])C1",
+      "statement": "Transform `OCC[*:1] -> C1CN(CC[*:1])C1` shifts `pchembl_value` by +1.660 \u00b1 0.573 (95% CI [+1.087, +2.233]) across n=6 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.7162,
+      "support": 6
+    },
+    {
+      "ci_high": 2.2331,
+      "ci_low": 1.0869,
+      "lhs": "OC[*:1]",
+      "mean_delta": 1.66,
+      "property_name": "pchembl_value",
+      "rhs": "C1CN(C[*:1])C1",
+      "rule_id": "mmp_pchembl_value_013",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OC[#6:1]>>C1CN(C[#6:1])C1",
+      "statement": "Transform `OC[*:1] -> C1CN(C[*:1])C1` shifts `pchembl_value` by +1.660 \u00b1 0.573 (95% CI [+1.087, +2.233]) across n=6 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.7162,
+      "support": 6
+    },
+    {
+      "ci_high": 1.6346,
+      "ci_low": 1.0854,
+      "lhs": "Cn1cc([*:1])cn1",
+      "mean_delta": 1.36,
+      "property_name": "pchembl_value",
+      "rhs": "COc1ccc([*:1])cn1",
+      "rule_id": "mmp_pchembl_value_014",
+      "scaffold_context": "O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1",
+      "smarts": "Cn1cc([#6:1])cn1>>COc1ccc([#6:1])cn1",
+      "statement": "Transform `Cn1cc([*:1])cn1 -> COc1ccc([*:1])cn1` shifts `pchembl_value` by +1.360 \u00b1 0.275 (95% CI [+1.085, +1.635]) across n=3 pairs (top scaffold: `O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1`)",
+      "std_delta": 0.2427,
+      "support": 3
+    },
+    {
+      "ci_high": 1.7669,
+      "ci_low": 1.0781,
+      "lhs": "C1CC(C[*:1])N1",
+      "mean_delta": 1.4225,
+      "property_name": "pchembl_value",
+      "rhs": "C1CN(CC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_015",
+      "scaffold_context": "c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC(C[#6:1])N1>>C1CN(CC[#6:1])C1",
+      "statement": "Transform `C1CC(C[*:1])N1 -> C1CN(CC[*:1])C1` shifts `pchembl_value` by +1.423 \u00b1 0.344 (95% CI [+1.078, +1.767]) across n=4 pairs (top scaffold: `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)",
+      "std_delta": 0.3514,
+      "support": 4
+    },
+    {
+      "ci_high": 1.7669,
+      "ci_low": 1.0781,
+      "lhs": "C1CC([*:1])N1",
+      "mean_delta": 1.4225,
+      "property_name": "pchembl_value",
+      "rhs": "C1CN(C[*:1])C1",
+      "rule_id": "mmp_pchembl_value_016",
+      "scaffold_context": "c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC([#6:1])N1>>C1CN(C[#6:1])C1",
+      "statement": "Transform `C1CC([*:1])N1 -> C1CN(C[*:1])C1` shifts `pchembl_value` by +1.423 \u00b1 0.344 (95% CI [+1.078, +1.767]) across n=4 pairs (top scaffold: `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)",
+      "std_delta": 0.3514,
+      "support": 4
+    },
+    {
+      "ci_high": 2.1907,
+      "ci_low": 1.0093,
+      "lhs": "NC[*:1]",
+      "mean_delta": 1.6,
+      "property_name": "pchembl_value",
+      "rhs": "O=C(N[*:1])c1ccccc1",
+      "rule_id": "mmp_pchembl_value_017",
+      "scaffold_context": "c1ccc(-c2nnc3n2-c2cccnc2Nc2ccccc2-3)cc1",
+      "smarts": "NC[#6:1]>>O=C(N[#6:1])c1ccccc1",
+      "statement": "Transform `NC[*:1] -> O=C(N[*:1])c1ccccc1` shifts `pchembl_value` by +1.600 \u00b1 0.591 (95% CI [+1.009, +2.191]) across n=3 pairs (top scaffold: `c1ccc(-c2nnc3n2-c2cccnc2Nc2ccccc2-3)cc1`)",
+      "std_delta": 0.522,
+      "support": 3
+    },
+    {
+      "ci_high": 1.4795,
+      "ci_low": 0.9955,
+      "lhs": "C1CC(C[*:1])N1",
+      "mean_delta": 1.2375,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN(CC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_018",
+      "scaffold_context": "c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC(C[#6:1])N1>>C1CCN(CC[#6:1])C1",
+      "statement": "Transform `C1CC(C[*:1])N1 -> C1CCN(CC[*:1])C1` shifts `pchembl_value` by +1.238 \u00b1 0.242 (95% CI [+0.996, +1.480]) across n=4 pairs (top scaffold: `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)",
+      "std_delta": 0.2469,
+      "support": 4
+    },
+    {
+      "ci_high": 1.4795,
+      "ci_low": 0.9955,
+      "lhs": "C1CC([*:1])N1",
+      "mean_delta": 1.2375,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN(C[*:1])C1",
+      "rule_id": "mmp_pchembl_value_019",
+      "scaffold_context": "c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "C1CC([#6:1])N1>>C1CCN(C[#6:1])C1",
+      "statement": "Transform `C1CC([*:1])N1 -> C1CCN(C[*:1])C1` shifts `pchembl_value` by +1.238 \u00b1 0.242 (95% CI [+0.996, +1.480]) across n=4 pairs (top scaffold: `c1ccc(-c2cn(CC3CCN3)c(C3CCN(c4ccncn4)...`)",
+      "std_delta": 0.2469,
+      "support": 4
+    },
+    {
+      "ci_high": 1.9512,
+      "ci_low": 0.9888,
+      "lhs": "Nc1cc([*:1])ncn1",
+      "mean_delta": 1.47,
+      "property_name": "pchembl_value",
+      "rhs": "N#Cc1c(N)ncnc1[*:1]",
+      "rule_id": "mmp_pchembl_value_020",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "Nc1cc([#6:1])ncn1>>N#Cc1c(N)ncnc1[#6:1]",
+      "statement": "Transform `Nc1cc([*:1])ncn1 -> N#Cc1c(N)ncnc1[*:1]` shifts `pchembl_value` by +1.470 \u00b1 0.481 (95% CI [+0.989, +1.951]) across n=5 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)",
+      "std_delta": 0.549,
+      "support": 5
+    },
+    {
+      "ci_high": 2.6408,
+      "ci_low": 0.9842,
+      "lhs": "OCC[*:1]",
+      "mean_delta": 1.8125,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCC(NCC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_021",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OCC[#6:1]>>C1CCC(NCC[#6:1])C1",
+      "statement": "Transform `OCC[*:1] -> C1CCC(NCC[*:1])C1` shifts `pchembl_value` by +1.812 \u00b1 0.828 (95% CI [+0.984, +2.641]) across n=4 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.8452,
+      "support": 4
+    },
+    {
+      "ci_high": 2.6408,
+      "ci_low": 0.9842,
+      "lhs": "OC[*:1]",
+      "mean_delta": 1.8125,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCC(NC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_022",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OC[#6:1]>>C1CCC(NC[#6:1])C1",
+      "statement": "Transform `OC[*:1] -> C1CCC(NC[*:1])C1` shifts `pchembl_value` by +1.812 \u00b1 0.828 (95% CI [+0.984, +2.641]) across n=4 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.8452,
+      "support": 4
+    },
+    {
+      "ci_high": 1.7984,
+      "ci_low": 0.9683,
+      "lhs": "FC1CN(CC[*:1])C1",
+      "mean_delta": 1.3833,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN(CC[*:1])C1",
+      "rule_id": "mmp_pchembl_value_023",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "FC1CN(CC[#6:1])C1>>C1CCN(CC[#6:1])C1",
+      "statement": "Transform `FC1CN(CC[*:1])C1 -> C1CCN(CC[*:1])C1` shifts `pchembl_value` by +1.383 \u00b1 0.415 (95% CI [+0.968, +1.798]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4...`)",
+      "std_delta": 0.3668,
+      "support": 3
+    },
+    {
+      "ci_high": 1.7984,
+      "ci_low": 0.9683,
+      "lhs": "FC1CN(C[*:1])C1",
+      "mean_delta": 1.3833,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN(C[*:1])C1",
+      "rule_id": "mmp_pchembl_value_024",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "FC1CN(C[#6:1])C1>>C1CCN(C[#6:1])C1",
+      "statement": "Transform `FC1CN(C[*:1])C1 -> C1CCN(C[*:1])C1` shifts `pchembl_value` by +1.383 \u00b1 0.415 (95% CI [+0.968, +1.798]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4...`)",
+      "std_delta": 0.3668,
+      "support": 3
+    },
+    {
+      "ci_high": 1.7984,
+      "ci_low": 0.9683,
+      "lhs": "FC1CN([*:1])C1",
+      "mean_delta": 1.3833,
+      "property_name": "pchembl_value",
+      "rhs": "C1CCN([*:1])C1",
+      "rule_id": "mmp_pchembl_value_025",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "FC1CN([#6:1])C1>>C1CCN([#6:1])C1",
+      "statement": "Transform `FC1CN([*:1])C1 -> C1CCN([*:1])C1` shifts `pchembl_value` by +1.383 \u00b1 0.415 (95% CI [+0.968, +1.798]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCC3)c(C3CCN(c4ccncn4...`)",
+      "std_delta": 0.3668,
+      "support": 3
+    },
+    {
+      "ci_high": 1.1776,
+      "ci_low": 0.9424,
+      "lhs": "NC(=O)[*:1]",
+      "mean_delta": 1.06,
+      "property_name": "pchembl_value",
+      "rhs": "O=C[*:1]",
+      "rule_id": "mmp_pchembl_value_026",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "NC(=O)[#6:1]>>O=C[#6:1]",
+      "statement": "Transform `NC(=O)[*:1] -> O=C[*:1]` shifts `pchembl_value` by +1.060 \u00b1 0.118 (95% CI [+0.942, +1.178]) across n=3 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)",
+      "std_delta": 0.1039,
+      "support": 3
+    },
+    {
+      "ci_high": 1.13,
+      "ci_low": 0.915,
+      "lhs": "Cn1cc([*:1])cn1",
+      "mean_delta": 1.0225,
+      "property_name": "pchembl_value",
+      "rhs": "COc1ncc([*:1])cn1",
+      "rule_id": "mmp_pchembl_value_027",
+      "scaffold_context": "O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1",
+      "smarts": "Cn1cc([#6:1])cn1>>COc1ncc([#6:1])cn1",
+      "statement": "Transform `Cn1cc([*:1])cn1 -> COc1ncc([*:1])cn1` shifts `pchembl_value` by +1.022 \u00b1 0.107 (95% CI [+0.915, +1.130]) across n=4 pairs (top scaffold: `O=c1c(-c2cn[nH]c2)cc2cncnc2n1C1CCCCC1`)",
+      "std_delta": 0.1097,
+      "support": 4
+    },
+    {
+      "ci_high": 1.3815,
+      "ci_low": 0.8552,
+      "lhs": "Nc1cc([*:1])ncn1",
+      "mean_delta": 1.1183,
+      "property_name": "pchembl_value",
+      "rhs": "C=Cc1c(N)ncnc1[*:1]",
+      "rule_id": "mmp_pchembl_value_028",
+      "scaffold_context": "c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "Nc1cc([#6:1])ncn1>>C=Cc1c(N)ncnc1[#6:1]",
+      "statement": "Transform `Nc1cc([*:1])ncn1 -> C=Cc1c(N)ncnc1[*:1]` shifts `pchembl_value` by +1.118 \u00b1 0.263 (95% CI [+0.855, +1.381]) across n=6 pairs (top scaffold: `c1ccc(-c2cn(CCN3CCCC3)c(C3CCN(c4ccncn...`)",
+      "std_delta": 0.3288,
+      "support": 6
+    },
+    {
+      "ci_high": 2.2076,
+      "ci_low": 0.8474,
+      "lhs": "OCC[*:1]",
+      "mean_delta": 1.5275,
+      "property_name": "pchembl_value",
+      "rhs": "C(C[*:1])NCC1CC1",
+      "rule_id": "mmp_pchembl_value_029",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2)cc1",
+      "smarts": "OCC[#6:1]>>C(C[#6:1])NCC1CC1",
+      "statement": "Transform `OCC[*:1] -> C(C[*:1])NCC1CC1` shifts `pchembl_value` by +1.528 \u00b1 0.680 (95% CI [+0.847, +2.208]) across n=4 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ccncn4)CC3)n2...`)",
+      "std_delta": 0.694,
+      "support": 4
+    },
+    {
+      "ci_high": 1.4061,
+      "ci_low": 0.8406,
+      "lhs": "Fc1ccc([*:1])cc1",
+      "mean_delta": 1.1233,
+      "property_name": "pchembl_value",
+      "rhs": "C=C(C)[*:1]",
+      "rule_id": "mmp_pchembl_value_030",
+      "scaffold_context": "c1ccc(-c2c[nH]c(C3CCN(c4ncncc4-c4ccccc4)CC3)n2)cc1",
+      "smarts": "Fc1ccc([#6:1])cc1>>C=C(C)[#6:1]",
+      "statement": "Transform `Fc1ccc([*:1])cc1 -> C=C(C)[*:1]` shifts `pchembl_value` by +1.123 \u00b1 0.283 (95% CI [+0.841, +1.406]) across n=3 pairs (top scaffold: `c1ccc(-c2c[nH]c(C3CCN(c4ncncc4-c4cccc...`)",
+      "std_delta": 0.2499,
+      "support": 3
+    }
+  ]
+}

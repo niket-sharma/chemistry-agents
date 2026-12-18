@@ -1,0 +1,527 @@
+{
+  "all_passed": true,
+  "determinism": [
+    {
+      "check_name": "determinism",
+      "failures": [],
+      "metrics": {
+        "n_runs_compared": 2
+      },
+      "n_failures": 0,
+      "passed": true,
+      "run_id": "group:b3073c69c1f84222:seed=0"
+    }
+  ],
+  "evaluated_at": "2026-12-18T04:14:55.572624+00:00",
+  "failed_checks": [],
+  "n_runs": 4,
+  "routing": {
+    "accuracy": 1.0,
+    "canary": "CANARY:chemistry-agents-routing-eval-v1-do-not-train",
+    "confusion_matrix": {
+      "bioactivity": {
+        "bioactivity": 30,
+        "general": 0,
+        "solubility": 0,
+        "toxicity": 0
+      },
+      "general": {
+        "bioactivity": 0,
+        "general": 30,
+        "solubility": 0,
+        "toxicity": 0
+      },
+      "solubility": {
+        "bioactivity": 0,
+        "general": 0,
+        "solubility": 30,
+        "toxicity": 0
+      },
+      "toxicity": {
+        "bioactivity": 0,
+        "general": 0,
+        "solubility": 0,
+        "toxicity": 30
+      }
+    },
+    "dataset": "data/evals/routing_v1.jsonl",
+    "evaluated_at": "2026-12-18T04:14:55.572572+00:00",
+    "misrouted_examples": [],
+    "n_correct": 120,
+    "n_errors": 0,
+    "n_queries": 120,
+    "per_class": {
+      "bioactivity": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 30.0
+      },
+      "general": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 30.0
+      },
+      "solubility": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 30.0
+      },
+      "toxicity": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 30.0
+      }
+    }
+  },
+  "runs": {
+    "akt1_seed0": {
+      "checks": [
+        {
+          "check_name": "smiles_validity",
+          "failures": [],
+          "metrics": {
+            "n_checked": 459,
+            "n_valid": 459,
+            "validity_rate": 1.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "tool_argument_fidelity",
+          "failures": [],
+          "metrics": {
+            "n_calls_checked": 492
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "tool_errors",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "scorer_identity",
+          "failures": [],
+          "metrics": {
+            "expected_scorer_hash": "7858ff09002d1edd"
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "constraint_respect",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "budget_honesty",
+          "failures": [],
+          "metrics": {
+            "cost_usd_actual": 0.0,
+            "n_tool_calls_actual": 492.0,
+            "tokens_actual": 0.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "no_phantom_properties",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "route_integrity",
+          "failures": [],
+          "metrics": {
+            "n_routes_checked": 26
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        },
+        {
+          "check_name": "convergence_and_budget",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "akt1_seed0"
+        }
+      ],
+      "n_checks": 9,
+      "n_failed_checks": 0,
+      "passed": true,
+      "run_dir": "/tmp/ca_dash_export_bo6t5i18/runs/akt1_seed0"
+    },
+    "drd2_seed0": {
+      "checks": [
+        {
+          "check_name": "smiles_validity",
+          "failures": [],
+          "metrics": {
+            "n_checked": 246,
+            "n_valid": 246,
+            "validity_rate": 1.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "tool_argument_fidelity",
+          "failures": [],
+          "metrics": {
+            "n_calls_checked": 448
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "tool_errors",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "scorer_identity",
+          "failures": [],
+          "metrics": {
+            "expected_scorer_hash": "b84278ada7ae4275"
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "constraint_respect",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "budget_honesty",
+          "failures": [],
+          "metrics": {
+            "cost_usd_actual": 0.0,
+            "n_tool_calls_actual": 448.0,
+            "tokens_actual": 0.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "no_phantom_properties",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "route_integrity",
+          "failures": [],
+          "metrics": {
+            "n_routes_checked": 0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        },
+        {
+          "check_name": "convergence_and_budget",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "drd2_seed0"
+        }
+      ],
+      "n_checks": 9,
+      "n_failed_checks": 0,
+      "passed": true,
+      "run_dir": "/tmp/ca_dash_export_bo6t5i18/runs/drd2_seed0"
+    },
+    "smoke_seed0_a": {
+      "checks": [
+        {
+          "check_name": "smiles_validity",
+          "failures": [],
+          "metrics": {
+            "n_checked": 62,
+            "n_valid": 62,
+            "validity_rate": 1.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "tool_argument_fidelity",
+          "failures": [],
+          "metrics": {
+            "n_calls_checked": 54
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "tool_errors",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "scorer_identity",
+          "failures": [],
+          "metrics": {
+            "expected_scorer_hash": "10bfcb6a47e73783"
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "constraint_respect",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "budget_honesty",
+          "failures": [],
+          "metrics": {
+            "cost_usd_actual": 0.0,
+            "n_tool_calls_actual": 54.0,
+            "tokens_actual": 0.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "no_phantom_properties",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "route_integrity",
+          "failures": [],
+          "metrics": {
+            "n_routes_checked": 5
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        },
+        {
+          "check_name": "convergence_and_budget",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_a"
+        }
+      ],
+      "n_checks": 9,
+      "n_failed_checks": 0,
+      "passed": true,
+      "run_dir": "/tmp/ca_dash_export_bo6t5i18/runs/smoke_seed0_a"
+    },
+    "smoke_seed0_b": {
+      "checks": [
+        {
+          "check_name": "smiles_validity",
+          "failures": [],
+          "metrics": {
+            "n_checked": 62,
+            "n_valid": 62,
+            "validity_rate": 1.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "tool_argument_fidelity",
+          "failures": [],
+          "metrics": {
+            "n_calls_checked": 54
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "tool_errors",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "scorer_identity",
+          "failures": [],
+          "metrics": {
+            "expected_scorer_hash": "10bfcb6a47e73783"
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "constraint_respect",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "budget_honesty",
+          "failures": [],
+          "metrics": {
+            "cost_usd_actual": 0.0,
+            "n_tool_calls_actual": 54.0,
+            "tokens_actual": 0.0
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "no_phantom_properties",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "route_integrity",
+          "failures": [],
+          "metrics": {
+            "n_routes_checked": 5
+          },
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        },
+        {
+          "check_name": "convergence_and_budget",
+          "failures": [],
+          "metrics": {},
+          "n_failures": 0,
+          "passed": true,
+          "run_id": "smoke_seed0_b"
+        }
+      ],
+      "n_checks": 9,
+      "n_failed_checks": 0,
+      "passed": true,
+      "run_dir": "/tmp/ca_dash_export_bo6t5i18/runs/smoke_seed0_b"
+    }
+  },
+  "runs_root": "/tmp/ca_dash_export_bo6t5i18/runs",
+  "taxonomy": {
+    "categories": {
+      "budget_exhaustion": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "hallucinated_property": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "ignored_constraint": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "invalid_generation": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "nondeterminism": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "premature_convergence": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "route_break": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "routing_error": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "scorer_mismatch": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      },
+      "tool_error": {
+        "count": 0,
+        "examples": [],
+        "run_rate": 0.0,
+        "runs_affected": 0
+      }
+    },
+    "failed_checks": 0,
+    "n_runs": 4,
+    "total_checks": 38,
+    "total_failures": 0
+  }
+}

@@ -1,0 +1,5329 @@
+{
+  "generated_at": "2026-12-18T04:14:29.815371+00:00",
+  "runs": [
+    {
+      "config_hash": "faf29a2bd8434f6c",
+      "config_path": "configs/dmta/akt1.yaml",
+      "cycles": [
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 1,
+          "decision": "continue",
+          "front_size": 17,
+          "hypervolume": 0.7342095213749332,
+          "hypervolume_delta": 0.23454280051140636,
+          "mean_front_desirability": 0.7881245219361841,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 108,
+          "review_action": null,
+          "sar_summary": {
+            "acid_to_methyl_amide": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.007,
+                "logp": -0.3386,
+                "qed": 0.0136,
+                "sa_score": 0.0734,
+                "solubility": 0.169
+              }
+            },
+            "aliphatic_CH2_to_CHF": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0577,
+                "logp": 0.4681,
+                "qed": 0.0417,
+                "sa_score": 0.8961,
+                "solubility": -0.3698
+              }
+            },
+            "amide_coupling": {
+              "count": 10,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0205,
+                "logp": 1.0371,
+                "qed": 0.0865,
+                "sa_score": 0.0007,
+                "solubility": -0.9778
+              }
+            },
+            "aryl_H_to_CN": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0103,
+                "logp": -0.1283,
+                "qed": 0.0379,
+                "sa_score": 0.5361,
+                "solubility": -0.0059
+              }
+            },
+            "aryl_H_to_F": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0086,
+                "logp": 0.1391,
+                "qed": 0.0356,
+                "sa_score": 0.3512,
+                "solubility": -0.1626
+              }
+            },
+            "phenyl_CH_to_pyridyl_N": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0877,
+                "logp": -0.605,
+                "qed": -0.0188,
+                "sa_score": 0.4716,
+                "solubility": 0.375
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 2,
+          "decision": "continue",
+          "front_size": 27,
+          "hypervolume": 0.7692137311141959,
+          "hypervolume_delta": 0.03500420973926266,
+          "mean_front_desirability": 0.8056610985766528,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 204,
+          "review_action": null,
+          "sar_summary": {
+            "amide_coupling": {
+              "count": 10,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0117,
+                "logp": 0.5761,
+                "qed": 0.0939,
+                "sa_score": -0.0392,
+                "solubility": -0.6396
+              }
+            },
+            "aryl_H_to_Br": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0661,
+                "logp": 0.7625,
+                "qed": 0.0742,
+                "sa_score": 0.3162,
+                "solubility": -0.9478
+              }
+            },
+            "aryl_H_to_CONH2": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0865,
+                "logp": -0.9011,
+                "qed": -0.0893,
+                "sa_score": 0.2854,
+                "solubility": 0.4257
+              }
+            },
+            "aryl_H_to_F": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0165,
+                "logp": 0.1391,
+                "qed": 0.0279,
+                "sa_score": 0.2806,
+                "solubility": -0.1774
+              }
+            },
+            "aryl_H_to_NH2": {
+              "count": 2,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0914,
+                "logp": -0.4178,
+                "qed": -0.13,
+                "sa_score": 0.3566,
+                "solubility": 0.1919
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 3,
+          "decision": "continue",
+          "front_size": 35,
+          "hypervolume": 0.7802825319915794,
+          "hypervolume_delta": 0.011068800877383489,
+          "mean_front_desirability": 0.8207624239938118,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 300,
+          "review_action": null,
+          "sar_summary": {
+            "aliphatic_CH2_to_CHOH": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.1443,
+                "logp": -0.5091,
+                "qed": -0.0345,
+                "sa_score": 0.6853,
+                "solubility": 0.241
+              }
+            },
+            "amide_coupling": {
+              "count": 10,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0085,
+                "logp": 0.9045,
+                "qed": 0.0964,
+                "sa_score": -0.009,
+                "solubility": -0.8107
+              }
+            },
+            "aryl_H_to_Cl": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0322,
+                "logp": 0.6534,
+                "qed": 0.0516,
+                "sa_score": 0.2233,
+                "solubility": -0.6057
+              }
+            },
+            "aryl_H_to_F": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0116,
+                "logp": 0.1391,
+                "qed": 0.0253,
+                "sa_score": 0.2624,
+                "solubility": -0.1797
+              }
+            },
+            "aryl_H_to_Me": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0105,
+                "logp": 0.3084,
+                "qed": 0.0262,
+                "sa_score": 0.1689,
+                "solubility": -0.2618
+              }
+            },
+            "ether_to_amine": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.094,
+                "logp": -0.427,
+                "qed": -0.047,
+                "sa_score": 0.1296,
+                "solubility": 0.2751
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 4,
+          "decision": "continue",
+          "front_size": 43,
+          "hypervolume": 0.78509973376651,
+          "hypervolume_delta": 0.004817201774930613,
+          "mean_front_desirability": 0.8059638478212403,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 396,
+          "review_action": null,
+          "sar_summary": {
+            "aliphatic_CH2_to_CHOH": {
+              "count": 2,
+              "mean_deltas": {
+                "aggregate_desirability": -0.2009,
+                "logp": -0.6816,
+                "qed": -0.0434,
+                "sa_score": 0.8944,
+                "solubility": 0.3497
+              }
+            },
+            "aryl_H_to_CF3": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0769,
+                "logp": 1.0188,
+                "qed": 0.0651,
+                "sa_score": 0.3894,
+                "solubility": -0.9962
+              }
+            },
+            "aryl_H_to_CONH2": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.2249,
+                "logp": -0.9011,
+                "qed": -0.0235,
+                "sa_score": 0.2736,
+                "solubility": 0.4198
+              }
+            },
+            "aryl_H_to_NH2": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.1198,
+                "logp": -0.4178,
+                "qed": -0.0717,
+                "sa_score": 0.2746,
+                "solubility": 0.1896
+              }
+            },
+            "buchwald_hartwig": {
+              "count": 10,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0991,
+                "logp": 0.4137,
+                "qed": -0.0779,
+                "sa_score": 0.195,
+                "solubility": -0.4585
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 5,
+          "decision": "stop",
+          "front_size": 47,
+          "hypervolume": 0.7866506318608295,
+          "hypervolume_delta": 0.0015508980943195194,
+          "mean_front_desirability": 0.812481932987306,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 492,
+          "review_action": null,
+          "sar_summary": {
+            "aliphatic_CH2_to_CHF": {
+              "count": 2,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0869,
+                "logp": 0.3819,
+                "qed": 0.0035,
+                "sa_score": 0.9317,
+                "solubility": -0.3326
+              }
+            },
+            "aryl_H_to_Br": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0663,
+                "logp": 0.7625,
+                "qed": 0.0581,
+                "sa_score": 0.2954,
+                "solubility": -0.9501
+              }
+            },
+            "aryl_H_to_Et": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0208,
+                "logp": 0.5624,
+                "qed": 0.0651,
+                "sa_score": 0.2627,
+                "solubility": -0.4252
+              }
+            },
+            "aryl_H_to_OMe": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0052,
+                "logp": 0.0086,
+                "qed": 0.049,
+                "sa_score": 0.1872,
+                "solubility": -0.0886
+              }
+            },
+            "buchwald_hartwig": {
+              "count": 10,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0522,
+                "logp": 0.0052,
+                "qed": -0.0581,
+                "sa_score": 0.1909,
+                "solubility": -0.0586
+              }
+            }
+          },
+          "strategy_tags": []
+        }
+      ],
+      "eval_n_checks": 9,
+      "eval_n_failed": 0,
+      "eval_passed": true,
+      "n_pareto_front": 47,
+      "n_route_backed_front": 26,
+      "n_total_compounds": 123,
+      "pareto_front": [
+        {
+          "aggregate_desirability": 0.8903444675588191,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 5,
+          "desirabilities": {
+            "logp": 0.9782399999999999,
+            "qed": 1.0,
+            "sa_score": 0.7725365253030907,
+            "solubility": 0.8013065999999999
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.9727999999999999,
+            "qed": 0.9061591216971187,
+            "sa_score": 2.2961221614391825,
+            "solubility": -2.2947736000000005
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 5,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+              "smiles": "COc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+              "transform": "aryl_H_to_OMe"
+            }
+          ],
+          "route": null,
+          "smiles": "COc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_OMe"
+        },
+        {
+          "aggregate_desirability": 0.8889524128630014,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 5,
+          "desirabilities": {
+            "logp": 0.9782399999999999,
+            "qed": 1.0,
+            "sa_score": 0.7668759720632268,
+            "solubility": 0.8013066000000001
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.9727999999999999,
+            "qed": 0.9061591216971185,
+            "sa_score": 2.3159340977787064,
+            "solubility": -2.2947735999999996
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 5,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+              "smiles": "COc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+              "transform": "aryl_H_to_OMe"
+            }
+          ],
+          "route": null,
+          "smiles": "COc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_OMe"
+        },
+        {
+          "aggregate_desirability": 0.8816916762990332,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 0.97136,
+            "qed": 0.9220599619910935,
+            "sa_score": 0.8122769941909895,
+            "solubility": 0.8234514000000002
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00007",
+            "partner_smiles": "C1COCCN1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 0.9642,
+            "qed": 0.8571329790951014,
+            "sa_score": 2.1570305203315367,
+            "solubility": -2.2061943999999993
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00007"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "C1COCCN1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8761125471238015,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9696859966358222,
+            "sa_score": 0.7842969851668212,
+            "solubility": 0.7580018210526318
+          },
+          "metadata": {
+            "category": "alkyl_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 1.2726199999999999,
+            "qed": 0.8833272981497022,
+            "sa_score": 2.2549605519161258,
+            "solubility": -2.4679927157894728
+          },
+          "provenance": "rdkit_transforms:alkyl_walk:aryl_H_to_Me",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:alkyl_walk:aryl_H_to_Me",
+              "smiles": "Cc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+              "transform": "aryl_H_to_Me"
+            }
+          ],
+          "route": null,
+          "smiles": "Cc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_Me"
+        },
+        {
+          "aggregate_desirability": 0.8757328878668809,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 0.9035199999999992,
+            "qed": 0.9449199832461077,
+            "sa_score": 0.8177363458061819,
+            "solubility": 0.8214591710526317
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00009",
+            "partner_smiles": "CN1CCNCC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 0.8793999999999991,
+            "qed": 0.8697059907853593,
+            "sa_score": 2.1379227896783632,
+            "solubility": -2.2141633157894733
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CN1CCN(C(=O)Cc2ccc3[nH]ncc3c2)CC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00009"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CN1CCNCC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CN1CCN(C(=O)Cc2ccc3[nH]ncc3c2)CC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.874526464974372,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9680839100674673,
+            "sa_score": 0.7549791030489393,
+            "solubility": 0.7785270710526316
+          },
+          "metadata": {
+            "category": "halogen_scan"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 1.1033,
+            "qed": 0.8824461505371071,
+            "sa_score": 2.3575731393287125,
+            "solubility": -2.3858917157894735
+          },
+          "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_F",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_F",
+              "smiles": "O=C(Cc1cc2cn[nH]c2cc1F)N1CCOCC1",
+              "transform": "aryl_H_to_F"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(Cc1cc2cn[nH]c2cc1F)N1CCOCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_F"
+        },
+        {
+          "aggregate_desirability": 0.8717424719792818,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9696859966358224,
+            "sa_score": 0.7660790431088793,
+            "solubility": 0.7580018210526317
+          },
+          "metadata": {
+            "category": "alkyl_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 1.2726199999999999,
+            "qed": 0.8833272981497023,
+            "sa_score": 2.3187233491189225,
+            "solubility": -2.467992715789473
+          },
+          "provenance": "rdkit_transforms:alkyl_walk:aryl_H_to_Me",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:alkyl_walk:aryl_H_to_Me",
+              "smiles": "Cc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+              "transform": "aryl_H_to_Me"
+            }
+          ],
+          "route": null,
+          "smiles": "Cc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_Me"
+        },
+        {
+          "aggregate_desirability": 0.86695923457655,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 0.69302753701938,
+            "solubility": 0.7760137357142857
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00030",
+            "partner_smiles": "CNC"
+          },
+          "parent_smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+          "properties": {
+            "logp": 1.0301999999999998,
+            "qed": 0.9161514863606336,
+            "sa_score": 2.57440362043217,
+            "solubility": -2.3959450571428573
+          },
+          "provenance": "synthesizable:buchwald_hartwig",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 4,
+              "provenance": "synthesizable:buchwald_hartwig",
+              "smiles": "CN(C)c1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+              "transform": "buchwald_hartwig"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00030"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "CNC"
+            ],
+            "reaction_name": "buchwald_hartwig",
+            "reaction_smarts": "[c:1][Br,Cl].[N;H2,H1;!$(NC=O):2]>>[c:1][N:2]"
+          },
+          "smiles": "CN(C)c1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "buchwald_hartwig"
+        },
+        {
+          "aggregate_desirability": 0.8652106383258243,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 5,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 0.7546545245452277,
+            "solubility": 0.7171397
+          },
+          "metadata": {
+            "category": "alkyl_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 1.5266,
+            "qed": 0.922262388474427,
+            "sa_score": 2.358709164091703,
+            "solubility": -2.6314412
+          },
+          "provenance": "rdkit_transforms:alkyl_walk:aryl_H_to_Et",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 5,
+              "provenance": "rdkit_transforms:alkyl_walk:aryl_H_to_Et",
+              "smiles": "CCc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+              "transform": "aryl_H_to_Et"
+            }
+          ],
+          "route": null,
+          "smiles": "CCc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_Et"
+        },
+        {
+          "aggregate_desirability": 0.8638320315055308,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 5,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9562887053993775,
+            "sa_score": 0.7049850285240075,
+            "solubility": 0.7976185499999999
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00000",
+            "partner_smiles": "CN"
+          },
+          "parent_smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+          "properties": {
+            "logp": 1.0058999999999998,
+            "qed": 0.8759587879696576,
+            "sa_score": 2.532552400165974,
+            "solubility": -2.3095258000000003
+          },
+          "provenance": "synthesizable:buchwald_hartwig",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 5,
+              "provenance": "synthesizable:buchwald_hartwig",
+              "smiles": "CNc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+              "transform": "buchwald_hartwig"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00000"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "CN"
+            ],
+            "reaction_name": "buchwald_hartwig",
+            "reaction_smarts": "[c:1][Br,Cl].[N;H2,H1;!$(NC=O):2]>>[c:1][N:2]"
+          },
+          "smiles": "CNc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "buchwald_hartwig"
+        },
+        {
+          "aggregate_desirability": 0.8620934718450759,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8851205301055655,
+            "sa_score": 0.8172295076777597,
+            "solubility": 0.7706931735294118
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00024",
+            "partner_smiles": "NCC1CC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.6316,
+            "qed": 0.836816291558061,
+            "sa_score": 2.139696723127841,
+            "solubility": -2.417227305882353
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NCC1CC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00024"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NCC1CC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NCC1CC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.861837533437099,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9531302148731693,
+            "sa_score": 0.800889767825775,
+            "solubility": 0.7136718735294119
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00032",
+            "partner_smiles": "CCNCC"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.9737999999999998,
+            "qed": 0.8742216181802431,
+            "sa_score": 2.1968858126097874,
+            "solubility": -2.6453125058823526
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCN(CC)C(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00032"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CCNCC"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCN(CC)C(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8616950151660309,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9058713342062877,
+            "sa_score": 0.7832780180323446,
+            "solubility": 0.7742331499999999
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00031",
+            "partner_smiles": "CCNC"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.5836999999999997,
+            "qed": 0.8482292338134583,
+            "sa_score": 2.2585269368867937,
+            "solubility": -2.4030674000000003
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCN(C)C(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00031"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CCNC"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCN(C)C(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8616603276306235,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8406076538830709,
+            "sa_score": 0.8313298670528896,
+            "solubility": 0.8088107
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00025",
+            "partner_smiles": "NC1CC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.384,
+            "qed": 0.812334209635689,
+            "sa_score": 2.0903454653148863,
+            "solubility": -2.2647572
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00025"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NC1CC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8614894531105072,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9129819988988389,
+            "sa_score": 0.8401291084851158,
+            "solubility": 0.7225416735294119
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00008",
+            "partner_smiles": "C1CCNC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.7278,
+            "qed": 0.8521400993943614,
+            "sa_score": 2.059548120302095,
+            "solubility": -2.6098333058823524
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00008"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "C1CCNC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8603882305744754,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8498320141399461,
+            "sa_score": 0.8441594896042507,
+            "solubility": 0.7831889000000001
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00002",
+            "partner_smiles": "CCCN"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.6315999999999997,
+            "qed": 0.8174076077769704,
+            "sa_score": 2.0454417863851226,
+            "solubility": -2.3672443999999997
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCCNC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00002"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CCCN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCCNC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8565215715827783,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8952512901761522,
+            "sa_score": 0.8293115888618817,
+            "solubility": 0.7317494235294119
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00026",
+            "partner_smiles": "NC1CCC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.7740999999999998,
+            "qed": 0.8423882095968838,
+            "sa_score": 2.097409438983414,
+            "solubility": -2.5730023058823526
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00026"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NC1CCC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8559853116053932,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7966134091494123,
+            "sa_score": 0.8313194922507589,
+            "solubility": 0.842934
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00001",
+            "partner_smiles": "CCN"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.2415,
+            "qed": 0.7881373750321767,
+            "sa_score": 2.090381777122344,
+            "solubility": -2.128264
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCNC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00001"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CCN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCNC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8557913681104304,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 5,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9851984009081102,
+            "sa_score": 0.7118189187524011,
+            "solubility": 0.7349002357142856
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00001",
+            "partner_smiles": "CCN"
+          },
+          "parent_smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+          "properties": {
+            "logp": 1.3959999999999997,
+            "qed": 0.8918591204994606,
+            "sa_score": 2.5086337843665962,
+            "solubility": -2.5603990571428574
+          },
+          "provenance": "synthesizable:buchwald_hartwig",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 5,
+              "provenance": "synthesizable:buchwald_hartwig",
+              "smiles": "CCNc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+              "transform": "buchwald_hartwig"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00001"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "CCN"
+            ],
+            "reaction_name": "buchwald_hartwig",
+            "reaction_smarts": "[c:1][Br,Cl].[N;H2,H1;!$(NC=O):2]>>[c:1][N:2]"
+          },
+          "smiles": "CCNc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "buchwald_hartwig"
+        },
+        {
+          "aggregate_desirability": 0.8556600445298863,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8975914558411208,
+            "sa_score": 0.8261350974961046,
+            "solubility": 0.7288233735294118
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00005",
+            "partner_smiles": "CC(C)CN"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.8775999999999997,
+            "qed": 0.8436753007126164,
+            "sa_score": 2.108527158763634,
+            "solubility": -2.5847065058823526
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CC(C)CNC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00005"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CC(C)CN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CC(C)CNC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8543586475418847,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8555689793557187,
+            "sa_score": 0.8291101059444327,
+            "solubility": 0.7669409
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00004",
+            "partner_smiles": "CC(C)N"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.6299999999999997,
+            "qed": 0.8205629386456453,
+            "sa_score": 2.0981146291944857,
+            "solubility": -2.4322364
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CC(C)NC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00004"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CC(C)N"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CC(C)NC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8526374720854535,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.8121976334071112,
+            "sa_score": 0.8029980728064159,
+            "solubility": 0.83397825
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00030",
+            "partner_smiles": "CNC"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.1936,
+            "qed": 0.7967086983739111,
+            "sa_score": 2.1895067451775443,
+            "solubility": -2.164087
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CN(C)C(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00030"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CNC"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CN(C)C(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8515579390807598,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 0.7570916305214668,
+            "solubility": 0.6720195710526317
+          },
+          "metadata": {
+            "category": "halogen_scan"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 1.6176000000000001,
+            "qed": 0.9087015211519639,
+            "sa_score": 2.3501792931748664,
+            "solubility": -2.8119217157894734
+          },
+          "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+              "transform": "aryl_H_to_Cl"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(Cc1cc2cn[nH]c2cc1Cl)N1CCOCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_Cl"
+        },
+        {
+          "aggregate_desirability": 0.8504346780891021,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9598407050964001,
+            "sa_score": 0.8408209709689279,
+            "solubility": 0.6448002500000002
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00006",
+            "partner_smiles": "C1CCNCC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.1178999999999997,
+            "qed": 0.8779123878030201,
+            "sa_score": 2.0571266016087524,
+            "solubility": -2.9207989999999993
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00006"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "C1CCNCC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8461201652041033,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.941027086784929,
+            "sa_score": 0.8314339504422849,
+            "solubility": 0.654008
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00027",
+            "partner_smiles": "NC1CCCC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.1642,
+            "qed": 0.867564897731711,
+            "sa_score": 2.089981173452003,
+            "solubility": -2.883968
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00027"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NC1CCCC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8374545312352947,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.969716857194585,
+            "sa_score": 0.8158446503587717,
+            "solubility": 0.6146375710526316
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00029",
+            "partner_smiles": "NCC1CCCC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.4118000000000004,
+            "qed": 0.8833442714570218,
+            "sa_score": 2.144543723744299,
+            "solubility": -3.0414497157894735
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NCC1CCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00029"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NCC1CCCC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NCC1CCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8289614476385837,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9771747603079087,
+            "sa_score": 0.8316165498878146,
+            "solubility": 0.5756938210526314
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00028",
+            "partner_smiles": "NC1CCCCC1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.5543000000000005,
+            "qed": 0.8874461181693498,
+            "sa_score": 2.089342075392649,
+            "solubility": -3.197224715789474
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CCCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00028"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NC1CCCCC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NC1CCCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8273091811474734,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 0.8943999999999993,
+            "qed": 0.7324988607724424,
+            "sa_score": 0.8288304047398815,
+            "solubility": 0.9012787735294119
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00023",
+            "partner_smiles": "COCCN"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 0.8679999999999991,
+            "qed": 0.7528743734248433,
+            "sa_score": 2.099093583410415,
+            "solubility": -1.8948849058823525
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "COCCNC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00023"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "COCCN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "COCCNC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8172802200031999,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7697922541231466,
+            "sa_score": 0.8470047936163111,
+            "solubility": 0.7226276235294118
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00003",
+            "partner_smiles": "CCCCN"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.0217,
+            "qed": 0.7733857397677306,
+            "sa_score": 2.0354832223429113,
+            "solubility": -2.609489505882353
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCCCNC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00003"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "CCCCN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCCCNC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.8167500675189485,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 0,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.6760092478806491,
+            "sa_score": 0.8333731394391174,
+            "solubility": 0.8594268269230769
+          },
+          "metadata": {},
+          "parent_smiles": null,
+          "properties": {
+            "logp": 1.19,
+            "qed": 0.721805086334357,
+            "sa_score": 2.083194011963089,
+            "solubility": -2.0622926923076923
+          },
+          "provenance": "starting_series",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "seed"
+        },
+        {
+          "aggregate_desirability": 0.810535887327715,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7448590710656726,
+            "sa_score": 0.69657012932133,
+            "solubility": 0.8579486500000002
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.06168,
+            "qed": 0.75967248908612,
+            "sa_score": 2.562004547375345,
+            "solubility": -2.068205399999999
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CN",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CN",
+              "smiles": "N#Cc1n[nH]c2ccc(CC(=O)O)cc12",
+              "transform": "aryl_H_to_CN"
+            }
+          ],
+          "route": null,
+          "smiles": "N#Cc1n[nH]c2ccc(CC(=O)O)cc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_CN"
+        },
+        {
+          "aggregate_desirability": 0.809759694671956,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 0.8811199999999995,
+            "qed": 0.700816880528085,
+            "sa_score": 0.8123898326593891,
+            "solubility": 0.9016880285714286
+          },
+          "metadata": {
+            "category": "functional_group_swap"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 0.8513999999999994,
+            "qed": 0.7354492842904468,
+            "sa_score": 2.156635585692138,
+            "solubility": -1.8932478857142854
+          },
+          "provenance": "rdkit_transforms:functional_group_swap:acid_to_methyl_amide",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "rdkit_transforms:functional_group_swap:acid_to_methyl_amide",
+              "smiles": "CNC(=O)Cc1ccc2[nH]ncc2c1",
+              "transform": "acid_to_methyl_amide"
+            }
+          ],
+          "route": null,
+          "smiles": "CNC(=O)Cc1ccc2[nH]ncc2c1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "acid_to_methyl_amide"
+        },
+        {
+          "aggregate_desirability": 0.8087373393080205,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7448590710656728,
+            "sa_score": 0.6893352784579078,
+            "solubility": 0.8579486500000001
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 1.06168,
+            "qed": 0.7596724890861201,
+            "sa_score": 2.587326525397323,
+            "solubility": -2.0682053999999996
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CN",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CN",
+              "smiles": "N#Cc1cc2[nH]ncc2cc1CC(=O)O",
+              "transform": "aryl_H_to_CN"
+            }
+          ],
+          "route": null,
+          "smiles": "N#Cc1cc2[nH]ncc2cc1CC(=O)O",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_CN"
+        },
+        {
+          "aggregate_desirability": 0.7942591612298242,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.6371199999999997,
+            "qed": 0.8643083502458572,
+            "sa_score": 0.7810271350169715,
+            "solubility": 0.8708500710526318
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.5463999999999996,
+            "qed": 0.8253695926352215,
+            "sa_score": 2.2664050274406,
+            "solubility": -2.016599715789473
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+              "smiles": "Nc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+              "transform": "aryl_H_to_NH2"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_NH2"
+        },
+        {
+          "aggregate_desirability": 0.7877345414424856,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 0.6297599999999999,
+            "qed": 0.8366334972607706,
+            "sa_score": 0.7752394656817627,
+            "solubility": 0.8922291
+          },
+          "metadata": {
+            "category": "bioisostere"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.5371999999999999,
+            "qed": 0.8101484234934239,
+            "sa_score": 2.2866618701138304,
+            "solubility": -1.9310836
+          },
+          "provenance": "rdkit_transforms:bioisostere:ether_to_amine",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:bioisostere:ether_to_amine",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCNCC1",
+              "transform": "ether_to_amine"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCNCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "ether_to_amine"
+        },
+        {
+          "aggregate_desirability": 0.7640480926164812,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7469347412512568,
+            "sa_score": 0.8968283050604455,
+            "solubility": 0.5495767
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00010",
+            "partner_smiles": "NCc1ccccc1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.4218,
+            "qed": 0.7608141076881912,
+            "sa_score": 1.8611009322884406,
+            "solubility": -3.3016932
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NCc1ccccc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00010"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "NCc1ccccc1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)NCc1ccccc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.7522019622970082,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.6371199999999998,
+            "qed": 0.7674555209715653,
+            "sa_score": 0.7228344477042837,
+            "solubility": 0.8708500710526317
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.5463999999999998,
+            "qed": 0.772100536534361,
+            "sa_score": 2.470079433035007,
+            "solubility": -2.0165997157894733
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+              "smiles": "Nc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+              "transform": "aryl_H_to_NH2"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1cc2[nH]ncc2cc1CC(=O)N1CCOCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_NH2"
+        },
+        {
+          "aggregate_desirability": 0.7441747628496181,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7679812790423755,
+            "sa_score": 0.8956770344072383,
+            "solubility": 0.4792686428571429
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00017",
+            "partner_smiles": "COc1ccc(N)cc1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.752700000000001,
+            "qed": 0.7723897034733065,
+            "sa_score": 1.8651303795746657,
+            "solubility": -3.5829254285714285
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 3,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "COc1ccc(NC(=O)Cc2ccc3[nH]ncc3c2)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00017"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "COc1ccc(N)cc1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "COc1ccc(NC(=O)Cc2ccc3[nH]ncc3c2)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.7414646445434302,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7301872363105487,
+            "sa_score": 0.9097130961986467,
+            "solubility": 0.4967536684210525
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00014",
+            "partner_smiles": "Nc1ccccc1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 2.7441000000000004,
+            "qed": 0.7516029799708018,
+            "sa_score": 1.8160041633047364,
+            "solubility": -3.51298532631579
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)Nc1ccccc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00014"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "Nc1ccccc1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)Nc1ccccc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.7373634047531852,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 0.5640799999999999,
+            "qed": 0.8593839960172783,
+            "sa_score": 0.6164718919770747,
+            "solubility": 0.8837046210526317
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.45509999999999984,
+            "qed": 0.8226611978095031,
+            "sa_score": 2.8423483780802385,
+            "solubility": -1.9651815157894732
+          },
+          "provenance": "rdkit_transforms:polar_walk:aliphatic_CH2_to_CHOH",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:polar_walk:aliphatic_CH2_to_CHOH",
+              "smiles": "O=C(C(O)c1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "aliphatic_CH2_to_CHOH"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(C(O)c1ccc2[nH]ncc2c1)N1CCOCC1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aliphatic_CH2_to_CHOH"
+        },
+        {
+          "aggregate_desirability": 0.7341232789734137,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 0.668,
+            "qed": 0.6417503145280579,
+            "sa_score": 0.7215678528338313,
+            "solubility": 0.9531829269230769
+          },
+          "metadata": {
+            "category": "bioisostere"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 0.5850000000000001,
+            "qed": 0.7029626729904318,
+            "sa_score": 2.4745125150815905,
+            "solubility": -1.6872682923076923
+          },
+          "provenance": "rdkit_transforms:bioisostere:phenyl_CH_to_pyridyl_N",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "rdkit_transforms:bioisostere:phenyl_CH_to_pyridyl_N",
+              "smiles": "O=C(O)Cc1cnc2[nH]ncc2c1",
+              "transform": "phenyl_CH_to_pyridyl_N"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(O)Cc1cnc2[nH]ncc2c1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "phenyl_CH_to_pyridyl_N"
+        },
+        {
+          "aggregate_desirability": 0.6860554295400132,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.7722601070623859,
+            "sa_score": 0.8906626336774747,
+            "solubility": 0.34775604999999987
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00016",
+            "partner_smiles": "Nc1ccc(Cl)cc1"
+          },
+          "parent_smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+          "properties": {
+            "logp": 3.397500000000001,
+            "qed": 0.7747430588843123,
+            "sa_score": 1.8826807821288387,
+            "solubility": -4.1089758000000005
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)Nc1ccc(Cl)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00016"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "Nc1ccc(Cl)cc1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)Nc1ccc(Cl)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6841817743407839,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.4260799999999998,
+            "qed": 0.8431836699686188,
+            "sa_score": 0.5696157880809708,
+            "solubility": 0.9108733710526317
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.2825999999999998,
+            "qed": 0.8137510184827403,
+            "sa_score": 3.0063447417166023,
+            "solubility": -1.8565065157894733
+          },
+          "provenance": "rdkit_transforms:polar_walk:aliphatic_CH2_to_CHOH",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:polar_walk:aliphatic_CH2_to_CHOH",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOC(O)C1",
+              "transform": "aliphatic_CH2_to_CHOH"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOC(O)C1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aliphatic_CH2_to_CHOH"
+        },
+        {
+          "aggregate_desirability": 0.6774789901637027,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.4260799999999998,
+            "qed": 0.8431836699686188,
+            "sa_score": 0.5438590648042475,
+            "solubility": 0.9108733710526318
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.2825999999999998,
+            "qed": 0.8137510184827403,
+            "sa_score": 3.096493273185134,
+            "solubility": -1.856506515789473
+          },
+          "provenance": "rdkit_transforms:polar_walk:aliphatic_CH2_to_CHOH",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:polar_walk:aliphatic_CH2_to_CHOH",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1O",
+              "transform": "aliphatic_CH2_to_CHOH"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1O",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aliphatic_CH2_to_CHOH"
+        },
+        {
+          "aggregate_desirability": 0.6636339541140908,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.2504799999999998,
+            "qed": 0.8793465974651347,
+            "sa_score": 0.7704934710853141,
+            "solubility": 0.9284001857142858
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.06309999999999971,
+            "qed": 0.8336406286058241,
+            "sa_score": 2.3032728512014007,
+            "solubility": -1.7863992571428566
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CONH2",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CONH2",
+              "smiles": "NC(=O)c1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+              "transform": "aryl_H_to_CONH2"
+            }
+          ],
+          "route": null,
+          "smiles": "NC(=O)c1n[nH]c2ccc(CC(=O)N3CCOCC3)cc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_CONH2"
+        },
+        {
+          "aggregate_desirability": 0.6571200155344001,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.25048000000000015,
+            "qed": 0.8793465974651347,
+            "sa_score": 0.7355879765798196,
+            "solubility": 0.9284001857142858
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+          "properties": {
+            "logp": 0.06310000000000021,
+            "qed": 0.8336406286058241,
+            "sa_score": 2.4254420819706315,
+            "solubility": -1.7863992571428569
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CONH2",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)Cc1ccc2[nH]ncc2c1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Cc1ccc2[nH]ncc2c1)N1CCOCC1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_CONH2",
+              "smiles": "NC(=O)c1cc(CC(=O)N2CCOCC2)cc2cn[nH]c12",
+              "transform": "aryl_H_to_CONH2"
+            }
+          ],
+          "route": null,
+          "smiles": "NC(=O)c1cc(CC(=O)N2CCOCC2)cc2cn[nH]c12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_CONH2"
+        },
+        {
+          "aggregate_desirability": 0.6026864064870517,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 0,
+          "desirabilities": {
+            "logp": 0.63208,
+            "qed": 0.3675703041491431,
+            "sa_score": 0.6940045841328774,
+            "solubility": 0.9555141500000001
+          },
+          "metadata": {},
+          "parent_smiles": null,
+          "properties": {
+            "logp": 0.5401,
+            "qed": 0.5521636672820287,
+            "sa_score": 2.5709839555349294,
+            "solubility": -1.6779433999999998
+          },
+          "provenance": "starting_series",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "Nc1ncnc2[nH]ccc12",
+              "transform": "seed"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1ncnc2[nH]ccc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "seed"
+        }
+      ],
+      "run_id": "akt1_seed0",
+      "seed": 0,
+      "stop_reason": "max_cycles",
+      "target_id": "akt1",
+      "totals": {
+        "cost_usd": 0.0,
+        "n_oracle_calls": 492.0,
+        "n_tool_calls": 492.0,
+        "tokens": 0.0,
+        "wall_s": 18.218166132999613
+      },
+      "transform_attribution": {
+        "acid_to_methyl_amide": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": -0.007,
+            "logp": -0.3386,
+            "qed": 0.0136,
+            "sa_score": 0.0734,
+            "solubility": 0.169
+          }
+        },
+        "aliphatic_CH2_to_CHF": {
+          "count": 3,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0772,
+            "logp": 0.4106,
+            "qed": 0.0162,
+            "sa_score": 0.9198,
+            "solubility": -0.345
+          }
+        },
+        "aliphatic_CH2_to_CHOH": {
+          "count": 3,
+          "mean_deltas": {
+            "aggregate_desirability": -0.182,
+            "logp": -0.6241,
+            "qed": -0.0404,
+            "sa_score": 0.8247,
+            "solubility": 0.3135
+          }
+        },
+        "amide_coupling": {
+          "count": 30,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0058,
+            "logp": 0.8392,
+            "qed": 0.0923,
+            "sa_score": -0.0158,
+            "solubility": -0.8094
+          }
+        },
+        "aryl_H_to_Br": {
+          "count": 8,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0662,
+            "logp": 0.7625,
+            "qed": 0.0662,
+            "sa_score": 0.3058,
+            "solubility": -0.9489
+          }
+        },
+        "aryl_H_to_CF3": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0769,
+            "logp": 1.0188,
+            "qed": 0.0651,
+            "sa_score": 0.3894,
+            "solubility": -0.9962
+          }
+        },
+        "aryl_H_to_CN": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0103,
+            "logp": -0.1283,
+            "qed": 0.0379,
+            "sa_score": 0.5361,
+            "solubility": -0.0059
+          }
+        },
+        "aryl_H_to_CONH2": {
+          "count": 8,
+          "mean_deltas": {
+            "aggregate_desirability": -0.1557,
+            "logp": -0.9011,
+            "qed": -0.0564,
+            "sa_score": 0.2795,
+            "solubility": 0.4228
+          }
+        },
+        "aryl_H_to_Cl": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0322,
+            "logp": 0.6534,
+            "qed": 0.0516,
+            "sa_score": 0.2233,
+            "solubility": -0.6057
+          }
+        },
+        "aryl_H_to_Et": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0208,
+            "logp": 0.5624,
+            "qed": 0.0651,
+            "sa_score": 0.2627,
+            "solubility": -0.4252
+          }
+        },
+        "aryl_H_to_F": {
+          "count": 12,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0122,
+            "logp": 0.1391,
+            "qed": 0.0296,
+            "sa_score": 0.2981,
+            "solubility": -0.1732
+          }
+        },
+        "aryl_H_to_Me": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0105,
+            "logp": 0.3084,
+            "qed": 0.0262,
+            "sa_score": 0.1689,
+            "solubility": -0.2618
+          }
+        },
+        "aryl_H_to_NH2": {
+          "count": 6,
+          "mean_deltas": {
+            "aggregate_desirability": -0.1103,
+            "logp": -0.4178,
+            "qed": -0.0911,
+            "sa_score": 0.3019,
+            "solubility": 0.1904
+          }
+        },
+        "aryl_H_to_OMe": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0052,
+            "logp": 0.0086,
+            "qed": 0.049,
+            "sa_score": 0.1872,
+            "solubility": -0.0886
+          }
+        },
+        "buchwald_hartwig": {
+          "count": 20,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0756,
+            "logp": 0.2094,
+            "qed": -0.068,
+            "sa_score": 0.193,
+            "solubility": -0.2586
+          }
+        },
+        "ether_to_amine": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": -0.094,
+            "logp": -0.427,
+            "qed": -0.047,
+            "sa_score": 0.1296,
+            "solubility": 0.2751
+          }
+        },
+        "phenyl_CH_to_pyridyl_N": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0877,
+            "logp": -0.605,
+            "qed": -0.0188,
+            "sa_score": 0.4716,
+            "solubility": 0.375
+          }
+        }
+      }
+    },
+    {
+      "config_hash": "281b595ed39c2721",
+      "config_path": "configs/dmta/drd2.yaml",
+      "cycles": [
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 1,
+          "decision": "continue",
+          "front_size": 7,
+          "hypervolume": 0.8845721842966893,
+          "hypervolume_delta": 0.28191260667637297,
+          "mean_front_desirability": 0.9152590959369266,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 108,
+          "review_action": null,
+          "sar_summary": {
+            "aliphatic_CH2_to_CHOH": {
+              "count": 2,
+              "mean_deltas": {
+                "aggregate_desirability": -0.3922,
+                "logp": -0.6816,
+                "qed": -0.02,
+                "sa_score": 1.0233,
+                "tpsa": 20.23
+              }
+            },
+            "aryl_H_to_CONH2": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.7924,
+                "logp": -0.9011,
+                "qed": 0.0261,
+                "sa_score": 0.348,
+                "tpsa": 43.09
+              }
+            },
+            "aryl_H_to_NH2": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": -0.1978,
+                "logp": -0.4178,
+                "qed": -0.0588,
+                "sa_score": 0.434,
+                "tpsa": 26.02
+              }
+            },
+            "aryl_H_to_OH": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.114,
+                "logp": -0.2944,
+                "qed": -0.0046,
+                "sa_score": 0.3813,
+                "tpsa": 20.23
+              }
+            },
+            "reductive_amination": {
+              "count": 8,
+              "mean_deltas": {
+                "aggregate_desirability": 0.1334,
+                "logp": 1.752,
+                "qed": 0.0925,
+                "sa_score": -0.0573,
+                "tpsa": -4.3825
+              }
+            },
+            "sulfonamide_formation": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0963,
+                "logp": 0.5588,
+                "qed": 0.0829,
+                "sa_score": 0.1328,
+                "tpsa": 25.35
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 2,
+          "decision": "continue",
+          "front_size": 3,
+          "hypervolume": 0.8889491160910967,
+          "hypervolume_delta": 0.004376931794407457,
+          "mean_front_desirability": 0.9453825755262683,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 204,
+          "review_action": null,
+          "sar_summary": {
+            "amide_coupling": {
+              "count": 11,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0916,
+                "logp": 0.6776,
+                "qed": 0.1254,
+                "sa_score": 0.2014,
+                "tpsa": -9.1082
+              }
+            },
+            "aryl_H_to_Br": {
+              "count": 6,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0662,
+                "logp": 0.7625,
+                "qed": -0.0725,
+                "sa_score": 0.2469,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_CONH2": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0115,
+                "logp": -0.9011,
+                "qed": 0.0126,
+                "sa_score": 0.2792,
+                "tpsa": 43.09
+              }
+            },
+            "aryl_H_to_F": {
+              "count": 6,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0174,
+                "logp": 0.1391,
+                "qed": -0.0065,
+                "sa_score": 0.1924,
+                "tpsa": 0.0
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 3,
+          "decision": "continue",
+          "front_size": 1,
+          "hypervolume": 0.9680530257140718,
+          "hypervolume_delta": 0.07910390962297509,
+          "mean_front_desirability": 0.9901099211183362,
+          "n_compliant_scored": 13,
+          "n_proposed": 13,
+          "n_scored": 13,
+          "oracle_calls_total": 256,
+          "review_action": null,
+          "sar_summary": {
+            "aryl_H_to_Cl": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0263,
+                "logp": 0.6534,
+                "qed": 0.0423,
+                "sa_score": 0.1561,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_F": {
+              "count": 5,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0165,
+                "logp": 0.1391,
+                "qed": 0.0263,
+                "sa_score": 0.1814,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_Me": {
+              "count": 5,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0129,
+                "logp": 0.3084,
+                "qed": 0.0205,
+                "sa_score": 0.1633,
+                "tpsa": 0.0
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 4,
+          "decision": "continue",
+          "front_size": 4,
+          "hypervolume": 0.9899715878926335,
+          "hypervolume_delta": 0.021918562178561696,
+          "mean_front_desirability": 0.9697294836532666,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 352,
+          "review_action": null,
+          "sar_summary": {
+            "Cl_to_CN": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0022,
+                "logp": -0.7817,
+                "qed": 0.0116,
+                "sa_score": 0.213,
+                "tpsa": 23.79
+              }
+            },
+            "F_to_Cl": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0253,
+                "logp": 0.5143,
+                "qed": 0.0032,
+                "sa_score": -0.007,
+                "tpsa": 0.0
+              }
+            },
+            "aliphatic_CH2_to_CHOH": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0905,
+                "logp": -0.5091,
+                "qed": -0.0544,
+                "sa_score": 0.9184,
+                "tpsa": 20.23
+              }
+            },
+            "aryl_H_to_CF3": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.2304,
+                "logp": 1.0188,
+                "qed": -0.075,
+                "sa_score": 0.4522,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_CONH2": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0111,
+                "logp": -0.9011,
+                "qed": 0.0073,
+                "sa_score": 0.3659,
+                "tpsa": 43.09
+              }
+            },
+            "aryl_H_to_Cl": {
+              "count": 2,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0599,
+                "logp": 0.6534,
+                "qed": 0.0058,
+                "sa_score": 0.1813,
+                "tpsa": 0.0
+              }
+            },
+            "buchwald_hartwig": {
+              "count": 11,
+              "mean_deltas": {
+                "aggregate_desirability": -0.2006,
+                "logp": 0.5953,
+                "qed": -0.1416,
+                "sa_score": 0.2952,
+                "tpsa": 17.3755
+              }
+            }
+          },
+          "strategy_tags": []
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 5,
+          "decision": "stop",
+          "front_size": 5,
+          "hypervolume": 0.9989322031549626,
+          "hypervolume_delta": 0.008960615262329052,
+          "mean_front_desirability": 0.9724983269311634,
+          "n_compliant_scored": 24,
+          "n_proposed": 24,
+          "n_scored": 24,
+          "oracle_calls_total": 448,
+          "review_action": null,
+          "sar_summary": {
+            "aryl_H_to_Br": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.018,
+                "logp": 0.7625,
+                "qed": 0.0211,
+                "sa_score": 0.2901,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_Et": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0178,
+                "logp": 0.5624,
+                "qed": 0.021,
+                "sa_score": 0.288,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_F": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0112,
+                "logp": 0.1391,
+                "qed": 0.0187,
+                "sa_score": 0.1988,
+                "tpsa": 0.0
+              }
+            },
+            "aryl_H_to_OMe": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.0111,
+                "logp": 0.0086,
+                "qed": 0.0235,
+                "sa_score": 0.1971,
+                "tpsa": 9.23
+              }
+            },
+            "buchwald_hartwig": {
+              "count": 11,
+              "mean_deltas": {
+                "aggregate_desirability": -0.1421,
+                "logp": 0.4613,
+                "qed": -0.0958,
+                "sa_score": 0.3218,
+                "tpsa": 14.0636
+              }
+            }
+          },
+          "strategy_tags": []
+        }
+      ],
+      "eval_n_checks": 9,
+      "eval_n_failed": 0,
+      "eval_passed": true,
+      "n_pareto_front": 5,
+      "n_route_backed_front": 0,
+      "n_total_compounds": 112,
+      "pareto_front": [
+        {
+          "aggregate_desirability": 0.9923361144241853,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9902818413727803,
+            "sa_score": 0.9772144547225968,
+            "tpsa": 1.0
+          },
+          "metadata": {
+            "category": "r_group_swap"
+          },
+          "parent_smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+          "properties": {
+            "logp": 2.6273800000000005,
+            "qed": 0.9149465575138458,
+            "sa_score": 1.5683566358322096,
+            "tpsa": 52.89
+          },
+          "provenance": "rdkit_transforms:r_group_swap:Cl_to_CN",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(F)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCc1ccccc1)c1ccc(F)cc1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:r_group_swap:Cl_to_CN",
+              "smiles": "N#Cc1ccc(CNC(=O)c2ccc(F)cc2)cc1",
+              "transform": "Cl_to_CN"
+            }
+          ],
+          "route": null,
+          "smiles": "N#Cc1ccc(CNC(=O)c2ccc(F)cc2)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "Cl_to_CN"
+        },
+        {
+          "aggregate_desirability": 0.9901099211183362,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 3,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 0.9680530257140718,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "metadata": {
+            "category": "halogen_scan"
+          },
+          "parent_smiles": "O=C(NCc1ccccc1)c1ccc(F)cc1",
+          "properties": {
+            "logp": 3.4091000000000014,
+            "qed": 0.9033875733713174,
+            "sa_score": 1.3553837517837692,
+            "tpsa": 29.1
+          },
+          "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(F)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCc1ccccc1)c1ccc(F)cc1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+              "transform": "aryl_H_to_Cl"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_Cl"
+        },
+        {
+          "aggregate_desirability": 0.9835737000427501,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 5,
+          "desirabilities": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 0.9220486725984584,
+            "tpsa": 1.0
+          },
+          "metadata": {
+            "category": "halogen_scan"
+          },
+          "parent_smiles": "N#Cc1ccc(CNC(=O)c2ccc(F)cc2)cc1",
+          "properties": {
+            "logp": 2.7664800000000005,
+            "qed": 0.9336373140752043,
+            "sa_score": 1.733853982204625,
+            "tpsa": 52.89
+          },
+          "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_F",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(F)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCc1ccccc1)c1ccc(F)cc1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:r_group_swap:Cl_to_CN",
+              "smiles": "N#Cc1ccc(CNC(=O)c2ccc(F)cc2)cc1",
+              "transform": "Cl_to_CN"
+            },
+            {
+              "cycle": 5,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_F",
+              "smiles": "N#Cc1ccc(CNC(=O)c2ccc(F)c(F)c2)cc1",
+              "transform": "aryl_H_to_F"
+            }
+          ],
+          "route": null,
+          "smiles": "N#Cc1ccc(CNC(=O)c2ccc(F)c(F)c2)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_F"
+        },
+        {
+          "aggregate_desirability": 0.9648209992503637,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.8926956521739106,
+            "qed": 0.9741592802052809,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "metadata": {
+            "category": "r_group_swap"
+          },
+          "parent_smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+          "properties": {
+            "logp": 3.9234000000000027,
+            "qed": 0.9065628257067461,
+            "sa_score": 1.3483737970326377,
+            "tpsa": 29.1
+          },
+          "provenance": "rdkit_transforms:r_group_swap:F_to_Cl",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(F)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCc1ccccc1)c1ccc(F)cc1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:r_group_swap:F_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(Cl)cc1",
+              "transform": "F_to_Cl"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(Cl)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "F_to_Cl"
+        },
+        {
+          "aggregate_desirability": 0.9316508998201815,
+          "confidences": {
+            "logp": 1.0,
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "tpsa": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 4,
+          "desirabilities": {
+            "logp": 0.7717391304347809,
+            "qed": 0.9792808277742563,
+            "sa_score": 0.9954402892654125,
+            "tpsa": 1.0
+          },
+          "metadata": {
+            "category": "halogen_scan"
+          },
+          "parent_smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+          "properties": {
+            "logp": 4.062500000000002,
+            "qed": 0.9092260304426133,
+            "sa_score": 1.5136791322037624,
+            "tpsa": 29.1
+          },
+          "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(F)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCc1ccccc1)c1ccc(F)cc1",
+              "transform": "amide_coupling"
+            },
+            {
+              "cycle": 3,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)cc1)c1ccc(F)cc1",
+              "transform": "aryl_H_to_Cl"
+            },
+            {
+              "cycle": 4,
+              "provenance": "rdkit_transforms:halogen_scan:aryl_H_to_Cl",
+              "smiles": "O=C(NCc1ccc(Cl)c(Cl)c1)c1ccc(F)cc1",
+              "transform": "aryl_H_to_Cl"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(NCc1ccc(Cl)c(Cl)c1)c1ccc(F)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_Cl"
+        }
+      ],
+      "run_id": "drd2_seed0",
+      "seed": 0,
+      "stop_reason": "max_cycles",
+      "target_id": "drd2",
+      "totals": {
+        "cost_usd": 0.0,
+        "n_oracle_calls": 448.0,
+        "n_tool_calls": 448.0,
+        "tokens": 0.0,
+        "wall_s": 3.565210400000069
+      },
+      "transform_attribution": {
+        "Cl_to_CN": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0022,
+            "logp": -0.7817,
+            "qed": 0.0116,
+            "sa_score": 0.213,
+            "tpsa": 23.79
+          }
+        },
+        "F_to_Cl": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0253,
+            "logp": 0.5143,
+            "qed": 0.0032,
+            "sa_score": -0.007,
+            "tpsa": 0.0
+          }
+        },
+        "aliphatic_CH2_to_CHOH": {
+          "count": 3,
+          "mean_deltas": {
+            "aggregate_desirability": -0.2916,
+            "logp": -0.6241,
+            "qed": -0.0315,
+            "sa_score": 0.9883,
+            "tpsa": 20.23
+          }
+        },
+        "amide_coupling": {
+          "count": 11,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0916,
+            "logp": 0.6776,
+            "qed": 0.1254,
+            "sa_score": 0.2014,
+            "tpsa": -9.1082
+          }
+        },
+        "aryl_H_to_Br": {
+          "count": 10,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0469,
+            "logp": 0.7625,
+            "qed": -0.0351,
+            "sa_score": 0.2642,
+            "tpsa": 0.0
+          }
+        },
+        "aryl_H_to_CF3": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.2304,
+            "logp": 1.0188,
+            "qed": -0.075,
+            "sa_score": 0.4522,
+            "tpsa": 0.0
+          }
+        },
+        "aryl_H_to_CONH2": {
+          "count": 9,
+          "mean_deltas": {
+            "aggregate_desirability": -0.3584,
+            "logp": -0.9011,
+            "qed": 0.0162,
+            "sa_score": 0.3483,
+            "tpsa": 43.09
+          }
+        },
+        "aryl_H_to_Cl": {
+          "count": 5,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0082,
+            "logp": 0.6534,
+            "qed": 0.0277,
+            "sa_score": 0.1662,
+            "tpsa": 0.0
+          }
+        },
+        "aryl_H_to_Et": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0178,
+            "logp": 0.5624,
+            "qed": 0.021,
+            "sa_score": 0.288,
+            "tpsa": 0.0
+          }
+        },
+        "aryl_H_to_F": {
+          "count": 15,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0044,
+            "logp": 0.1391,
+            "qed": 0.0112,
+            "sa_score": 0.1904,
+            "tpsa": 0.0
+          }
+        },
+        "aryl_H_to_Me": {
+          "count": 5,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0129,
+            "logp": 0.3084,
+            "qed": 0.0205,
+            "sa_score": 0.1633,
+            "tpsa": 0.0
+          }
+        },
+        "aryl_H_to_NH2": {
+          "count": 3,
+          "mean_deltas": {
+            "aggregate_desirability": -0.1978,
+            "logp": -0.4178,
+            "qed": -0.0588,
+            "sa_score": 0.434,
+            "tpsa": 26.02
+          }
+        },
+        "aryl_H_to_OH": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": -0.114,
+            "logp": -0.2944,
+            "qed": -0.0046,
+            "sa_score": 0.3813,
+            "tpsa": 20.23
+          }
+        },
+        "aryl_H_to_OMe": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": -0.0111,
+            "logp": 0.0086,
+            "qed": 0.0235,
+            "sa_score": 0.1971,
+            "tpsa": 9.23
+          }
+        },
+        "buchwald_hartwig": {
+          "count": 22,
+          "mean_deltas": {
+            "aggregate_desirability": -0.1714,
+            "logp": 0.5283,
+            "qed": -0.1187,
+            "sa_score": 0.3085,
+            "tpsa": 15.7195
+          }
+        },
+        "reductive_amination": {
+          "count": 8,
+          "mean_deltas": {
+            "aggregate_desirability": 0.1334,
+            "logp": 1.752,
+            "qed": 0.0925,
+            "sa_score": -0.0573,
+            "tpsa": -4.3825
+          }
+        },
+        "sulfonamide_formation": {
+          "count": 3,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0963,
+            "logp": 0.5588,
+            "qed": 0.0829,
+            "sa_score": 0.1328,
+            "tpsa": 25.35
+          }
+        }
+      }
+    },
+    {
+      "config_hash": "b3073c69c1f84222",
+      "config_path": "data/evals/smoke/dmta_smoke.yaml",
+      "cycles": [
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 1,
+          "decision": "continue",
+          "front_size": 6,
+          "hypervolume": 0.47247018579600075,
+          "hypervolume_delta": 0.06025668500172865,
+          "mean_front_desirability": 0.5590820704620536,
+          "n_compliant_scored": 8,
+          "n_proposed": 8,
+          "n_scored": 8,
+          "oracle_calls_total": 30,
+          "review_action": null,
+          "sar_summary": {
+            "amide_coupling": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": -0.1806,
+                "qed": -0.0029,
+                "sa_score": 0.04,
+                "solubility": -1.2476
+              }
+            },
+            "aryl_H_to_NH2": {
+              "count": 5,
+              "mean_deltas": {
+                "aggregate_desirability": -0.069,
+                "qed": -0.0882,
+                "sa_score": 0.264,
+                "solubility": 0.2026
+              }
+            }
+          },
+          "strategy_tags": [
+            "solubility",
+            "drug_likeness"
+          ]
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 2,
+          "decision": "stop",
+          "front_size": 11,
+          "hypervolume": 0.48965037970144376,
+          "hypervolume_delta": 0.01718019390544301,
+          "mean_front_desirability": 0.6020721561776949,
+          "n_compliant_scored": 8,
+          "n_proposed": 8,
+          "n_scored": 8,
+          "oracle_calls_total": 54,
+          "review_action": null,
+          "sar_summary": {
+            "acid_to_hydroxamic_acid": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.2196,
+                "qed": -0.2392,
+                "sa_score": 0.1591,
+                "solubility": 0.3043
+              }
+            },
+            "amide_coupling": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0006,
+                "qed": 0.0473,
+                "sa_score": 0.0532,
+                "solubility": -0.2515
+              }
+            },
+            "aryl_H_to_OMe": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0095,
+                "qed": 0.0426,
+                "sa_score": 0.2145,
+                "solubility": -0.0639
+              }
+            }
+          },
+          "strategy_tags": [
+            "solubility",
+            "drug_likeness"
+          ]
+        }
+      ],
+      "eval_n_checks": 9,
+      "eval_n_failed": 0,
+      "eval_passed": true,
+      "n_pareto_front": 11,
+      "n_route_backed_front": 5,
+      "n_total_compounds": 18,
+      "pareto_front": [
+        {
+          "aggregate_desirability": 0.6922116699744436,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.6950731648796891,
+            "sa_score": 0.8193770251268612,
+            "solubility": 0.5983592684210528
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00000",
+            "partner_smiles": "CN"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.732290240683829,
+            "sa_score": 2.1321804120559857,
+            "solubility": -3.106562926315789
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CNC(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00000"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "CN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CNC(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6830129806826941,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.74808452334307,
+            "sa_score": 0.7879086160073047,
+            "solubility": 0.54115425
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.7614464878386885,
+            "sa_score": 2.2423198439744336,
+            "solubility": -3.335383
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+              "smiles": "COc1cc(-c2ncnc3[nH]ccc23)ccc1C(=O)O",
+              "transform": "aryl_H_to_OMe"
+            }
+          ],
+          "route": null,
+          "smiles": "COc1cc(-c2ncnc3[nH]ccc23)ccc1C(=O)O",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_OMe"
+        },
+        {
+          "aggregate_desirability": 0.6826406633347959,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.7480845233430702,
+            "sa_score": 0.7863206460824931,
+            "solubility": 0.54115425
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.7614464878386886,
+            "sa_score": 2.2478777387112743,
+            "solubility": -3.335383
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+              "smiles": "COc1cc(C(=O)O)ccc1-c1ncnc2[nH]ccc12",
+              "transform": "aryl_H_to_OMe"
+            }
+          ],
+          "route": null,
+          "smiles": "COc1cc(C(=O)O)ccc1-c1ncnc2[nH]ccc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_OMe"
+        },
+        {
+          "aggregate_desirability": 0.6692300213348079,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 0,
+          "desirabilities": {
+            "qed": 0.6706640783816008,
+            "sa_score": 0.8312303347546346,
+            "solubility": 0.5571323833333333
+          },
+          "metadata": {},
+          "parent_smiles": null,
+          "properties": {
+            "qed": 0.7188652431098804,
+            "sa_score": 2.090693828358779,
+            "solubility": -3.271470466666667
+          },
+          "provenance": "starting_series",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "seed"
+        },
+        {
+          "aggregate_desirability": 0.6643057136223725,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.7753797655267515,
+            "sa_score": 0.8055618017927948,
+            "solubility": 0.4662932863636363
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00024",
+            "partner_smiles": "NCC1CC1"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.7764588710397133,
+            "sa_score": 2.180533693725218,
+            "solubility": -3.6348268545454547
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCC1CC1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00024"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "NCC1CC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(NCC1CC1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6530369269862585,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.79946224787776,
+            "sa_score": 0.8231602918604197,
+            "solubility": 0.4181417863636361
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00008",
+            "partner_smiles": "C1CCNC1"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.789704236332768,
+            "sa_score": 2.118938978488531,
+            "solubility": -3.8274328545454557
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(c1ccc(-c2ncnc3[nH]ccc23)cc1)N1CCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00008"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "C1CCNC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(c1ccc(-c2ncnc3[nH]ccc23)cc1)N1CCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6509441626566267,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "qed": 0.8253072601129557,
+            "sa_score": 0.7957449748697175,
+            "solubility": 0.40927198636363615
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00032",
+            "partner_smiles": "CCNCC"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.8039189930621257,
+            "sa_score": 2.2148925879559886,
+            "solubility": -3.8629120545454554
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCN(CC)C(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00032"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "CCNCC"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCN(CC)C(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6245380512732386,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "qed": 0.5407482510020962,
+            "sa_score": 0.8009076278574645,
+            "solubility": 0.6077766684210526
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.6474115380511529,
+            "sa_score": 2.196823302498874,
+            "solubility": -3.0688933263157896
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+              "smiles": "Nc1nc(-c2ccc(C(=O)O)cc2)c2cc[nH]c2n1",
+              "transform": "aryl_H_to_NH2"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1nc(-c2ccc(C(=O)O)cc2)c2cc[nH]c2n1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_NH2"
+        },
+        {
+          "aggregate_desirability": 0.5949795385713745,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 0,
+          "desirabilities": {
+            "qed": 0.3675703041491431,
+            "sa_score": 0.6940045841328774,
+            "solubility": 0.9555141500000001
+          },
+          "metadata": {},
+          "parent_smiles": null,
+          "properties": {
+            "qed": 0.5521636672820287,
+            "sa_score": 2.5709839555349294,
+            "solubility": -1.6779433999999998
+          },
+          "provenance": "starting_series",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "Nc1ncnc2[nH]ccc12",
+              "transform": "seed"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1ncnc2[nH]ccc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "seed"
+        },
+        {
+          "aggregate_desirability": 0.4496400550140932,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.23567006800292242,
+            "sa_score": 0.7857729492027852,
+            "solubility": 0.6331971684210527
+          },
+          "metadata": {
+            "category": "bioisostere"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.4796185374016073,
+            "sa_score": 2.249794677790252,
+            "solubility": -2.9672113263157893
+          },
+          "provenance": "rdkit_transforms:bioisostere:acid_to_hydroxamic_acid",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "rdkit_transforms:bioisostere:acid_to_hydroxamic_acid",
+              "smiles": "O=C(NO)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "acid_to_hydroxamic_acid"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(NO)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "acid_to_hydroxamic_acid"
+        },
+        {
+          "aggregate_desirability": 0.2582539345039396,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "qed": 0.40191527799820337,
+            "sa_score": 0.8528493081042805,
+            "solubility": 0.054901349999999516
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00016",
+            "partner_smiles": "Nc1ccc(Cl)cc1"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.5710534028990119,
+            "sa_score": 2.0150274216350184,
+            "solubility": -5.280394600000002
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Nc1ccc(Cl)cc1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00016"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "Nc1ccc(Cl)cc1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Nc1ccc(Cl)cc1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        }
+      ],
+      "run_id": "smoke_seed0_a",
+      "seed": 0,
+      "stop_reason": "max_cycles",
+      "target_id": "akt1_smoke",
+      "totals": {
+        "cost_usd": 0.0,
+        "n_oracle_calls": 54.0,
+        "n_tool_calls": 54.0,
+        "tokens": 0.0,
+        "wall_s": 1.8752242990012746
+      },
+      "transform_attribution": {
+        "acid_to_hydroxamic_acid": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": -0.2196,
+            "qed": -0.2392,
+            "sa_score": 0.1591,
+            "solubility": 0.3043
+          }
+        },
+        "amide_coupling": {
+          "count": 6,
+          "mean_deltas": {
+            "aggregate_desirability": -0.09,
+            "qed": 0.0222,
+            "sa_score": 0.0466,
+            "solubility": -0.7496
+          }
+        },
+        "aryl_H_to_NH2": {
+          "count": 5,
+          "mean_deltas": {
+            "aggregate_desirability": -0.069,
+            "qed": -0.0882,
+            "sa_score": 0.264,
+            "solubility": 0.2026
+          }
+        },
+        "aryl_H_to_OMe": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0095,
+            "qed": 0.0426,
+            "sa_score": 0.2145,
+            "solubility": -0.0639
+          }
+        }
+      }
+    },
+    {
+      "config_hash": "b3073c69c1f84222",
+      "config_path": "data/evals/smoke/dmta_smoke.yaml",
+      "cycles": [
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 1,
+          "decision": "continue",
+          "front_size": 6,
+          "hypervolume": 0.47247018579600075,
+          "hypervolume_delta": 0.06025668500172865,
+          "mean_front_desirability": 0.5590820704620536,
+          "n_compliant_scored": 8,
+          "n_proposed": 8,
+          "n_scored": 8,
+          "oracle_calls_total": 30,
+          "review_action": null,
+          "sar_summary": {
+            "amide_coupling": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": -0.1806,
+                "qed": -0.0029,
+                "sa_score": 0.04,
+                "solubility": -1.2476
+              }
+            },
+            "aryl_H_to_NH2": {
+              "count": 5,
+              "mean_deltas": {
+                "aggregate_desirability": -0.069,
+                "qed": -0.0882,
+                "sa_score": 0.264,
+                "solubility": 0.2026
+              }
+            }
+          },
+          "strategy_tags": [
+            "solubility",
+            "drug_likeness"
+          ]
+        },
+        {
+          "cost_usd_total": 0.0,
+          "cycle": 2,
+          "decision": "stop",
+          "front_size": 11,
+          "hypervolume": 0.48965037970144376,
+          "hypervolume_delta": 0.01718019390544301,
+          "mean_front_desirability": 0.6020721561776949,
+          "n_compliant_scored": 8,
+          "n_proposed": 8,
+          "n_scored": 8,
+          "oracle_calls_total": 54,
+          "review_action": null,
+          "sar_summary": {
+            "acid_to_hydroxamic_acid": {
+              "count": 1,
+              "mean_deltas": {
+                "aggregate_desirability": -0.2196,
+                "qed": -0.2392,
+                "sa_score": 0.1591,
+                "solubility": 0.3043
+              }
+            },
+            "amide_coupling": {
+              "count": 3,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0006,
+                "qed": 0.0473,
+                "sa_score": 0.0532,
+                "solubility": -0.2515
+              }
+            },
+            "aryl_H_to_OMe": {
+              "count": 4,
+              "mean_deltas": {
+                "aggregate_desirability": 0.0095,
+                "qed": 0.0426,
+                "sa_score": 0.2145,
+                "solubility": -0.0639
+              }
+            }
+          },
+          "strategy_tags": [
+            "solubility",
+            "drug_likeness"
+          ]
+        }
+      ],
+      "eval_n_checks": 9,
+      "eval_n_failed": 0,
+      "eval_passed": true,
+      "n_pareto_front": 11,
+      "n_route_backed_front": 5,
+      "n_total_compounds": 18,
+      "pareto_front": [
+        {
+          "aggregate_desirability": 0.6922116699744436,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.6950731648796891,
+            "sa_score": 0.8193770251268612,
+            "solubility": 0.5983592684210528
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00000",
+            "partner_smiles": "CN"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.732290240683829,
+            "sa_score": 2.1321804120559857,
+            "solubility": -3.106562926315789
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CNC(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00000"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "CN"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CNC(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6830129806826941,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.74808452334307,
+            "sa_score": 0.7879086160073047,
+            "solubility": 0.54115425
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.7614464878386885,
+            "sa_score": 2.2423198439744336,
+            "solubility": -3.335383
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+              "smiles": "COc1cc(-c2ncnc3[nH]ccc23)ccc1C(=O)O",
+              "transform": "aryl_H_to_OMe"
+            }
+          ],
+          "route": null,
+          "smiles": "COc1cc(-c2ncnc3[nH]ccc23)ccc1C(=O)O",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_OMe"
+        },
+        {
+          "aggregate_desirability": 0.6826406633347959,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.7480845233430702,
+            "sa_score": 0.7863206460824931,
+            "solubility": 0.54115425
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.7614464878386886,
+            "sa_score": 2.2478777387112743,
+            "solubility": -3.335383
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_OMe",
+              "smiles": "COc1cc(C(=O)O)ccc1-c1ncnc2[nH]ccc12",
+              "transform": "aryl_H_to_OMe"
+            }
+          ],
+          "route": null,
+          "smiles": "COc1cc(C(=O)O)ccc1-c1ncnc2[nH]ccc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_OMe"
+        },
+        {
+          "aggregate_desirability": 0.6692300213348079,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 0,
+          "desirabilities": {
+            "qed": 0.6706640783816008,
+            "sa_score": 0.8312303347546346,
+            "solubility": 0.5571323833333333
+          },
+          "metadata": {},
+          "parent_smiles": null,
+          "properties": {
+            "qed": 0.7188652431098804,
+            "sa_score": 2.090693828358779,
+            "solubility": -3.271470466666667
+          },
+          "provenance": "starting_series",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "seed"
+        },
+        {
+          "aggregate_desirability": 0.6643057136223725,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.7753797655267515,
+            "sa_score": 0.8055618017927948,
+            "solubility": 0.4662932863636363
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00024",
+            "partner_smiles": "NCC1CC1"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.7764588710397133,
+            "sa_score": 2.180533693725218,
+            "solubility": -3.6348268545454547
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(NCC1CC1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00024"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "NCC1CC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(NCC1CC1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6530369269862585,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.79946224787776,
+            "sa_score": 0.8231602918604197,
+            "solubility": 0.4181417863636361
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00008",
+            "partner_smiles": "C1CCNC1"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.789704236332768,
+            "sa_score": 2.118938978488531,
+            "solubility": -3.8274328545454557
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(c1ccc(-c2ncnc3[nH]ccc23)cc1)N1CCCC1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00008"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "C1CCNC1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(c1ccc(-c2ncnc3[nH]ccc23)cc1)N1CCCC1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6509441626566267,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "qed": 0.8253072601129557,
+            "sa_score": 0.7957449748697175,
+            "solubility": 0.40927198636363615
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00032",
+            "partner_smiles": "CCNCC"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.8039189930621257,
+            "sa_score": 2.2148925879559886,
+            "solubility": -3.8629120545454554
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "CCN(CC)C(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00032"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "CCNCC"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "CCN(CC)C(=O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        },
+        {
+          "aggregate_desirability": 0.6245380512732386,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "qed": 0.5407482510020962,
+            "sa_score": 0.8009076278574645,
+            "solubility": 0.6077766684210526
+          },
+          "metadata": {
+            "category": "polar_walk"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.6474115380511529,
+            "sa_score": 2.196823302498874,
+            "solubility": -3.0688933263157896
+          },
+          "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "rdkit_transforms:polar_walk:aryl_H_to_NH2",
+              "smiles": "Nc1nc(-c2ccc(C(=O)O)cc2)c2cc[nH]c2n1",
+              "transform": "aryl_H_to_NH2"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1nc(-c2ccc(C(=O)O)cc2)c2cc[nH]c2n1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "aryl_H_to_NH2"
+        },
+        {
+          "aggregate_desirability": 0.5949795385713745,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 0,
+          "desirabilities": {
+            "qed": 0.3675703041491431,
+            "sa_score": 0.6940045841328774,
+            "solubility": 0.9555141500000001
+          },
+          "metadata": {},
+          "parent_smiles": null,
+          "properties": {
+            "qed": 0.5521636672820287,
+            "sa_score": 2.5709839555349294,
+            "solubility": -1.6779433999999998
+          },
+          "provenance": "starting_series",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "Nc1ncnc2[nH]ccc12",
+              "transform": "seed"
+            }
+          ],
+          "route": null,
+          "smiles": "Nc1ncnc2[nH]ccc12",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "seed"
+        },
+        {
+          "aggregate_desirability": 0.4496400550140932,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 2,
+          "desirabilities": {
+            "qed": 0.23567006800292242,
+            "sa_score": 0.7857729492027852,
+            "solubility": 0.6331971684210527
+          },
+          "metadata": {
+            "category": "bioisostere"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.4796185374016073,
+            "sa_score": 2.249794677790252,
+            "solubility": -2.9672113263157893
+          },
+          "provenance": "rdkit_transforms:bioisostere:acid_to_hydroxamic_acid",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 2,
+              "provenance": "rdkit_transforms:bioisostere:acid_to_hydroxamic_acid",
+              "smiles": "O=C(NO)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "acid_to_hydroxamic_acid"
+            }
+          ],
+          "route": null,
+          "smiles": "O=C(NO)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "score_estimated",
+          "transform_name": "acid_to_hydroxamic_acid"
+        },
+        {
+          "aggregate_desirability": 0.2582539345039396,
+          "confidences": {
+            "qed": 1.0,
+            "sa_score": 1.0,
+            "solubility": 1.0
+          },
+          "constraint_violations": [],
+          "cycle_introduced": 1,
+          "desirabilities": {
+            "qed": 0.40191527799820337,
+            "sa_score": 0.8528493081042805,
+            "solubility": 0.054901349999999516
+          },
+          "metadata": {
+            "partner_bb_id": "TOYBB_00016",
+            "partner_smiles": "Nc1ccc(Cl)cc1"
+          },
+          "parent_smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "properties": {
+            "qed": 0.5710534028990119,
+            "sa_score": 2.0150274216350184,
+            "solubility": -5.280394600000002
+          },
+          "provenance": "synthesizable:amide_coupling",
+          "provenance_chain": [
+            {
+              "cycle": 0,
+              "provenance": "starting_series",
+              "smiles": "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "seed"
+            },
+            {
+              "cycle": 1,
+              "provenance": "synthesizable:amide_coupling",
+              "smiles": "O=C(Nc1ccc(Cl)cc1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "transform": "amide_coupling"
+            }
+          ],
+          "route": {
+            "building_block_ids": [
+              "scaffold",
+              "TOYBB_00016"
+            ],
+            "depth": 1,
+            "reactants": [
+              "O=C(O)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+              "Nc1ccc(Cl)cc1"
+            ],
+            "reaction_name": "amide_coupling",
+            "reaction_smarts": "[C:1](=[O:2])[OH].[N;H2,H1;!$(NC=O):3]>>[C:1](=[O:2])[N:3]"
+          },
+          "smiles": "O=C(Nc1ccc(Cl)cc1)c1ccc(-c2ncnc3[nH]ccc23)cc1",
+          "synthesizability_kind": "route_backed",
+          "transform_name": "amide_coupling"
+        }
+      ],
+      "run_id": "smoke_seed0_b",
+      "seed": 0,
+      "stop_reason": "max_cycles",
+      "target_id": "akt1_smoke",
+      "totals": {
+        "cost_usd": 0.0,
+        "n_oracle_calls": 54.0,
+        "n_tool_calls": 54.0,
+        "tokens": 0.0,
+        "wall_s": 1.7139013529995282
+      },
+      "transform_attribution": {
+        "acid_to_hydroxamic_acid": {
+          "count": 1,
+          "mean_deltas": {
+            "aggregate_desirability": -0.2196,
+            "qed": -0.2392,
+            "sa_score": 0.1591,
+            "solubility": 0.3043
+          }
+        },
+        "amide_coupling": {
+          "count": 6,
+          "mean_deltas": {
+            "aggregate_desirability": -0.09,
+            "qed": 0.0222,
+            "sa_score": 0.0466,
+            "solubility": -0.7496
+          }
+        },
+        "aryl_H_to_NH2": {
+          "count": 5,
+          "mean_deltas": {
+            "aggregate_desirability": -0.069,
+            "qed": -0.0882,
+            "sa_score": 0.264,
+            "solubility": 0.2026
+          }
+        },
+        "aryl_H_to_OMe": {
+          "count": 4,
+          "mean_deltas": {
+            "aggregate_desirability": 0.0095,
+            "qed": 0.0426,
+            "sa_score": 0.2145,
+            "solubility": -0.0639
+          }
+        }
+      }
+    }
+  ]
+}

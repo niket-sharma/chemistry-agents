@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-12-18T04:14:29.815371+00:00",
+  "models": [
+    {
+      "created_at": "2026-12-18T04:14:56.647868+00:00",
+      "data_version": "curated_offline_esol_n360@sha256:2f4c8cd0becf",
+      "git_sha": "1429905",
+      "metric_cis": {
+        "mae": [
+          0.1784,
+          0.262
+        ],
+        "mape": [
+          13.9224,
+          42.0826
+        ],
+        "mean_residual": [
+          -0.0476,
+          0.0951
+        ],
+        "mse": [
+          0.0556,
+          0.1086
+        ],
+        "pearson_p_value": [
+          0.0,
+          0.0
+        ],
+        "pearson_r": [
+          0.9019,
+          0.9516
+        ],
+        "r2": [
+          0.7853,
+          0.8719
+        ],
+        "rmse": [
+          0.2357,
+          0.3296
+        ],
+        "spearman_p_value": [
+          0.0,
+          0.0
+        ],
+        "spearman_r": [
+          0.918,
+          0.9684
+        ],
+        "std_residual": [
+          0.2342,
+          0.3284
+        ]
+      },
+      "metrics": {
+        "mae": 0.2119,
+        "mape": 24.596,
+        "mean_residual": 0.0228,
+        "mse": 0.0767,
+        "pearson_p_value": 0.0,
+        "pearson_r": 0.9304,
+        "r2": 0.8398,
+        "rmse": 0.277,
+        "spearman_p_value": 0.0,
+        "spearman_r": 0.9541,
+        "std_residual": 0.276
+      },
+      "model_card_path": "docs/v2/model_cards/solubility-1.0.0.md",
+      "model_name": "solubility",
+      "monitoring": {
+        "in_distribution": {
+          "alert_triggered": false,
+          "alerts": [],
+          "descriptor_psi": {
+            "logp": 0.019811,
+            "mw": 0.037293,
+            "tpsa": 0.006636
+          },
+          "evaluated_at": "2026-12-18T04:14:56.854471+00:00",
+          "model_name": "solubility",
+          "novel_scaffold_rate": 0.0,
+          "out_of_domain_rate": 0.0,
+          "prediction_psi": 0.052006
+        },
+        "shifted_probe": {
+          "alert_triggered": true,
+          "alerts": [
+            "prediction_drift: PSI=8.998 >= 0.25",
+            "input_drift(mw): PSI=12.369 >= 0.25",
+            "input_drift(logp): PSI=12.267 >= 0.25",
+            "input_drift(tpsa): PSI=10.188 >= 0.25"
+          ],
+          "descriptor_psi": {
+            "logp": 12.266776,
+            "mw": 12.369475,
+            "tpsa": 10.187551
+          },
+          "evaluated_at": "2026-12-18T04:14:56.887655+00:00",
+          "model_name": "solubility",
+          "novel_scaffold_rate": 0.6,
+          "out_of_domain_rate": 0.8,
+          "prediction_psi": 8.998314
+        }
+      },
+      "n_test": 72,
+      "n_train": 252,
+      "n_val": 36,
+      "split_method": "bemis_murcko_scaffold",
+      "stage": "production",
+      "version": "1.0.0"
+    },
+    {
+      "created_at": "2026-12-18T04:14:58.412693+00:00",
+      "data_version": "curated_offline_toxicity_pfizer375_n360@sha256:a67d39a8e03e",
+      "git_sha": "1429905",
+      "metric_cis": {
+        "accuracy": [
+          0.8889,
+          0.9861
+        ],
+        "f1": [
+          0.8604,
+          0.9854
+        ],
+        "precision": [
+          0.8911,
+          0.9863
+        ],
+        "recall": [
+          0.8889,
+          0.9861
+        ],
+        "roc_auc": [
+          0.9443,
+          1.0
+        ]
+      },
+      "metrics": {
+        "accuracy": 0.9444,
+        "f1": 0.9342,
+        "precision": 0.9477,
+        "recall": 0.9444,
+        "roc_auc": 0.9868
+      },
+      "model_card_path": "docs/v2/model_cards/toxicity-1.0.0.md",
+      "model_name": "toxicity",
+      "monitoring": {
+        "in_distribution": {
+          "alert_triggered": false,
+          "alerts": [],
+          "descriptor_psi": {
+            "logp": 0.019811,
+            "mw": 0.037293,
+            "tpsa": 0.006636
+          },
+          "evaluated_at": "2026-12-18T04:14:58.566705+00:00",
+          "model_name": "toxicity",
+          "novel_scaffold_rate": 0.0,
+          "out_of_domain_rate": 0.0,
+          "prediction_psi": 0.005313
+        },
+        "shifted_probe": {
+          "alert_triggered": true,
+          "alerts": [
+            "prediction_drift: PSI=13.346 >= 0.25",
+            "input_drift(mw): PSI=12.369 >= 0.25",
+            "input_drift(logp): PSI=12.267 >= 0.25",
+            "input_drift(tpsa): PSI=10.188 >= 0.25"
+          ],
+          "descriptor_psi": {
+            "logp": 12.266776,
+            "mw": 12.369475,
+            "tpsa": 10.187551
+          },
+          "evaluated_at": "2026-12-18T04:14:58.597048+00:00",
+          "model_name": "toxicity",
+          "novel_scaffold_rate": 0.6,
+          "out_of_domain_rate": 0.8,
+          "prediction_psi": 13.345904
+        }
+      },
+      "n_test": 72,
+      "n_train": 252,
+      "n_val": 36,
+      "split_method": "bemis_murcko_scaffold",
+      "stage": "production",
+      "version": "1.0.0"
+    }
+  ]
+}
