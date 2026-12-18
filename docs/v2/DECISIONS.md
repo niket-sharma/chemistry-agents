@@ -31,3 +31,9 @@ Short entries documenting non-obvious design choices in v2.
 - **Context:** Phase 6 specifies picking one deep-SAR target (AKT1 or DRD2) with a defensible temporal split.
 - **Decision:** Selected AKT1 (`CHEMBL4282`, 3,472 unique standardized compounds across 2000–2025 in `ChEMBL_37`) with `split_year = 2015` (2,734 prior compounds / 1,351 actives; 738 held-out 2016–2025 future compounds / 430 actives).
 - **Consequence:** Balanced 10-year held-out horizon with sufficient prior density for both time-split QSAR training and single-cut MMP mining, reproducible in ~2–3 minutes on CPU.
+
+## ADR-006: Package name `del_analysis` for Appendix D DEL module
+- **Date:** 2026-12-17
+- **Context:** Appendix D of the v2 plan sketches `src/chemistry_agents/del/`, but `del` is a reserved Python keyword (`import chemistry_agents.del` is a `SyntaxError`).
+- **Decision:** Name the package `src/chemistry_agents/del_analysis/` containing `synthon.py`, `counts.py`, `ml.py`, and `hits.py`.
+- **Consequence:** Clean standard Python imports while keeping the module self-contained and matching the four-module layout specified in Appendix D.
