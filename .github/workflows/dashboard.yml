@@ -29,6 +29,8 @@ jobs:
     name: Build static dashboard
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      pages_enabled: ${{ steps.pages.outcome == 'success' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -56,21 +58,27 @@ jobs:
             test -s "dashboard/dist/data/${f}"
           done
 
-      - name: Setup GitHub Pages
+      - name: Check GitHub Pages configuration
+        id: pages
         if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
+        continue-on-error: true
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload Pages artifact
-        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
+        if: ${{ steps.pages.outcome == 'success' }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: dashboard/dist
 
+      - name: Notice if GitHub Pages is not enabled yet
+        if: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch') && steps.pages.outcome != 'success' }}
+        run: |
+          echo "GitHub Pages is not enabled for this repository yet; skipping Pages deploy." >> "$GITHUB_STEP_SUMMARY"
+          echo "Enable it at Settings -> Pages -> Build and deployment -> Source: GitHub Actions." >> "$GITHUB_STEP_SUMMARY"
+
   deploy:
     name: Deploy to GitHub Pages
-    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
+    if: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch') && needs.build.outputs.pages_enabled == 'true' }}
     needs: build
     runs-on: ubuntu-latest
     environment:
