@@ -1,6 +1,6 @@
 # ChemStore Search Architecture & Benchmarks (Phase 5)
 
-**Reproducible benchmark command:** `python benchmarks/chemstore/run_benchmarks.py --workers 6 --out benchmarks/chemstore/results.json`
+**Reproducible benchmark command:** `python benchmarks/chemstore/run_benchmarks.py --workers 6 --include-t3 --out benchmarks/chemstore/results.json`
 **Committed artifact:** [benchmarks/chemstore/results.json](../../benchmarks/chemstore/results.json)
 
 ---
@@ -39,28 +39,28 @@ flowchart LR
 
 | Tier | Compounds | Store Size | Benchmark Scope | C/AVX2 p50 | C/AVX2 p95 | NumPy p50 | Speedup |
 |---|---:|---:|---|---:|---:|---:|---:|
-| **T0** | 10⁴ | 2.44 MB | End-to-end RDKit ingest + search | **0.140 ms** | 0.224 ms | 9.682 ms | **69.2×** |
-| **T1** | 10⁶ | 256.0 MB | In-RAM packed-FP kernel | **12.252 ms** | 12.978 ms | 1,188.674 ms | **97.0×** |
-| **T2** | 10⁷ | 2.38 GiB | Disk-backed `np.memmap` kernel | **131.911 ms** | 210.137 ms | 11,916.76 ms* | **90.3×** |
-| **T3** | 10⁸ | 23.84 GiB | Disk-backed `np.memmap` (`--include-t3`) | *Not run in default fast-track* | — | — | — |
+| **T0** | 10⁴ | 2.44 MB | End-to-end RDKit ingest + search | **0.133 ms** | 0.186 ms | 10.570 ms | **79.5×** |
+| **T1** | 10⁶ | 256.0 MB | In-RAM packed-FP kernel | **12.007 ms** | 19.901 ms | 1,333.243 ms | **111.0×** |
+| **T2** | 10⁷ | 2.38 GiB | Disk-backed `np.memmap` kernel (page-cache resident) | **144.586 ms** | 209.132 ms | 13,557.89 ms* | **93.8×** |
+| **T3** | 10⁸ | 23.84 GiB | Disk-backed `np.memmap` kernel (exceeds 23 GiB RAM) | **32,488.5 ms** | 33,529.0 ms | *skipped* | — |
 | **T4** | 10⁹⁺ | 238+ GiB | Sharded cloud/HPC (**unrun design only**) | — | — | — | — |
 
-*\*T2 NumPy reference measured on 1 query (11.92 s) to keep benchmark runtime under 1 minute.*
+*\*T2 NumPy reference measured on 1 query (13.56 s) to keep benchmark runtime bounded. At T3 (23.84 GiB on a 23 GiB RAM WSL2 host, built in 42.98 s), the file spills out of OS page cache so scans transition cleanly from ~16.5 GB/s memory bandwidth (T2) to ~0.75 GB/s disk read bandwidth without OOM.*
 
 ### Ingestion, Substructure, and Embedding Search (T0 End-to-End & T1 10⁵ HNSW)
 
-- **T0 RDKit ingestion + standardization (6 workers):** `5,687 mol/s` (`1.76 s` for 10,000 compounds); packed FP build `0.44 s`.
-- **T0 `SubstructLibrary` (10,000 compounds, build `0.87 s`, disk `2.16 MB`):**
+- **T0 RDKit ingestion + standardization (6 workers):** `5,252 mol/s` (`1.90 s` for 10,000 compounds); packed FP build `0.49 s`.
+- **T0 `SubstructLibrary` (10,000 compounds, build `0.98 s`, disk `2.16 MB`):**
 
 | Query Motif | SMARTS | Total Matches | Prescreen Survivors | Prescreen Selectivity | Query Latency |
 |---|---|---:|---:|---:|---:|
-| Sulfonamide | `[SX4](=O)(=O)[NX3]` | 730 | 730 | **7.30%** | 4.55 ms |
-| Amide | `[CX3](=O)[NX3]` | 6,000 | 6,145 | **61.45%** | 31.64 ms |
-| Pyridine | `c1ccncc1` | 1,543 | 7,177 | **71.77%** | 40.91 ms |
+| Sulfonamide | `[SX4](=O)(=O)[NX3]` | 730 | 730 | **7.30%** | 4.21 ms |
+| Amide | `[CX3](=O)[NX3]` | 6,000 | 6,145 | **61.45%** | 31.74 ms |
+| Pyridine | `c1ccncc1` | 1,543 | 7,177 | **71.77%** | 40.94 ms |
 
 - **Embedding ANN (`hnswlib`, 64-dim cosine, `M=32`, `ef=200`):**
-  - **T0 (10⁴ real molecules, Morgan random projection):** build `0.74 s`, p50 **0.085 ms** (p95 `0.152 ms`), **recall@100 = 1.0000**.
-  - **T1 subset (10⁵ random Gaussian vectors, worst-case unclustered):** build `4.53 s`, p50 **0.576 ms** (p95 `0.645 ms`), **recall@100 = 0.8940**.
+  - **T0 (10⁴ real molecules, Morgan random projection):** build `0.80 s`, p50 **0.115 ms** (p95 `0.177 ms`), **recall@100 = 1.0000**.
+  - **T1 subset (10⁵ random Gaussian vectors, worst-case unclustered):** build `4.73 s`, p50 **0.482 ms** (p95 `0.707 ms`), **recall@100 = 0.9000**.
 
 ---
 

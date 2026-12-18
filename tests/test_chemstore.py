@@ -65,6 +65,31 @@ class TestStandardization:
             assert second.smiles == first.smiles
             assert second.inchikey == first.inchikey
 
+    @pytest.mark.slow
+    def test_standardization_idempotence_10k_molecules(self):
+        from chemistry_agents.design import RDKitTransformDesigner
+
+        cat = BuildingBlockCatalogue.make_toy_catalogue(size=100)
+        synth = SynthesizableDesigner(cat)
+        mols_set = {p.smiles for p in synth.enumerate_catalogue(max_products=3000)}
+        td = RDKitTransformDesigner(apply_filters=False)
+        for smi in sorted(mols_set)[:400]:
+            for p in td.propose([smi], n=35, seed=0):
+                mols_set.add(p.smiles)
+                if len(mols_set) >= 10_000:
+                    break
+            if len(mols_set) >= 10_000:
+                break
+        mols = sorted(mols_set)[:10_000]
+        assert len(mols) == 10_000
+        for smi in mols:
+            first = standardize_smiles(smi)
+            assert first is not None
+            second = standardize_smiles(first.smiles)
+            assert second is not None
+            assert second.smiles == first.smiles
+            assert second.inchikey == first.inchikey
+
 
 class TestTanimotoKernelAndFallback:
     """C extension and NumPy fallback must agree identically over 10^4 random pairs."""

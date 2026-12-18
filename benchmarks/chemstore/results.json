@@ -10,57 +10,57 @@
   "tiers": {
     "T0": {
       "embedding_hnsw": {
-        "build_s": 0.742,
+        "build_s": 0.796,
         "dim": 64,
         "latency": {
-          "mean_ms": 0.097,
-          "p50_ms": 0.085,
-          "p95_ms": 0.152
+          "mean_ms": 0.118,
+          "p50_ms": 0.115,
+          "p95_ms": 0.177
         },
         "recall_at_100": 1.0
       },
-      "fp_build_s": 0.439,
+      "fp_build_s": 0.491,
       "fp_size_mb": 2.441,
-      "ingest_throughput_mol_s": 5687.33,
-      "ingest_wall_s": 1.7583,
+      "ingest_throughput_mol_s": 5252.26,
+      "ingest_wall_s": 1.9039,
       "kind": "end_to_end_rdkit",
       "n_compounds": 10000,
       "similarity": {
         "c_extension": {
-          "mean_ms": 0.152,
-          "p50_ms": 0.14,
-          "p95_ms": 0.224
+          "mean_ms": 0.14,
+          "p50_ms": 0.133,
+          "p95_ms": 0.186
         },
         "k": 100,
         "n_queries": 20,
         "n_rows": 10000,
         "numpy_fallback": {
-          "mean_ms": 9.952,
-          "p50_ms": 9.682,
-          "p95_ms": 10.725
+          "mean_ms": 12.175,
+          "p50_ms": 10.57,
+          "p95_ms": 16.187
         },
-        "speedup_vs_numpy": 69.16
+        "speedup_vs_numpy": 79.47
       },
       "substructure": {
-        "build_s": 0.869,
+        "build_s": 0.983,
         "index_size_mb": 2.157,
         "queries": {
           "amide": {
-            "latency_ms": 31.6365,
+            "latency_ms": 31.7428,
             "n_matches_total": 6000,
             "n_prescreen_survivors": 6145,
             "prescreen_selectivity": 0.6145,
             "smarts": "[CX3](=O)[NX3]"
           },
           "pyridine": {
-            "latency_ms": 40.9101,
+            "latency_ms": 40.9366,
             "n_matches_total": 1543,
             "n_prescreen_survivors": 7177,
             "prescreen_selectivity": 0.7177,
             "smarts": "c1ccncc1"
           },
           "sulfonamide": {
-            "latency_ms": 4.5487,
+            "latency_ms": 4.2133,
             "n_matches_total": 730,
             "n_prescreen_survivors": 730,
             "prescreen_selectivity": 0.073,
@@ -71,52 +71,68 @@
     },
     "T1": {
       "embedding_hnsw_100k": {
-        "build_s": 4.527,
+        "build_s": 4.728,
         "dim": 64,
         "latency": {
-          "mean_ms": 0.541,
-          "p50_ms": 0.576,
-          "p95_ms": 0.645
+          "mean_ms": 0.504,
+          "p50_ms": 0.482,
+          "p95_ms": 0.707
         },
         "n_vectors": 100000,
-        "recall_at_100": 0.894
+        "recall_at_100": 0.9
       },
       "fp_size_mb": 256.0,
       "kind": "packed_fp_in_ram_and_100k_hnsw",
       "n_compounds_fp": 1000000,
       "similarity": {
         "c_extension": {
-          "mean_ms": 12.268,
-          "p50_ms": 12.252,
-          "p95_ms": 12.978
+          "mean_ms": 14.757,
+          "p50_ms": 12.007,
+          "p95_ms": 19.901
         },
         "k": 100,
         "n_queries": 10,
         "n_rows": 1000000,
         "numpy_fallback": {
-          "mean_ms": 1190.796,
-          "p50_ms": 1188.674,
-          "p95_ms": 1210.101
+          "mean_ms": 1349.319,
+          "p50_ms": 1333.243,
+          "p95_ms": 1421.642
         },
-        "speedup_vs_numpy": 97.02
+        "speedup_vs_numpy": 111.04
       }
     },
     "T2": {
       "fp_size_gb": 2.384,
       "kind": "packed_fp_memmap_kernel",
-      "memmap_write_s": 4.669,
+      "memmap_write_s": 3.54,
       "n_compounds_fp": 10000000,
       "similarity": {
         "c_extension": {
-          "mean_ms": 154.474,
-          "p50_ms": 131.911,
-          "p95_ms": 210.137
+          "mean_ms": 161.941,
+          "p50_ms": 144.586,
+          "p95_ms": 209.132
         },
         "k": 100,
         "n_queries": 5,
         "n_rows": 10000000,
-        "numpy_single_query_ms": 11916.76,
-        "speedup_vs_numpy": 90.34
+        "numpy_single_query_ms": 13557.89,
+        "speedup_vs_numpy": 93.77
+      }
+    },
+    "T3": {
+      "fp_size_gb": 23.842,
+      "kind": "packed_fp_memmap_kernel",
+      "memmap_write_s": 42.983,
+      "n_compounds_fp": 100000000,
+      "similarity": {
+        "c_extension": {
+          "mean_ms": 32863.992,
+          "p50_ms": 32488.513,
+          "p95_ms": 33528.968
+        },
+        "k": 100,
+        "n_queries": 3,
+        "n_rows": 100000000
       }
     }
   }
