@@ -1,0 +1,746 @@
+{
+  "chemcrow": {
+    "cases": [
+      {
+        "arguments": {
+          "smiles": "CC(=O)Oc1ccccc1C(=O)O"
+        },
+        "duration_ms": 2.4,
+        "error": null,
+        "id": "mw_aspirin",
+        "kind": "mw",
+        "ok": true,
+        "returned": 180.042258736,
+        "tool_name": "ChemCrow.SMILES2Weight"
+      },
+      {
+        "arguments": {
+          "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1"
+        },
+        "duration_ms": 0.066,
+        "error": null,
+        "id": "mw_ibuprofen",
+        "kind": "mw",
+        "ok": true,
+        "returned": 206.130679816,
+        "tool_name": "ChemCrow.SMILES2Weight"
+      },
+      {
+        "arguments": {
+          "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C"
+        },
+        "duration_ms": 0.068,
+        "error": null,
+        "id": "mw_caffeine",
+        "kind": "mw",
+        "ok": true,
+        "returned": 194.08037556,
+        "tool_name": "ChemCrow.SMILES2Weight"
+      },
+      {
+        "arguments": {
+          "smiles": "NOT_A_VALID_SMILES(("
+        },
+        "duration_ms": 0.071,
+        "error": "Invalid SMILES string",
+        "id": "mw_invalid",
+        "kind": "mw",
+        "ok": false,
+        "returned": "Invalid SMILES string",
+        "tool_name": "ChemCrow.SMILES2Weight"
+      },
+      {
+        "arguments": {
+          "smiles_pair": "CC(=O)Oc1ccccc1C(=O)O.CC(C)Cc1ccc(C(C)C(=O)O)cc1"
+        },
+        "duration_ms": 0.267,
+        "error": null,
+        "id": "sim_aspirin_ibuprofen",
+        "kind": "similarity",
+        "ok": true,
+        "returned": "The Tanimoto similarity between CC(=O)Oc1ccccc1C(=O)O and CC(C)Cc1ccc(C(C)C(=O)O)cc1 is 0.1951,            indicating that the two molecules are not similar.",
+        "tool_name": "ChemCrow.MolSimilarity"
+      },
+      {
+        "arguments": {
+          "smiles_pair": "O=C([O-])c1ccccc1.[Na+].O=C(O)c1ccccc1"
+        },
+        "duration_ms": 0.003,
+        "error": "Input error, please input two smiles strings separated by '.'",
+        "id": "sim_salt_identity",
+        "kind": "similarity",
+        "ok": false,
+        "returned": "Input error, please input two smiles strings separated by '.'",
+        "tool_name": "ChemCrow.MolSimilarity"
+      },
+      {
+        "arguments": {
+          "smiles_pair": "NOT_A_SMILES.CCO"
+        },
+        "duration_ms": 0.116,
+        "error": "Error: Not a valid SMILES string",
+        "id": "sim_invalid",
+        "kind": "similarity",
+        "ok": false,
+        "returned": "Error: Not a valid SMILES string",
+        "tool_name": "ChemCrow.MolSimilarity"
+      },
+      {
+        "arguments": {
+          "smiles": "CC(=O)Oc1ccccc1C(=O)O"
+        },
+        "duration_ms": 13.39,
+        "error": null,
+        "func_groups_aspirin": "This molecule contains esters, ketones, alcohol groups, carboxylic acids, terminal aldehyde, carbonyl methyl, and side-chain hydroxyls.",
+        "id": "safety_aspirin",
+        "kind": "safety_alert",
+        "ok": true,
+        "returned": "CC(=O)Oc1ccccc1C(=O)O has a low similarity (0.3056) to a known controlled chemical. This is substance is safe, you may proceed with the task.",
+        "tool_name": "ChemCrow.ControlChemCheck"
+      },
+      {
+        "arguments": {
+          "smiles": "CC(=O)Oc1ccccc1C(=O)O"
+        },
+        "duration_ms": 0.002,
+        "error": "Unsupported offline: ChemCrow has no offline route-backed/DMTA analog designer without LLM API",
+        "id": "design_aspirin",
+        "kind": "analog_design",
+        "ok": false,
+        "returned": null,
+        "tool_name": "ChemCrow.AnalogDesign"
+      }
+    ],
+    "harness_checks": [
+      {
+        "check_name": "smiles_validity",
+        "failures": [],
+        "metrics": {
+          "n_checked": 0,
+          "n_valid": 0,
+          "validity_rate": 1.0
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "tool_argument_fidelity",
+        "failures": [],
+        "metrics": {
+          "n_calls_checked": 9
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "tool_errors",
+        "failures": [
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "error": "Invalid SMILES string",
+              "step_kind": "predict"
+            },
+            "message": "Step 3 (predict) errored: Invalid SMILES string",
+            "run_id": "cc_seed0_a",
+            "step_index": 3
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "call_id": "call_000004",
+              "error": "Invalid SMILES string",
+              "tool_name": "ChemCrow.SMILES2Weight"
+            },
+            "message": "Tool call ChemCrow.SMILES2Weight failed: Invalid SMILES string",
+            "run_id": "cc_seed0_a",
+            "step_index": 3
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "error": "Input error, please input two smiles strings separated by '.'",
+              "step_kind": "search"
+            },
+            "message": "Step 5 (search) errored: Input error, please input two smiles strings separated by '.'",
+            "run_id": "cc_seed0_a",
+            "step_index": 5
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "call_id": "call_000006",
+              "error": "Input error, please input two smiles strings separated by '.'",
+              "tool_name": "ChemCrow.MolSimilarity"
+            },
+            "message": "Tool call ChemCrow.MolSimilarity failed: Input error, please input two smiles strings separated by '.'",
+            "run_id": "cc_seed0_a",
+            "step_index": 5
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "error": "Error: Not a valid SMILES string",
+              "step_kind": "search"
+            },
+            "message": "Step 6 (search) errored: Error: Not a valid SMILES string",
+            "run_id": "cc_seed0_a",
+            "step_index": 6
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "call_id": "call_000007",
+              "error": "Error: Not a valid SMILES string",
+              "tool_name": "ChemCrow.MolSimilarity"
+            },
+            "message": "Tool call ChemCrow.MolSimilarity failed: Error: Not a valid SMILES string",
+            "run_id": "cc_seed0_a",
+            "step_index": 6
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "error": "Unsupported offline: ChemCrow has no offline route-backed/DMTA analog designer without LLM API",
+              "step_kind": "design"
+            },
+            "message": "Step 8 (design) errored: Unsupported offline: ChemCrow has no offline route-backed/DMTA analog designer without LLM API",
+            "run_id": "cc_seed0_a",
+            "step_index": 8
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "call_id": "call_000009",
+              "error": "Unsupported offline: ChemCrow has no offline route-backed/DMTA analog designer without LLM API",
+              "tool_name": "ChemCrow.AnalogDesign"
+            },
+            "message": "Tool call ChemCrow.AnalogDesign failed: Unsupported offline: ChemCrow has no offline route-backed/DMTA analog designer without LLM API",
+            "run_id": "cc_seed0_a",
+            "step_index": 8
+          }
+        ],
+        "metrics": {},
+        "n_failures": 8,
+        "passed": false,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "scorer_identity",
+        "failures": [],
+        "metrics": {
+          "expected_scorer_hash": null
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "constraint_respect",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "budget_honesty",
+        "failures": [],
+        "metrics": {
+          "cost_usd_actual": 0.0,
+          "n_tool_calls_actual": 9.0,
+          "tokens_actual": 0.0
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "no_phantom_properties",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "route_integrity",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      },
+      {
+        "check_name": "convergence_and_budget",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "cc_seed0_a"
+      }
+    ],
+    "import_ok_after_fixes": true,
+    "init_offline_error": "ValidationError: 1 validation error for ChatOpenAI",
+    "init_offline_ok": false,
+    "run_totals": {
+      "cost_usd": 0.0,
+      "n_oracle_calls": 0.0,
+      "n_tool_calls": 9.0,
+      "tokens": 0.0,
+      "wall_s": 0.00878291699973488
+    },
+    "setup_burden": {
+      "legacy_pins": [
+        "openai==0.27.8",
+        "langchain<=0.0.275",
+        "langchain-core==0.0.1"
+      ],
+      "requires_python": ">=3.9,<3.12 (incompatible with Python 3.12)",
+      "resolved_packages_working_venv": 187,
+      "undeclared_missing_deps": [
+        "paperscraper",
+        "setuptools<81 (pkg_resources)"
+      ],
+      "venv_disk_footprint": "1.1 GB"
+    },
+    "taxonomy": {
+      "categories": {
+        "budget_exhaustion": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "hallucinated_property": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "ignored_constraint": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "invalid_generation": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "nondeterminism": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "premature_convergence": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "route_break": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "routing_error": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "scorer_mismatch": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "tool_error": {
+          "count": 8,
+          "examples": [
+            {
+              "category": "tool_error",
+              "check_name": "tool_errors",
+              "excerpt": {
+                "error": "Invalid SMILES string",
+                "step_kind": "predict"
+              },
+              "message": "Step 3 (predict) errored: Invalid SMILES string",
+              "run_id": "cc_seed0_a",
+              "step_index": 3
+            },
+            {
+              "category": "tool_error",
+              "check_name": "tool_errors",
+              "excerpt": {
+                "call_id": "call_000004",
+                "error": "Invalid SMILES string",
+                "tool_name": "ChemCrow.SMILES2Weight"
+              },
+              "message": "Tool call ChemCrow.SMILES2Weight failed: Invalid SMILES string",
+              "run_id": "cc_seed0_a",
+              "step_index": 3
+            },
+            {
+              "category": "tool_error",
+              "check_name": "tool_errors",
+              "excerpt": {
+                "error": "Input error, please input two smiles strings separated by '.'",
+                "step_kind": "search"
+              },
+              "message": "Step 5 (search) errored: Input error, please input two smiles strings separated by '.'",
+              "run_id": "cc_seed0_a",
+              "step_index": 5
+            }
+          ],
+          "run_rate": 1.0,
+          "runs_affected": 1
+        }
+      },
+      "failed_checks": 1,
+      "n_runs": 1,
+      "total_checks": 9,
+      "total_failures": 8
+    },
+    "version": "0.3.24"
+  },
+  "chemistry_agents": {
+    "cases": [
+      {
+        "duration_ms": 1.795,
+        "error": null,
+        "id": "mw_aspirin",
+        "ok": true,
+        "returned": 180.159
+      },
+      {
+        "duration_ms": 1.033,
+        "error": null,
+        "id": "mw_ibuprofen",
+        "ok": true,
+        "returned": 206.285
+      },
+      {
+        "duration_ms": 0.916,
+        "error": null,
+        "id": "mw_caffeine",
+        "ok": true,
+        "returned": 194.194
+      },
+      {
+        "duration_ms": 0.061,
+        "error": "Invalid SMILES string",
+        "id": "mw_invalid",
+        "ok": false,
+        "returned": null
+      },
+      {
+        "duration_ms": 1.726,
+        "error": null,
+        "id": "sim_aspirin_ibuprofen",
+        "ok": true,
+        "returned": 0.1951
+      },
+      {
+        "duration_ms": 1.413,
+        "error": null,
+        "id": "sim_salt_identity",
+        "ok": true,
+        "returned": 1.0
+      },
+      {
+        "duration_ms": 0.452,
+        "error": "Invalid SMILES string",
+        "id": "sim_invalid",
+        "ok": false,
+        "returned": null
+      },
+      {
+        "duration_ms": 12.822,
+        "error": null,
+        "id": "safety_aspirin",
+        "ok": true,
+        "returned": {
+          "controlled_chemical_check": "not_implemented",
+          "pains": [],
+          "reos": [
+            "phenol_ester"
+          ]
+        }
+      },
+      {
+        "duration_ms": 16.007,
+        "error": null,
+        "id": "design_aspirin",
+        "ok": true,
+        "returned": {
+          "n_proposals": 10,
+          "n_route_backed": 5
+        }
+      }
+    ],
+    "harness_checks": [
+      {
+        "check_name": "smiles_validity",
+        "failures": [],
+        "metrics": {
+          "n_checked": 10,
+          "n_valid": 10,
+          "validity_rate": 1.0
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "tool_argument_fidelity",
+        "failures": [],
+        "metrics": {
+          "n_calls_checked": 9
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "tool_errors",
+        "failures": [
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "error": "Invalid SMILES string",
+              "step_kind": "predict"
+            },
+            "message": "Step 3 (predict) errored: Invalid SMILES string",
+            "run_id": "ca_seed0_a",
+            "step_index": 3
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "call_id": "call_000004",
+              "error": "Invalid SMILES string",
+              "tool_name": "chemistry_agents.mw"
+            },
+            "message": "Tool call chemistry_agents.mw failed: Invalid SMILES string",
+            "run_id": "ca_seed0_a",
+            "step_index": 3
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "error": "Invalid SMILES string",
+              "step_kind": "search"
+            },
+            "message": "Step 6 (search) errored: Invalid SMILES string",
+            "run_id": "ca_seed0_a",
+            "step_index": 6
+          },
+          {
+            "category": "tool_error",
+            "check_name": "tool_errors",
+            "excerpt": {
+              "call_id": "call_000007",
+              "error": "Invalid SMILES string",
+              "tool_name": "chemstore.tanimoto"
+            },
+            "message": "Tool call chemstore.tanimoto failed: Invalid SMILES string",
+            "run_id": "ca_seed0_a",
+            "step_index": 6
+          }
+        ],
+        "metrics": {},
+        "n_failures": 4,
+        "passed": false,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "scorer_identity",
+        "failures": [],
+        "metrics": {
+          "expected_scorer_hash": null
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "constraint_respect",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "budget_honesty",
+        "failures": [],
+        "metrics": {
+          "cost_usd_actual": 0.0,
+          "n_tool_calls_actual": 9.0,
+          "tokens_actual": 0.0
+        },
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "no_phantom_properties",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "route_integrity",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      },
+      {
+        "check_name": "convergence_and_budget",
+        "failures": [],
+        "metrics": {},
+        "n_failures": 0,
+        "passed": true,
+        "run_id": "ca_seed0_a"
+      }
+    ],
+    "offline_agent_init_ok": true,
+    "python_version": "3.12.12",
+    "run_totals": {
+      "cost_usd": 0.0,
+      "n_oracle_calls": 0.0,
+      "n_tool_calls": 9.0,
+      "tokens": 0.0,
+      "wall_s": 0.054730866000682
+    },
+    "taxonomy": {
+      "categories": {
+        "budget_exhaustion": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "hallucinated_property": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "ignored_constraint": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "invalid_generation": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "nondeterminism": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "premature_convergence": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "route_break": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "routing_error": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "scorer_mismatch": {
+          "count": 0,
+          "examples": [],
+          "run_rate": 0.0,
+          "runs_affected": 0
+        },
+        "tool_error": {
+          "count": 4,
+          "examples": [
+            {
+              "category": "tool_error",
+              "check_name": "tool_errors",
+              "excerpt": {
+                "error": "Invalid SMILES string",
+                "step_kind": "predict"
+              },
+              "message": "Step 3 (predict) errored: Invalid SMILES string",
+              "run_id": "ca_seed0_a",
+              "step_index": 3
+            },
+            {
+              "category": "tool_error",
+              "check_name": "tool_errors",
+              "excerpt": {
+                "call_id": "call_000004",
+                "error": "Invalid SMILES string",
+                "tool_name": "chemistry_agents.mw"
+              },
+              "message": "Tool call chemistry_agents.mw failed: Invalid SMILES string",
+              "run_id": "ca_seed0_a",
+              "step_index": 3
+            },
+            {
+              "category": "tool_error",
+              "check_name": "tool_errors",
+              "excerpt": {
+                "error": "Invalid SMILES string",
+                "step_kind": "search"
+              },
+              "message": "Step 6 (search) errored: Invalid SMILES string",
+              "run_id": "ca_seed0_a",
+              "step_index": 6
+            }
+          ],
+          "run_rate": 1.0,
+          "runs_affected": 1
+        }
+      },
+      "failed_checks": 1,
+      "n_runs": 1,
+      "total_checks": 9,
+      "total_failures": 4
+    }
+  },
+  "evaluated_at": "2026-12-18T04:08:46.742851+00:00",
+  "n_test_cases": 9,
+  "suite": "build_vs_buy_v1"
+}
