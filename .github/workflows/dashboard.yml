@@ -56,6 +56,12 @@ jobs:
             test -s "dashboard/dist/data/${f}"
           done
 
+      - name: Setup GitHub Pages
+        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
       - name: Upload Pages artifact
         if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch' }}
         uses: actions/upload-pages-artifact@v3

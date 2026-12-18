@@ -29,7 +29,18 @@ except ImportError:
     _LLM_AGENT_AVAILABLE = False
 from .agents.base_agent import AgentConfig
 from .agents.unit_operations_agent import UnitOperationConfig
-from .utils import MolecularFeatureExtractor, SMILESProcessor
+
+try:
+    from .utils import MolecularFeatureExtractor
+    _FEATURE_EXTRACTOR_AVAILABLE = True
+except ImportError:
+    _FEATURE_EXTRACTOR_AVAILABLE = False
+
+try:
+    from .utils import SMILESProcessor
+    _SMILES_PROCESSOR_AVAILABLE = True
+except ImportError:
+    _SMILES_PROCESSOR_AVAILABLE = False
 
 # API Integration (optional)
 try:
@@ -51,9 +62,13 @@ __all__ = [
     "UnitOperationsAgent",
     "AgentConfig",
     "UnitOperationConfig",
-    "MolecularFeatureExtractor",
-    "SMILESProcessor"
 ]
+
+if _FEATURE_EXTRACTOR_AVAILABLE:
+    __all__.append("MolecularFeatureExtractor")
+
+if _SMILES_PROCESSOR_AVAILABLE:
+    __all__.append("SMILESProcessor")
 
 # Add LLM Agent if available
 if _LLM_AGENT_AVAILABLE:

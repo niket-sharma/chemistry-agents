@@ -1,7 +1,11 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from transformers import AutoModel, AutoTokenizer
+try:
+    from transformers import AutoModel, AutoTokenizer
+except ImportError:
+    AutoModel = None  # type: ignore[assignment]
+    AutoTokenizer = None  # type: ignore[assignment]
 import numpy as np
 from typing import List, Dict, Optional, Tuple
 import re
@@ -20,6 +24,10 @@ class MolecularTransformer(nn.Module):
                  dropout_rate: float = 0.1,
                  freeze_transformer: bool = False):
         super(MolecularTransformer, self).__init__()
+        if AutoModel is None or AutoTokenizer is None:
+            raise ImportError(
+                "transformers is required for MolecularTransformer. Install with: pip install transformers"
+            )
         
         self.model_name = model_name
         self.max_length = max_length

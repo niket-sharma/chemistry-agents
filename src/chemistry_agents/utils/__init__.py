@@ -1,26 +1,42 @@
 from .data_processing import DataProcessor, MolecularDataset
 from .evaluation import ModelEvaluator, MetricsCalculator
-from .model_hub import ModelHub, get_chemistry_models, suggest_model_for_property, get_model_info
+
+try:
+    from .model_hub import ModelHub, get_chemistry_models, suggest_model_for_property, get_model_info
+    _MODEL_HUB_AVAILABLE = True
+except ImportError:
+    _MODEL_HUB_AVAILABLE = False
 
 # Import feature extractors from models
 try:
     from ..models.molecular_predictor import MolecularFeatureExtractor
-    from ..models.transformer_model import SMILESProcessor
-    _EXTRACTORS_AVAILABLE = True
+    _FEATURE_EXTRACTOR_AVAILABLE = True
 except ImportError:
-    _EXTRACTORS_AVAILABLE = False
+    _FEATURE_EXTRACTOR_AVAILABLE = False
+
+try:
+    from ..models.transformer_model import SMILESProcessor
+    _SMILES_PROCESSOR_AVAILABLE = True
+except ImportError:
+    _SMILES_PROCESSOR_AVAILABLE = False
 
 __all__ = [
     "DataProcessor",
-    "MolecularDataset", 
+    "MolecularDataset",
     "ModelEvaluator",
     "MetricsCalculator",
-    "ModelHub",
-    "get_chemistry_models",
-    "suggest_model_for_property", 
-    "get_model_info"
 ]
 
-# Add extractors if available
-if _EXTRACTORS_AVAILABLE:
-    __all__.extend(["MolecularFeatureExtractor", "SMILESProcessor"])
+if _MODEL_HUB_AVAILABLE:
+    __all__.extend([
+        "ModelHub",
+        "get_chemistry_models",
+        "suggest_model_for_property",
+        "get_model_info",
+    ])
+
+if _FEATURE_EXTRACTOR_AVAILABLE:
+    __all__.append("MolecularFeatureExtractor")
+
+if _SMILES_PROCESSOR_AVAILABLE:
+    __all__.append("SMILESProcessor")

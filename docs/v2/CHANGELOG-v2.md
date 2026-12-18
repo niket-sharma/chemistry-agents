@@ -11,6 +11,10 @@ All changes made during the v2 implementation, including every minimal edit to p
 - **Phase 10.5 Workshop Paper Draft (`docs/v2/PAPER_DRAFT.md`):** Workshop-length draft framing the trajectory evaluation harness, empirical failure taxonomy, and retrospective AKT1 mined-MMP ablation using exclusively verified repository metrics.
 - **Appendix D DEL Analysis (`src/chemistry_agents/del_analysis/`):** Lazy multi-cycle DEL representation (`synthon.py`, spanning `10^9` virtual products without materialization), Negative Binomial dispersion count enrichment & ground-truth simulator (`counts.py`), additive + pairwise interaction synthon models with exact factorized lazy scoring over `>= 10^8`–`10^9` products (`ml.py`: `10^9` scored in `1.56 ms` evaluating 440 candidates, `100%` planted synthon recovery), and route-backed + `chemstore`-diversified off-DNA hit selection (`hits.py`), covered by `tests/test_del_analysis.py` and documented in ADR-006 (`docs/v2/DECISIONS.md`).
 
+### Minimal fixes to pre-existing modules (CI hardening)
+- `src/chemistry_agents/models/transformer_model.py`, `src/chemistry_agents/models/__init__.py`, `src/chemistry_agents/utils/__init__.py`, `src/chemistry_agents/__init__.py`: guarded optional `transformers` imports so minimal CPU serving containers (`Dockerfile`) run `mlops.pipeline` and `mlops.serve` without requiring `transformers`.
+- `.github/workflows/dashboard.yml`: added `actions/configure-pages@v5` (`enablement: true`) before `upload-pages-artifact@v3` to auto-enable GitHub Pages for GitHub Actions deployments.
+
 ## Phase 10 — `v2.0.0` write-up and release (`main`, tag `v2.0.0`)
 
 ### Added
